@@ -1,0 +1,954 @@
+{
+ "ilya-sutskever": {
+  "image": "/founders/ilya-sutskever.jpg",
+  "imageCredit": {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Ilya_Sutskever_and_Sam_Altman_in_TAU_(cropped).jpg"
+  },
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/ilya-sutskever",
+   "x": "https://x.com/ilyasut",
+   "wikipedia": "https://en.wikipedia.org/wiki/Ilya_Sutskever"
+  }
+ },
+ "daniel-levy": {
+  "image": "/founders/daniel-levy.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/daniel-levy-87032a221",
+   "x": "https://x.com/daniellevy__",
+   "website": "https://ai.stanford.edu/~danilevy/"
+  }
+ },
+ "daniel-gross": {
+  "image": "/founders/daniel-gross.jpg",
+  "imageCredit": {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_San_Francisco_2018_-_day_2_(43613758885).jpg"
+  },
+  "links": {
+   "x": "https://x.com/danielgross",
+   "website": "https://dcgross.com/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Daniel_Gross_(businessman)"
+  }
+ },
+ "dario-amodei": {
+  "image": "/founders/dario-amodei.jpg",
+  "imageCredit": {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_02_(cropped).jpg"
+  },
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/dario-amodei-3934934",
+   "website": "https://darioamodei.com/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Dario_Amodei"
+  }
+ },
+ "daniela-amodei": {
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/daniela-amodei-790bb22a",
+   "wikipedia": "https://en.wikipedia.org/wiki/Daniela_Amodei"
+  }
+ },
+ "tom-brown": {
+  "image": "/founders/tom-brown.jpg",
+  "links": {
+   "x": "https://x.com/nottombrown",
+   "github": "https://github.com/nottombrown",
+   "wikipedia": "https://en.wikipedia.org/wiki/Tom_Brown_(AI)"
+  }
+ },
+ "jack-clark": {
+  "image": "/founders/jack-clark.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/jack-clark-5a320317",
+   "x": "https://x.com/jackclarkSF",
+   "website": "https://jack-clark.net/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Jack_Clark_(AI_policy_expert)"
+  }
+ },
+ "jared-kaplan": {
+  "image": "/founders/jared-kaplan.jpg",
+  "imageCredit": {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Jared_Kaplan_(cropped).jpg"
+  },
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/jared-kaplan-645843213",
+   "wikipedia": "https://en.wikipedia.org/wiki/Jared_Kaplan"
+  }
+ },
+ "sam-mccandlish": {
+  "links": {
+   "x": "https://x.com/samsamoa",
+   "github": "https://github.com/samsamoa"
+  }
+ },
+ "chris-olah": {
+  "image": "/founders/chris-olah.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/christopher-olah-b574414a",
+   "x": "https://x.com/ch402",
+   "github": "https://github.com/colah",
+   "website": "https://colah.github.io/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Chris_Olah"
+  }
+ },
+ "benjamin-mann": {
+  "image": "/founders/benjamin-mann.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/benjamin-mann",
+   "x": "https://x.com/8enmann",
+   "website": "https://benjmann.net"
+  }
+ },
+ "sam-altman": {
+  "image": "/founders/sam-altman.jpg",
+  "imageCredit": {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Sam_Altman_speaking_at_TED_(cropped).jpg"
+  },
+  "links": {
+   "x": "https://x.com/sama",
+   "website": "https://blog.samaltman.com/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Sam_Altman"
+  }
+ },
+ "greg-brockman": {
+  "image": "/founders/greg-brockman.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/thegdb",
+   "x": "https://x.com/gdb",
+   "github": "https://github.com/gdb",
+   "website": "https://gregbrockman.com/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Greg_Brockman"
+  }
+ },
+ "elon-musk": {
+  "links": {
+   "x": "https://x.com/elonmusk",
+   "wikipedia": "https://en.wikipedia.org/wiki/Elon_Musk"
+  }
+ },
+ "trevor-blackwell": {
+  "image": "/founders/trevor-blackwell.jpg",
+  "links": {
+   "x": "https://x.com/tlbtlbtlb",
+   "website": "http://tlb.org/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Trevor_Blackwell"
+  }
+ },
+ "vicki-cheung": {
+  "image": "/founders/vicki-cheung.jpg",
+  "links": {
+   "x": "https://x.com/vmcheung",
+   "website": "https://vickicheung.com/"
+  }
+ },
+ "andrej-karpathy": {
+  "image": "/founders/andrej-karpathy.jpg",
+  "imageCredit": {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Andrej_Karpathy%2C_OpenAI.png"
+  },
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/andrej-karpathy-9a650716",
+   "x": "https://x.com/karpathy",
+   "github": "https://github.com/karpathy",
+   "website": "https://karpathy.ai/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Andrej_Karpathy"
+  }
+ },
+ "durk-kingma": {
+  "image": "/founders/durk-kingma.jpg",
+  "links": {
+   "x": "https://x.com/dpkingma",
+   "website": "https://dpkingma.com"
+  }
+ },
+ "john-schulman": {
+  "image": "/founders/john-schulman.jpg",
+  "links": {
+   "x": "https://x.com/johnschulman2",
+   "website": "http://joschu.net/",
+   "wikipedia": "https://en.wikipedia.org/wiki/John_Schulman"
+  }
+ },
+ "pamela-vagata": {
+  "image": "/founders/pamela-vagata.jpg",
+  "links": {
+   "x": "https://x.com/pam_vagata",
+   "website": "https://vagata.space/"
+  }
+ },
+ "wojciech-zaremba": {
+  "image": "/founders/wojciech-zaremba.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/wojciech-zaremba-356568164",
+   "x": "https://x.com/woj_zaremba",
+   "github": "https://github.com/wojzaremba",
+   "website": "https://wojzaremba.com/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Wojciech_Zaremba"
+  }
+ },
+ "mira-murati": {
+  "image": "/founders/mira-murati.jpg",
+  "imageCredit": {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Guests_at_the_2026_Met_Gala_274_(Mira_Murati).jpg"
+  },
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/mira-murati-4b39a066",
+   "x": "https://x.com/miramurati",
+   "wikipedia": "https://en.wikipedia.org/wiki/Mira_Murati"
+  }
+ },
+ "barret-zoph": {
+  "image": "/founders/barret-zoph.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/barret-zoph-65990543",
+   "x": "https://x.com/barret_zoph"
+  }
+ },
+ "lilian-weng": {
+  "image": "/founders/lilian-weng.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/lilianweng",
+   "x": "https://x.com/lilianweng",
+   "github": "https://github.com/lilianweng",
+   "website": "https://lilianweng.github.io"
+  }
+ },
+ "luke-metz": {
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/luke-metz-5003046a",
+   "x": "https://x.com/Luke_Metz"
+  }
+ },
+ "qasar-younis": {
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/qasar",
+   "x": "https://x.com/qasar",
+   "wikipedia": "https://en.wikipedia.org/wiki/Qasar_Younis"
+  }
+ },
+ "peter-ludwig": {
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/peterwludwig"
+  }
+ },
+ "erik-bernhardsson": {
+  "image": "/founders/erik-bernhardsson.jpg",
+  "links": {
+   "x": "https://x.com/bernhardsson",
+   "website": "https://erikbern.com/"
+  }
+ },
+ "akshat-bubna": {
+  "image": "/founders/akshat-bubna.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/akshat-bubna-188885103",
+   "x": "https://x.com/akshat_b"
+  }
+ },
+ "jesse-zhang": {
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/thejessezhang"
+  }
+ },
+ "ashwin-sreenivas": {
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/sreenivasashwin"
+  }
+ },
+ "demi-guo": {
+  "image": "/founders/demi-guo.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/demi-g-9a9ab6a1",
+   "x": "https://x.com/demi_guo_"
+  }
+ },
+ "chenlin-meng": {
+  "image": "/founders/chenlin-meng.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/chenlin-meng-58b862290",
+   "x": "https://x.com/chenlin_meng",
+   "website": "https://cs.stanford.edu/~chenlin/"
+  }
+ },
+ "lin-qiao": {
+  "image": "/founders/lin-qiao.jpg",
+  "links": {
+   "x": "https://x.com/lqiao"
+  }
+ },
+ "benny-yufei-chen": {
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/benny-yufei-chen-2238575a"
+  }
+ },
+ "aidan-gomez": {
+  "image": "/founders/aidan-gomez.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/aidangomez",
+   "x": "https://x.com/aidangomez",
+   "website": "https://aidangomez.ca"
+  }
+ },
+ "nick-frosst": {
+  "image": "/founders/nick-frosst.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/nick-frosst-19b80463",
+   "x": "https://x.com/nickfrosst",
+   "github": "https://github.com/nickfrosst",
+   "website": "https://www.nickfrosst.com/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Nick_Frosst"
+  }
+ },
+ "ivan-zhang": {
+  "image": "/founders/ivan-zhang.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/1vnzh",
+   "x": "https://x.com/1vnzh",
+   "website": "https://ivanzhang.ca/"
+  }
+ },
+ "harrison-chase": {
+  "image": "/founders/harrison-chase.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/harrison-chase-961287118",
+   "x": "https://x.com/hwchase17",
+   "github": "https://github.com/hwchase17"
+  }
+ },
+ "eric-glyman": {
+  "image": "/founders/eric-glyman.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/eglyman",
+   "x": "https://x.com/eglyman"
+  }
+ },
+ "karim-atiyeh": {
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/karimatiyeh"
+  }
+ },
+ "vipul-ved-prakash": {
+  "image": "/founders/vipul-ved-prakash.jpg",
+  "imageCredit": {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Vipul_Ved_Prakash.jpg"
+  },
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/vipulved",
+   "x": "https://x.com/vipulved",
+   "website": "http://vipul.net/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Vipul_Ved_Prakash"
+  }
+ },
+ "christopher-re": {
+  "links": {
+   "website": "https://profiles.stanford.edu/christopher-re",
+   "wikipedia": "https://en.wikipedia.org/wiki/Christopher_R%C3%A9"
+  }
+ },
+ "percy-liang": {
+  "image": "/founders/percy-liang.jpg",
+  "links": {
+   "x": "https://x.com/percyliang",
+   "github": "https://github.com/percyliang",
+   "website": "https://cs.stanford.edu/~pliang/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Percy_Liang"
+  }
+ },
+ "tri-dao": {
+  "image": "/founders/tri-dao.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/tri-dao-71544155",
+   "x": "https://x.com/tri_dao",
+   "github": "https://github.com/tridao",
+   "website": "https://tridao.me/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Tri_Dao"
+  }
+ },
+ "walden-yan": {
+  "image": "/founders/walden-yan.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/waldenyan",
+   "x": "https://x.com/walden_yan"
+  }
+ },
+ "scott-wu": {
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/scott-wu-8b94ab96",
+   "wikipedia": "https://en.wikipedia.org/wiki/Scott_Wu"
+  }
+ },
+ "winston-weinberg": {
+  "links": {
+   "wikipedia": "https://en.wikipedia.org/wiki/Winston_Weinberg"
+  }
+ },
+ "lucy-guo": {
+  "image": "/founders/lucy-guo.jpg",
+  "imageCredit": {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Lucy_Guo_Summit_Dec2025_(cropped).png"
+  },
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/lucy-guo-a7804955",
+   "x": "https://x.com/lucy_guo",
+   "wikipedia": "https://en.wikipedia.org/wiki/Lucy_Guo"
+  }
+ },
+ "alexandr-wang": {
+  "image": "/founders/alexandr-wang.jpg",
+  "imageCredit": {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Guillaume_Pousaz_%26_Alexandr_Wang_-_The_Grove_2022_(Wang_crop).jpg"
+  },
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/alexandrwang",
+   "x": "https://x.com/alexandr_wang",
+   "wikipedia": "https://en.wikipedia.org/wiki/Alexandr_Wang"
+  }
+ },
+ "aravind-srinivas": {
+  "image": "/founders/aravind-srinivas.jpg",
+  "imageCredit": {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Aravind_Srinivas_2024.jpg"
+  },
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/aravind-srinivas-16051987",
+   "x": "https://x.com/AravSrinivas",
+   "github": "https://github.com/aravindsrinivas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Aravind_Srinivas"
+  }
+ },
+ "andy-konwinski": {
+  "links": {
+   "website": "https://andykonwinski.com/"
+  }
+ },
+ "denis-yarats": {
+  "links": {
+   "wikipedia": "https://en.wikipedia.org/wiki/Denis_Yarats"
+  }
+ },
+ "george-sivulka": {
+  "image": "/founders/george-sivulka.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/sivulka",
+   "x": "https://x.com/gsivulka",
+   "website": "https://sivulka.me/"
+  }
+ },
+ "gabriel-stengel": {
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/gabestengel"
+  }
+ },
+ "john-willett": {
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/john-willett-192599160"
+  }
+ },
+ "varun-anand": {
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/vaanand"
+  }
+ },
+ "parag-agrawal": {
+  "image": "/founders/parag-agrawal.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/parag-agrawal-5a14742a",
+   "x": "https://x.com/paraga",
+   "wikipedia": "https://en.wikipedia.org/wiki/Parag_Agrawal"
+  }
+ },
+ "michael-truell": {
+  "image": "/founders/michael-truell.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/michael-t-5b1bbb122",
+   "x": "https://x.com/mntruell",
+   "github": "https://github.com/truell20",
+   "website": "https://mntruell.com/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Michael_Truell"
+  }
+ },
+ "sualeh-asif": {
+  "image": "/founders/sualeh-asif.jpg",
+  "links": {
+   "x": "https://x.com/sualehasif996",
+   "github": "https://github.com/sualehasif",
+   "website": "https://sualehasif.me/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Sualeh_Asif"
+  }
+ },
+ "arvid-lunnemark": {
+  "links": {
+   "wikipedia": "https://en.wikipedia.org/wiki/Arvid_Lunnemark"
+  }
+ },
+ "aman-sanger": {
+  "image": "/founders/aman-sanger.jpg",
+  "links": {
+   "x": "https://x.com/amanrsanger",
+   "github": "https://github.com/Sanger2000",
+   "website": "https://amansanger.com/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Aman_Sanger"
+  }
+ },
+ "igor-babuschkin": {
+  "image": "/founders/igor-babuschkin.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/igor-babuschkin-9bb5bab6",
+   "x": "https://x.com/ibab",
+   "github": "https://github.com/ibab"
+  }
+ },
+ "jimmy-ba": {
+  "links": {
+   "website": "https://jimmylba.github.io/"
+  }
+ },
+ "greg-yang": {
+  "image": "/founders/greg-yang.jpg",
+  "links": {
+   "x": "https://x.com/TheGregYang"
+  }
+ },
+ "yuhuai-wu": {
+  "image": "/founders/yuhuai-wu.jpg",
+  "links": {
+   "x": "https://x.com/Yuhu_ai_",
+   "website": "https://yuhuaiwu.github.io/"
+  }
+ },
+ "christian-szegedy": {
+  "image": "/founders/christian-szegedy.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/christian-szegedy-bb284816",
+   "x": "https://x.com/chrszegedy"
+  }
+ },
+ "toby-pohlen": {
+  "image": "/founders/toby-pohlen.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/toby-pohlen-a22254104",
+   "x": "https://x.com/TobyPhln"
+  }
+ },
+ "guodong-zhang": {
+  "image": "/founders/guodong-zhang.jpg",
+  "links": {
+   "x": "https://x.com/Guodzh"
+  }
+ },
+ "zihang-dai": {
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/zihang-dai-ab048336",
+   "x": "https://x.com/ZihangDai",
+   "github": "https://github.com/zihangdai"
+  }
+ },
+ "manuel-kroiss": {
+  "links": {
+   "x": "https://x.com/makro_ai"
+  }
+ },
+ "kyle-kosic": {
+  "image": "/founders/kyle-kosic.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/kylekosic",
+   "x": "https://x.com/kylekosic",
+   "wikipedia": "https://en.wikipedia.org/wiki/Kyle_Kosic"
+  }
+ },
+ "ross-nordeen": {
+  "image": "/founders/ross-nordeen.jpg",
+  "links": {
+   "x": "https://x.com/rpoo"
+  }
+ },
+ "matan-grinberg": {
+  "image": "/founders/matan-grinberg.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/matan-grinberg-19835aa9",
+   "x": "https://x.com/matanSF"
+  }
+ },
+ "eno-reyes": {
+  "image": "/founders/eno-reyes.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/enoreyes",
+   "x": "https://x.com/EnoReyes",
+   "github": "https://github.com/enoreyes"
+  }
+ },
+ "karri-saarinen": {
+  "image": "/founders/karri-saarinen.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/karrisaarinen",
+   "x": "https://x.com/karrisaarinen",
+   "website": "https://karrisaarinen.com/"
+  }
+ },
+ "jori-lallo": {
+  "links": {
+   "x": "https://x.com/jorilallo",
+   "github": "https://github.com/jorilallo"
+  }
+ },
+ "tuomas-artman": {
+  "image": "/founders/tuomas-artman.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/tuomasartman",
+   "x": "https://x.com/artman"
+  }
+ },
+ "dan-ashton": {
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/dashton-"
+  }
+ },
+ "mircea-pasoi": {
+  "image": "/founders/mircea-pasoi.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/mirceapasoi",
+   "github": "https://github.com/mirceapasoi"
+  }
+ },
+ "revant-kapoor": {
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/revantk"
+  }
+ },
+ "eric-wu": {
+  "image": "/founders/eric-wu.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/ericwu01",
+   "x": "https://x.com/ericwu01"
+  }
+ },
+ "brendan-foody": {
+  "image": "/founders/brendan-foody.jpg",
+  "links": {
+   "x": "https://x.com/BrendanFoody"
+  }
+ },
+ "surya-midha": {
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/suryamidha"
+  }
+ },
+ "arthur-mensch": {
+  "image": "/founders/arthur-mensch.jpg",
+  "imageCredit": {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Arthur_Mensch.png"
+  },
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/arthur-mensch",
+   "x": "https://x.com/arthurmensch",
+   "github": "https://github.com/arthurmensch",
+   "wikipedia": "https://en.wikipedia.org/wiki/Arthur_Mensch"
+  }
+ },
+ "guillaume-lample": {
+  "image": "/founders/guillaume-lample.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/guillaume-lample-7821095b",
+   "x": "https://x.com/guillaumelample",
+   "github": "https://github.com/glample"
+  }
+ },
+ "bret-taylor": {
+  "image": "/founders/bret-taylor.jpg",
+  "imageCredit": {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Bret_Taylor_-_TechCrunch_Real-Time_Stream_Crunchup_-_2009.jpg"
+  },
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/brettaylor",
+   "x": "https://x.com/btaylor",
+   "website": "http://bret.appspot.com/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Bret_Taylor"
+  }
+ },
+ "clay-bavor": {
+  "image": "/founders/clay-bavor.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/claybavor",
+   "x": "https://x.com/claybavor"
+  }
+ },
+ "raaz-dwivedi": {
+  "image": "/founders/raaz-dwivedi.jpg",
+  "links": {
+   "x": "https://x.com/raazdwivedi",
+   "github": "https://github.com/raazdwivedi"
+  }
+ },
+ "raj-agrawal": {
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/raj-agrawal"
+  }
+ },
+ "dave-ferguson": {
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/dave-ferguson-565b974"
+  }
+ },
+ "jiajun-zhu": {
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/jiajun"
+  }
+ },
+ "david-luan": {
+  "image": "/founders/david-luan.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/jluan",
+   "x": "https://x.com/jluan"
+  }
+ },
+ "niki-parmar": {
+  "image": "/founders/niki-parmar.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/nikiparmar",
+   "x": "https://x.com/nikiparmar09",
+   "github": "https://github.com/nikiparmar"
+  }
+ },
+ "ashish-vaswani": {
+  "image": "/founders/ashish-vaswani.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/ashish-vaswani-99892181",
+   "x": "https://x.com/ashVaswani",
+   "wikipedia": "https://en.wikipedia.org/wiki/Ashish_Vaswani"
+  }
+ },
+ "augustus-odena": {
+  "image": "/founders/augustus-odena.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/augustus-odena-46b162140",
+   "x": "https://x.com/gstsdn",
+   "github": "https://github.com/DoctorTeeth",
+   "website": "https://www.augustusodena.com/"
+  }
+ },
+ "anmol-gulati": {
+  "image": "/founders/anmol-gulati.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/anmol01gulati",
+   "x": "https://x.com/anmol01gulati"
+  }
+ },
+ "erich-elsen": {
+  "links": {
+   "x": "https://x.com/erich_elsen"
+  }
+ },
+ "maxwell-nye": {
+  "image": "/founders/maxwell-nye.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/maxwell-nye-279b81b6",
+   "x": "https://x.com/Maxwell_Nye"
+  }
+ },
+ "kelsey-szot-schroeder": {
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/kelseyschroeder"
+  }
+ },
+ "mati-staniszewski": {
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/matiii",
+   "wikipedia": "https://en.wikipedia.org/wiki/Mati_Staniszewski"
+  }
+ },
+ "piotr-dabkowski": {
+  "image": "/founders/piotr-dabkowski.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/piotr-dabkowski-50222bba",
+   "x": "https://x.com/dabkowski_piotr",
+   "github": "https://github.com/PiotrDabkowski",
+   "wikipedia": "https://en.wikipedia.org/wiki/Piotr_D%C4%85bkowski"
+  }
+ },
+ "cristobal-valenzuela": {
+  "image": "/founders/cristobal-valenzuela.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/cvalenzuelab",
+   "x": "https://x.com/c_valenzuelab",
+   "github": "https://github.com/cvalenzuela",
+   "wikipedia": "https://en.wikipedia.org/wiki/Crist%C3%B3bal_Valenzuela"
+  }
+ },
+ "anastasis-germanidis": {
+  "image": "/founders/anastasis-germanidis.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/agermanidis",
+   "x": "https://x.com/agermanidis"
+  }
+ },
+ "alejandro-matamala-ortiz": {
+  "image": "/founders/alejandro-matamala-ortiz.jpg",
+  "links": {
+   "x": "https://x.com/matamalaortiz"
+  }
+ },
+ "nini-hamrick": {
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/nini-hamrick"
+  }
+ },
+ "brett-granberg": {
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/brett-granberg"
+  }
+ },
+ "shivdev-rao": {
+  "image": "/founders/shivdev-rao.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/shivdevrao",
+   "x": "https://x.com/ShivdevRao"
+  }
+ },
+ "sandeep-konam": {
+  "image": "/founders/sandeep-konam.jpg",
+  "links": {
+   "x": "https://x.com/sandeepkonam"
+  }
+ },
+ "florian-metze": {
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/florianmetze"
+  }
+ },
+ "zachary-lipton": {
+  "image": "/founders/zachary-lipton.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/zacharylipton",
+   "x": "https://x.com/zacharylipton",
+   "website": "https://www.zacharylipton.com/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Zachary_Lipton"
+  }
+ },
+ "andy-moreland": {
+  "links": {
+   "github": "https://github.com/andymoreland"
+  }
+ },
+ "cameron-mccord": {
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/cameron-mccord"
+  }
+ },
+ "jason-hoch": {
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/jason-hoch"
+  }
+ },
+ "karan-goel": {
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/krandiash"
+  }
+ },
+ "albert-gu": {
+  "image": "/founders/albert-gu.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/albert-gu-8ab677139",
+   "x": "https://x.com/_albertgu",
+   "github": "https://github.com/albertfgu"
+  }
+ },
+ "arjun-desai": {
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/arjun-desai-4a731ba4"
+  }
+ },
+ "brandon-yang": {
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/bcyang"
+  }
+ },
+ "barry-mccardel": {
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/barrymccardel"
+  }
+ },
+ "caitlin-colgrove": {
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/colgrove"
+  }
+ },
+ "glen-takahashi": {
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/glentakahashi"
+  }
+ },
+ "gil-feig": {
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/gilfeig"
+  }
+ },
+ "shensi-ding": {
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/shensiding",
+   "x": "https://x.com/shensi_"
+  }
+ },
+ "grant-lafontaine": {
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/grantlafontaine"
+  }
+ },
+ "logan-head": {
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/logan-head-b0866615"
+  }
+ },
+ "sammy-sidhu": {
+  "image": "/founders/sammy-sidhu.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/sammy-sidhu",
+   "x": "https://x.com/sammy_sidhu",
+   "github": "https://github.com/samster25"
+  }
+ },
+ "max-rhodes": {
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/max-rhodes"
+  }
+ },
+ "marcelo-cortes": {
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/marcelo-cortes-b34317"
+  }
+ },
+ "jeffrey-kolovson": {
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/jeffreykolovson"
+  }
+ },
+ "wei-lin-chiang": {
+  "links": {
+   "website": "https://infwinston.github.io"
+  }
+ },
+ "ion-stoica": {
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/ionstoica",
+   "website": "https://people.eecs.berkeley.edu/~istoica/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Ion_Stoica"
+  }
+ },
+ "boris-sofman": {
+  "image": "/founders/boris-sofman.jpg",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/bsofman",
+   "x": "https://x.com/bsofman"
+  }
+ }
+}

@@ -1,0 +1,4497 @@
+[
+ {
+  "slug": "ilya-sutskever",
+  "name": "Ilya Sutskever",
+  "roles": [
+   {
+    "rank": 1,
+    "roster": "core",
+    "note": "Toronto degrees and earlier Open University of Israel undergraduate study.",
+    "source": "https://apnews.com/article/c6b48a3675fb3fb459859dece2b45499"
+   },
+   {
+    "rank": 3,
+    "roster": "core",
+    "note": "Toronto degrees and earlier Open University of Israel undergraduate study.",
+    "source": "https://openai.com/index/introducing-openai/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 1,
+    "school": "Toronto",
+    "status": "included",
+    "note": null,
+    "source": "https://www.youtube.com/watch?v=H1YoNlz2LxA"
+   },
+   {
+    "rank": 1,
+    "school": "Open University of Israel",
+    "status": "included",
+    "note": null,
+    "source": "https://www.youtube.com/watch?v=H1YoNlz2LxA"
+   },
+   {
+    "rank": 3,
+    "school": "Toronto",
+    "status": "included",
+    "note": null,
+    "source": "https://www.youtube.com/watch?v=H1YoNlz2LxA"
+   },
+   {
+    "rank": 3,
+    "school": "Open University of Israel",
+    "status": "included",
+    "note": null,
+    "source": "https://www.youtube.com/watch?v=H1YoNlz2LxA"
+   }
+  ]
+ },
+ {
+  "slug": "daniel-levy",
+  "name": "Daniel Levy",
+  "roles": [
+   {
+    "rank": 1,
+    "roster": "core",
+    "note": "His bio lists Lycée Louis-le-Grand as part of his undergraduate studies, followed by École Polytechnique degrees and Stanford doctoral study. Lycée refers to his postsecondary preparatory studies.",
+    "source": "https://apnews.com/article/c6b48a3675fb3fb459859dece2b45499"
+   }
+  ],
+  "education": [
+   {
+    "rank": 1,
+    "school": "Stanford",
+    "status": "included",
+    "note": null,
+    "source": "https://cs.stanford.edu/~danilevy/"
+   },
+   {
+    "rank": 1,
+    "school": "École Polytechnique",
+    "status": "included",
+    "note": null,
+    "source": "https://cs.stanford.edu/~danilevy/"
+   },
+   {
+    "rank": 1,
+    "school": "Lycée Louis-le-Grand",
+    "status": "excluded",
+    "note": "Preparatory classes at a secondary institution",
+    "source": "https://cs.stanford.edu/~danilevy/"
+   }
+  ]
+ },
+ {
+  "slug": "daniel-gross",
+  "name": "Daniel Gross",
+  "roles": [
+   {
+    "rank": 1,
+    "roster": "core",
+    "note": "College affiliation not publicly verified. His first-person early career account traces Jerusalem to Y Combinator and offers no college history.",
+    "source": "https://apnews.com/article/c6b48a3675fb3fb459859dece2b45499"
+   }
+  ],
+  "education": []
+ },
+ {
+  "slug": "dario-amodei",
+  "name": "Dario Amodei",
+  "roles": [
+   {
+    "rank": 2,
+    "roster": "core",
+    "note": "Attended Caltech before transferring to Stanford. Earned Princeton doctorate.",
+    "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+   }
+  ],
+  "education": [
+   {
+    "rank": 2,
+    "school": "Caltech",
+    "status": "included",
+    "note": null,
+    "source": "https://www.reuters.com/world/anti-war-physicist-ai-power-broker-amodei-takes-his-safety-approach-public-2026-11-19/"
+   },
+   {
+    "rank": 2,
+    "school": "Stanford",
+    "status": "included",
+    "note": null,
+    "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+   },
+   {
+    "rank": 2,
+    "school": "Princeton",
+    "status": "included",
+    "note": null,
+    "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+   }
+  ]
+ },
+ {
+  "slug": "daniela-amodei",
+  "name": "Daniela Amodei",
+  "roles": [
+   {
+    "rank": 2,
+    "roster": "core",
+    "note": "Verified undergraduate alumna.",
+    "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+   }
+  ],
+  "education": [
+   {
+    "rank": 2,
+    "school": "UC Santa Cruz",
+    "status": "included",
+    "note": null,
+    "source": "https://news.ucsc.edu/2026/04/alumna-and-anthropic-co-founder-daniela-amodei-and-civil-rights-activist-dolores-huerta-named-in-times-100-most-influential-people-of-2026/"
+   }
+  ]
+ },
+ {
+  "slug": "tom-brown",
+  "name": "Tom Brown",
+  "roles": [
+   {
+    "rank": 2,
+    "roster": "core",
+    "note": "MIT undergraduate major and MEng.",
+    "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+   }
+  ],
+  "education": [
+   {
+    "rank": 2,
+    "school": "MIT",
+    "status": "included",
+    "note": null,
+    "source": "https://investor.anthropic.com/leadership-governance/co-founders-executives/default.aspx"
+   }
+  ]
+ },
+ {
+  "slug": "jack-clark",
+  "name": "Jack Clark",
+  "roles": [
+   {
+    "rank": 2,
+    "roster": "core",
+    "note": "Public education record.",
+    "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+   }
+  ],
+  "education": [
+   {
+    "rank": 2,
+    "school": "University of East Anglia",
+    "status": "included",
+    "note": null,
+    "source": "https://www.linkedin.com/in/jack-clark-5a320317"
+   }
+  ]
+ },
+ {
+  "slug": "jared-kaplan",
+  "name": "Jared Kaplan",
+  "roles": [
+   {
+    "rank": 2,
+    "roster": "core",
+    "note": "Stanford undergraduate degree and Harvard doctorate.",
+    "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+   }
+  ],
+  "education": [
+   {
+    "rank": 2,
+    "school": "Stanford",
+    "status": "included",
+    "note": null,
+    "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+   },
+   {
+    "rank": 2,
+    "school": "Harvard",
+    "status": "included",
+    "note": null,
+    "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+   }
+  ]
+ },
+ {
+  "slug": "sam-mccandlish",
+  "name": "Sam McCandlish",
+  "roles": [
+   {
+    "rank": 2,
+    "roster": "core",
+    "note": "Brandeis undergraduate degree and Stanford doctorate.",
+    "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+   }
+  ],
+  "education": [
+   {
+    "rank": 2,
+    "school": "Brandeis",
+    "status": "included",
+    "note": null,
+    "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+   },
+   {
+    "rank": 2,
+    "school": "Stanford",
+    "status": "included",
+    "note": null,
+    "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+   }
+  ]
+ },
+ {
+  "slug": "chris-olah",
+  "name": "Chris Olah",
+  "roles": [
+   {
+    "rank": 2,
+    "roster": "core",
+    "note": "Mathematics study at Toronto; left without a degree.",
+    "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+   }
+  ],
+  "education": [
+   {
+    "rank": 2,
+    "school": "Toronto",
+    "status": "included",
+    "note": null,
+    "source": "https://fortune.com/2026/06/03/who-chris-olah-anthropic-cofounder-atheist-pope-leo-vatican-ai/"
+   }
+  ]
+ },
+ {
+  "slug": "benjamin-mann",
+  "name": "Benjamin Mann",
+  "roles": [
+   {
+    "rank": 2,
+    "roster": "alternative",
+    "note": "Columbia Engineering BS. Anthropic's filing acknowledges that he is often called a co-founder and excludes him from its formal Founder LLC definition.",
+    "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+   }
+  ],
+  "education": [
+   {
+    "rank": 2,
+    "school": "Columbia",
+    "status": "sensitivity",
+    "note": null,
+    "source": "https://www.crunchbase.com/person/benjamin-mann-3572"
+   }
+  ]
+ },
+ {
+  "slug": "sam-altman",
+  "name": "Sam Altman",
+  "roles": [
+   {
+    "rank": 3,
+    "roster": "core",
+    "note": "Attended Stanford and left.",
+    "source": "https://openai.com/index/introducing-openai/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 3,
+    "school": "Stanford",
+    "status": "included",
+    "note": null,
+    "source": "https://www.britannica.com/money/Sam-Altman"
+   }
+  ]
+ },
+ {
+  "slug": "greg-brockman",
+  "name": "Greg Brockman",
+  "roles": [
+   {
+    "rank": 3,
+    "roster": "core",
+    "note": "Attended Harvard and MIT and left.",
+    "source": "https://openai.com/index/introducing-openai/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 3,
+    "school": "Harvard",
+    "status": "included",
+    "note": null,
+    "source": "https://www.govinfo.gov/content/pkg/CHRG-115hhrg30877/pdf/CHRG-115hhrg30877.pdf"
+   },
+   {
+    "rank": 3,
+    "school": "MIT",
+    "status": "included",
+    "note": null,
+    "source": "https://www.govinfo.gov/content/pkg/CHRG-115hhrg30877/pdf/CHRG-115hhrg30877.pdf"
+   }
+  ]
+ },
+ {
+  "slug": "elon-musk",
+  "name": "Elon Musk",
+  "roles": [
+   {
+    "rank": 3,
+    "roster": "core",
+    "note": "Transferred from Queen’s to Penn. Stanford graduate admission does not establish attendance.",
+    "source": "https://openai.com/index/introducing-openai/"
+   },
+   {
+    "rank": 24,
+    "roster": "core",
+    "note": "xAI — Queen’s University before transferring to Penn, where he earned two degrees. Stanford admission reported, with enrollment unverified and disputed by reporting.",
+    "source": "https://arstechnica.com/information-technology/2023/07/musk-announces-new-ai-company-that-seeks-to-understand-the-universe/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 3,
+    "school": "Queen’s University",
+    "status": "included",
+    "note": null,
+    "source": "https://archive.computerhistory.org/resources/access/text/2014/03/102746849-05-01-acc.pdf"
+   },
+   {
+    "rank": 3,
+    "school": "Penn",
+    "status": "included",
+    "note": null,
+    "source": "https://www.sec.gov/Archives/edgar/data/1318605/000110465924053333/tm2326076d14_def14a.pdf"
+   },
+   {
+    "rank": 24,
+    "school": "Queen’s University",
+    "status": "included",
+    "note": null,
+    "source": "https://www.sec.gov/files/elon-musk-testimony-transcript.pdf"
+   },
+   {
+    "rank": 24,
+    "school": "Penn",
+    "status": "included",
+    "note": null,
+    "source": "https://www.sec.gov/Archives/edgar/data/1318605/000110465924053333/tm2326076d14_def14a.pdf"
+   }
+  ]
+ },
+ {
+  "slug": "trevor-blackwell",
+  "name": "Trevor Blackwell",
+  "roles": [
+   {
+    "rank": 3,
+    "roster": "core",
+    "note": "Carleton undergraduate degree and Harvard doctorate.",
+    "source": "https://openai.com/index/introducing-openai/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 3,
+    "school": "Carleton",
+    "status": "included",
+    "note": null,
+    "source": "https://people.equilar.com/bio/person/trevor-blackwell-y-combinator-management-llc/24284138"
+   },
+   {
+    "rank": 3,
+    "school": "Harvard",
+    "status": "included",
+    "note": null,
+    "source": "https://people.equilar.com/bio/person/trevor-blackwell-y-combinator-management-llc/24284138"
+   }
+  ]
+ },
+ {
+  "slug": "vicki-cheung",
+  "name": "Vicki Cheung",
+  "roles": [
+   {
+    "rank": 3,
+    "roster": "core",
+    "note": "Public education record.",
+    "source": "https://openai.com/index/introducing-openai/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 3,
+    "school": "Carnegie Mellon",
+    "status": "included",
+    "note": null,
+    "source": "https://www.crunchbase.com/person/vicki-cheung"
+   }
+  ]
+ },
+ {
+  "slug": "andrej-karpathy",
+  "name": "Andrej Karpathy",
+  "roles": [
+   {
+    "rank": 3,
+    "roster": "core",
+    "note": "Toronto undergraduate, UBC master’s and Stanford doctorate.",
+    "source": "https://openai.com/index/introducing-openai/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 3,
+    "school": "Toronto",
+    "status": "included",
+    "note": null,
+    "source": "https://karpathy.ai/lexicap/0003-large.html"
+   },
+   {
+    "rank": 3,
+    "school": "University of British Columbia",
+    "status": "included",
+    "note": null,
+    "source": "https://karpathy.ai/lexicap/0003-large.html"
+   },
+   {
+    "rank": 3,
+    "school": "Stanford",
+    "status": "included",
+    "note": null,
+    "source": "https://ai.stanford.edu/~karpathy/"
+   }
+  ]
+ },
+ {
+  "slug": "durk-kingma",
+  "name": "Durk Kingma",
+  "roles": [
+   {
+    "rank": 3,
+    "roster": "core",
+    "note": "Utrecht bachelor's and master's. Research and co-hosted master's thesis at NYU. Exchange semester at Sapienza. Amsterdam doctorate.",
+    "source": "https://openai.com/index/introducing-openai/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 3,
+    "school": "Utrecht University",
+    "status": "included",
+    "note": null,
+    "source": "https://dpkingma.com/files/resume.pdf"
+   },
+   {
+    "rank": 3,
+    "school": "NYU",
+    "status": "excluded",
+    "note": "Host for research and thesis; university enrollment unverified",
+    "source": "https://dpkingma.com/files/resume.pdf"
+   },
+   {
+    "rank": 3,
+    "school": "Sapienza University of Rome",
+    "status": "included",
+    "note": null,
+    "source": "https://dpkingma.com/files/resume.pdf"
+   },
+   {
+    "rank": 3,
+    "school": "University of Amsterdam",
+    "status": "included",
+    "note": null,
+    "source": "https://dpkingma.com/"
+   }
+  ]
+ },
+ {
+  "slug": "john-schulman",
+  "name": "John Schulman",
+  "roles": [
+   {
+    "rank": 3,
+    "roster": "core",
+    "note": "Caltech undergraduate study and UC Berkeley doctorate.",
+    "source": "https://openai.com/index/introducing-openai/"
+   },
+   {
+    "rank": 4,
+    "roster": "core",
+    "note": "Caltech undergraduate study and UC Berkeley doctorate.",
+    "source": "https://research.contrary.com/report/thinking-machines-lab"
+   }
+  ],
+  "education": [
+   {
+    "rank": 3,
+    "school": "Caltech",
+    "status": "included",
+    "note": null,
+    "source": "https://rll.berkeley.edu/SBRS2013/bios.html"
+   },
+   {
+    "rank": 3,
+    "school": "UC Berkeley",
+    "status": "included",
+    "note": null,
+    "source": "https://news.berkeley.edu/2023/04/20/chatgpt-architect-berkeley-alum-john-schulman-on-his-journey-with-ai/"
+   },
+   {
+    "rank": 4,
+    "school": "Caltech",
+    "status": "included",
+    "note": null,
+    "source": "https://rll.berkeley.edu/SBRS2013/bios.html"
+   },
+   {
+    "rank": 4,
+    "school": "UC Berkeley",
+    "status": "included",
+    "note": null,
+    "source": "https://news.berkeley.edu/2023/04/20/chatgpt-architect-berkeley-alum-john-schulman-on-his-journey-with-ai/"
+   }
+  ]
+ },
+ {
+  "slug": "pamela-vagata",
+  "name": "Pamela Vagata",
+  "roles": [
+   {
+    "rank": 3,
+    "roster": "core",
+    "note": "University of Washington undergraduate degree.",
+    "source": "https://openai.com/index/introducing-openai/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 3,
+    "school": "University of Washington",
+    "status": "included",
+    "note": null,
+    "source": "https://www.crunchbase.com/person/pamela-vagata"
+   }
+  ]
+ },
+ {
+  "slug": "wojciech-zaremba",
+  "name": "Wojciech Zaremba",
+  "roles": [
+   {
+    "rank": 3,
+    "roster": "core",
+    "note": "Mathematics and computer science studies at Warsaw and École Polytechnique, then NYU doctoral study.",
+    "source": "https://openai.com/index/introducing-openai/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 3,
+    "school": "University of Warsaw",
+    "status": "included",
+    "note": null,
+    "source": "https://en.uw.edu.pl/dr-wojciech-zaremba-visits-poland/"
+   },
+   {
+    "rank": 3,
+    "school": "École Polytechnique",
+    "status": "included",
+    "note": null,
+    "source": "https://en.uw.edu.pl/dr-wojciech-zaremba-visits-poland/"
+   },
+   {
+    "rank": 3,
+    "school": "NYU",
+    "status": "included",
+    "note": null,
+    "source": "https://foresight.org/people/wojciech-zaremba/"
+   }
+  ]
+ },
+ {
+  "slug": "mira-murati",
+  "name": "Mira Murati",
+  "roles": [
+   {
+    "rank": 4,
+    "roster": "core",
+    "note": "Undergraduate study at Colby and Dartmouth. Later Dartmouth honorary degree is separate.",
+    "source": "https://research.contrary.com/report/thinking-machines-lab"
+   }
+  ],
+  "education": [
+   {
+    "rank": 4,
+    "school": "Colby",
+    "status": "included",
+    "note": null,
+    "source": "https://ai.dartmouth.edu/people/mira-murati-thayer-12"
+   },
+   {
+    "rank": 4,
+    "school": "Dartmouth",
+    "status": "included",
+    "note": null,
+    "source": "https://ai.dartmouth.edu/people/mira-murati-thayer-12"
+   }
+  ]
+ },
+ {
+  "slug": "barret-zoph",
+  "name": "Barret Zoph",
+  "roles": [
+   {
+    "rank": 4,
+    "roster": "core",
+    "note": "Undergraduate degree at USC.",
+    "source": "https://research.contrary.com/report/thinking-machines-lab"
+   }
+  ],
+  "education": [
+   {
+    "rank": 4,
+    "school": "USC",
+    "status": "included",
+    "note": null,
+    "source": "https://viterbischool.usc.edu/news/2023/03/attention-is-all-you-need-usc-alumni-paved-path-for-chatgpt/"
+   }
+  ]
+ },
+ {
+  "slug": "lilian-weng",
+  "name": "Lilian Weng",
+  "roles": [
+   {
+    "rank": 4,
+    "roster": "core",
+    "note": "Peking undergraduate study and Indiana Bloomington doctorate.",
+    "source": "https://research.contrary.com/report/thinking-machines-lab"
+   }
+  ],
+  "education": [
+   {
+    "rank": 4,
+    "school": "Peking University",
+    "status": "included",
+    "note": null,
+    "source": "https://www.businessinsider.com/thinking-machines-lab-cofounder-lilian-weng-steps-down-stress-illness-2026-7"
+   },
+   {
+    "rank": 4,
+    "school": "Indiana University Bloomington",
+    "status": "included",
+    "note": null,
+    "source": "https://www.businessinsider.com/thinking-machines-lab-cofounder-lilian-weng-steps-down-stress-illness-2026-7"
+   }
+  ]
+ },
+ {
+  "slug": "andrew-tulloch",
+  "name": "Andrew Tulloch",
+  "roles": [
+   {
+    "rank": 4,
+    "roster": "core",
+    "note": "Self-reported mathematics study at both universities.",
+    "source": "https://research.contrary.com/report/thinking-machines-lab"
+   }
+  ],
+  "education": [
+   {
+    "rank": 4,
+    "school": "University of Sydney",
+    "status": "included",
+    "note": null,
+    "source": "https://tullo.ch/"
+   },
+   {
+    "rank": 4,
+    "school": "Cambridge",
+    "status": "included",
+    "note": null,
+    "source": "https://tullo.ch/"
+   }
+  ]
+ },
+ {
+  "slug": "luke-metz",
+  "name": "Luke Metz",
+  "roles": [
+   {
+    "rank": 4,
+    "roster": "core",
+    "note": "Olin undergraduate degree.",
+    "source": "https://research.contrary.com/report/thinking-machines-lab"
+   }
+  ],
+  "education": [
+   {
+    "rank": 4,
+    "school": "Olin College of Engineering",
+    "status": "included",
+    "note": null,
+    "source": "https://www.olin.edu/sites/default/files/2024-11/OlinCollege_AnnualReport2024.pdf"
+   }
+  ]
+ },
+ {
+  "slug": "qasar-younis",
+  "name": "Qasar Younis",
+  "roles": [
+   {
+    "rank": 5,
+    "roster": "core",
+    "note": "Kettering undergraduate degree and Harvard MBA.",
+    "source": "https://www.appliedintuition.com/about"
+   }
+  ],
+  "education": [
+   {
+    "rank": 5,
+    "school": "Kettering",
+    "status": "included",
+    "note": null,
+    "source": "https://www.weforum.org/people/qasar-younis"
+   },
+   {
+    "rank": 5,
+    "school": "Harvard",
+    "status": "included",
+    "note": null,
+    "source": "https://www.weforum.org/people/qasar-younis"
+   }
+  ]
+ },
+ {
+  "slug": "peter-ludwig",
+  "name": "Peter Ludwig",
+  "roles": [
+   {
+    "rank": 5,
+    "roster": "core",
+    "note": "University of Michigan computer science degrees.",
+    "source": "https://www.appliedintuition.com/about"
+   }
+  ],
+  "education": [
+   {
+    "rank": 5,
+    "school": "University of Michigan",
+    "status": "included",
+    "note": null,
+    "source": "https://www.appliedintuition.com/about"
+   }
+  ]
+ },
+ {
+  "slug": "erik-bernhardsson",
+  "name": "Erik Bernhardsson",
+  "roles": [
+   {
+    "rank": 6,
+    "roster": "core",
+    "note": "KTH MSc and time at TU Berlin during his KTH studies.",
+    "source": "https://modal.com/company"
+   }
+  ],
+  "education": [
+   {
+    "rank": 6,
+    "school": "KTH Royal Institute of Technology",
+    "status": "included",
+    "note": null,
+    "source": "https://erikbern.com/about"
+   },
+   {
+    "rank": 6,
+    "school": "TU Berlin",
+    "status": "included",
+    "note": null,
+    "source": "https://research-2.vercel.app/company/modal"
+   }
+  ]
+ },
+ {
+  "slug": "akshat-bubna",
+  "name": "Akshat Bubna",
+  "roles": [
+   {
+    "rank": 6,
+    "roster": "core",
+    "note": "Undergraduate math and computer science at MIT.",
+    "source": "https://modal.com/company"
+   }
+  ],
+  "education": [
+   {
+    "rank": 6,
+    "school": "MIT",
+    "status": "included",
+    "note": null,
+    "source": "https://research-2.vercel.app/company/modal"
+   }
+  ]
+ },
+ {
+  "slug": "jesse-zhang",
+  "name": "Jesse Zhang",
+  "roles": [
+   {
+    "rank": 7,
+    "roster": "core",
+    "note": "Harvard undergraduate computer science.",
+    "source": "https://decagon.ai/about"
+   }
+  ],
+  "education": [
+   {
+    "rank": 7,
+    "school": "Harvard",
+    "status": "included",
+    "note": null,
+    "source": "https://research.contrary.com/company/decagon"
+   }
+  ]
+ },
+ {
+  "slug": "ashwin-sreenivas",
+  "name": "Ashwin Sreenivas",
+  "roles": [
+   {
+    "rank": 7,
+    "roster": "core",
+    "note": "Stanford undergraduate and graduate computer science.",
+    "source": "https://decagon.ai/about"
+   }
+  ],
+  "education": [
+   {
+    "rank": 7,
+    "school": "Stanford",
+    "status": "included",
+    "note": null,
+    "source": "https://research.contrary.com/company/decagon"
+   }
+  ]
+ },
+ {
+  "slug": "demi-guo",
+  "name": "Demi Guo",
+  "roles": [
+   {
+    "rank": 8,
+    "roster": "core",
+    "note": "Harvard undergraduate and graduate degrees. Left Stanford doctoral study to found Pika.",
+    "source": "https://lsvp.com/company/pika/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 8,
+    "school": "Harvard",
+    "status": "included",
+    "note": null,
+    "source": "https://events.stanford.edu/event/demi-guo-entrepreneurial-thought-leaders-speaker-series-etl"
+   },
+   {
+    "rank": 8,
+    "school": "Stanford",
+    "status": "included",
+    "note": null,
+    "source": "https://events.stanford.edu/event/demi-guo-entrepreneurial-thought-leaders-speaker-series-etl"
+   }
+  ]
+ },
+ {
+  "slug": "chenlin-meng",
+  "name": "Chenlin Meng",
+  "roles": [
+   {
+    "rank": 8,
+    "roster": "core",
+    "note": "Stanford mathematics BS and doctoral study.",
+    "source": "https://lsvp.com/company/pika/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 8,
+    "school": "Stanford",
+    "status": "included",
+    "note": null,
+    "source": "https://chenlin9.github.io/"
+   }
+  ]
+ },
+ {
+  "slug": "lin-qiao",
+  "name": "Lin Qiao",
+  "roles": [
+   {
+    "rank": 9,
+    "roster": "core",
+    "note": "Documented attendance",
+    "source": "https://fireworks.ai/about"
+   }
+  ],
+  "education": [
+   {
+    "rank": 9,
+    "school": "Fudan",
+    "status": "included",
+    "note": null,
+    "source": "https://twimlai.com/network/lin-qiao/"
+   },
+   {
+    "rank": 9,
+    "school": "UC Santa Barbara",
+    "status": "included",
+    "note": null,
+    "source": "https://twimlai.com/network/lin-qiao/"
+   }
+  ]
+ },
+ {
+  "slug": "benny-yufei-chen",
+  "name": "Benny Yufei Chen",
+  "roles": [
+   {
+    "rank": 9,
+    "roster": "core",
+    "note": "Documented attendance",
+    "source": "https://fireworks.ai/about"
+   }
+  ],
+  "education": [
+   {
+    "rank": 9,
+    "school": "UCLA",
+    "status": "included",
+    "note": "Listed education, 2011–2015",
+    "source": "https://www.opensourceceo.com/p/benny-chen-interview"
+   }
+  ]
+ },
+ {
+  "slug": "dmytro-dzhulgakov",
+  "name": "Dmytro Dzhulgakov",
+  "roles": [
+   {
+    "rank": 9,
+    "roster": "core",
+    "note": "Documented attendance",
+    "source": "https://fireworks.ai/about"
+   }
+  ],
+  "education": [
+   {
+    "rank": 9,
+    "school": "Kharkiv Polytechnic Institute",
+    "status": "included",
+    "note": null,
+    "source": "https://www.linkedin.com/in/dzhulgakov"
+   }
+  ]
+ },
+ {
+  "slug": "pawel-garbacki",
+  "name": "Pawel Garbacki",
+  "roles": [
+   {
+    "rank": 9,
+    "roster": "core",
+    "note": "Documented attendance",
+    "source": "https://fireworks.ai/about"
+   }
+  ],
+  "education": [
+   {
+    "rank": 9,
+    "school": "Vrije Universiteit Amsterdam",
+    "status": "included",
+    "note": null,
+    "source": "https://pure.tue.nl/ws/files/3644747/Metis255839.pdf"
+   },
+   {
+    "rank": 9,
+    "school": "University of Warsaw",
+    "status": "included",
+    "note": null,
+    "source": "https://pure.tue.nl/ws/files/3644747/Metis255839.pdf"
+   },
+   {
+    "rank": 9,
+    "school": "TU Delft",
+    "status": "included",
+    "note": null,
+    "source": "https://pure.tue.nl/ws/files/3644747/Metis255839.pdf"
+   }
+  ]
+ },
+ {
+  "slug": "dmytro-ivchenko",
+  "name": "Dmytro Ivchenko",
+  "roles": [
+   {
+    "rank": 9,
+    "roster": "core",
+    "note": "Documented attendance",
+    "source": "https://fireworks.ai/about"
+   }
+  ],
+  "education": [
+   {
+    "rank": 9,
+    "school": "Kyiv Polytechnic Institute",
+    "status": "included",
+    "note": null,
+    "source": "https://www.linkedin.com/in/dmytroivchenko"
+   }
+  ]
+ },
+ {
+  "slug": "james-reed",
+  "name": "James Reed",
+  "roles": [
+   {
+    "rank": 9,
+    "roster": "core",
+    "note": "Documented attendance",
+    "source": "https://fireworks.ai/about"
+   }
+  ],
+  "education": [
+   {
+    "rank": 9,
+    "school": "Virginia Tech",
+    "status": "included",
+    "note": null,
+    "source": "https://theorg.com/org/fireworks-ai/person/james-reed"
+   }
+  ]
+ },
+ {
+  "slug": "chenyu-zhao",
+  "name": "Chenyu Zhao",
+  "roles": [
+   {
+    "rank": 9,
+    "roster": "core",
+    "note": "Documented attendance",
+    "source": "https://fireworks.ai/about"
+   }
+  ],
+  "education": [
+   {
+    "rank": 9,
+    "school": "UC Berkeley",
+    "status": "included",
+    "note": null,
+    "source": "https://www.crunchbase.com/person/chenyu-zhao-f139"
+   }
+  ]
+ },
+ {
+  "slug": "aidan-gomez",
+  "name": "Aidan Gomez",
+  "roles": [
+   {
+    "rank": 10,
+    "roster": "core",
+    "note": "Documented attendance",
+    "source": "https://cohere.com/about"
+   }
+  ],
+  "education": [
+   {
+    "rank": 10,
+    "school": "Toronto",
+    "status": "included",
+    "note": null,
+    "source": "https://aidangomez.ca/"
+   },
+   {
+    "rank": 10,
+    "school": "Oxford",
+    "status": "included",
+    "note": null,
+    "source": "https://oatml.cs.ox.ac.uk/members/aidan_gomez/"
+   }
+  ]
+ },
+ {
+  "slug": "nick-frosst",
+  "name": "Nick Frosst",
+  "roles": [
+   {
+    "rank": 10,
+    "roster": "core",
+    "note": "Documented attendance",
+    "source": "https://cohere.com/about"
+   }
+  ],
+  "education": [
+   {
+    "rank": 10,
+    "school": "Toronto",
+    "status": "included",
+    "note": null,
+    "source": "https://nickfrosst.com/"
+   }
+  ]
+ },
+ {
+  "slug": "ivan-zhang",
+  "name": "Ivan Zhang",
+  "roles": [
+   {
+    "rank": 10,
+    "roster": "core",
+    "note": "Documented attendance; left university before graduation",
+    "source": "https://cohere.com/about"
+   }
+  ],
+  "education": [
+   {
+    "rank": 10,
+    "school": "Toronto",
+    "status": "included",
+    "note": null,
+    "source": "https://cdhowe.org/our-people/ivan-zhang/"
+   }
+  ]
+ },
+ {
+  "slug": "arvind-jain",
+  "name": "Arvind Jain",
+  "roles": [
+   {
+    "rank": 11,
+    "roster": "core",
+    "note": "Documented attendance",
+    "source": "https://www.glean.com/press/glean-raises-150m-series-f-at-7-2b-valuation-to-transform-how-companies-use-ai-to-accelerate-innovation"
+   }
+  ],
+  "education": [
+   {
+    "rank": 11,
+    "school": "IIT Delhi",
+    "status": "included",
+    "note": null,
+    "source": "https://www.glean.com/about"
+   },
+   {
+    "rank": 11,
+    "school": "University of Washington",
+    "status": "included",
+    "note": null,
+    "source": "https://www.glean.com/about"
+   }
+  ]
+ },
+ {
+  "slug": "t-r-vishwanath",
+  "name": "T. R. Vishwanath",
+  "roles": [
+   {
+    "rank": 11,
+    "roster": "core",
+    "note": "Documented attendance",
+    "source": "https://www.glean.com/press/glean-raises-150m-series-f-at-7-2b-valuation-to-transform-how-companies-use-ai-to-accelerate-innovation"
+   }
+  ],
+  "education": [
+   {
+    "rank": 11,
+    "school": "IIT Delhi",
+    "status": "included",
+    "note": null,
+    "source": "https://www.glean.com/about"
+   },
+   {
+    "rank": 11,
+    "school": "UT Austin",
+    "status": "included",
+    "note": null,
+    "source": "https://www.glean.com/about"
+   }
+  ]
+ },
+ {
+  "slug": "piyush-prahladka",
+  "name": "Piyush Prahladka",
+  "roles": [
+   {
+    "rank": 11,
+    "roster": "core",
+    "note": "Documented attendance",
+    "source": "https://www.glean.com/press/glean-raises-150m-series-f-at-7-2b-valuation-to-transform-how-companies-use-ai-to-accelerate-innovation"
+   }
+  ],
+  "education": [
+   {
+    "rank": 11,
+    "school": "IIT Bombay",
+    "status": "included",
+    "note": null,
+    "source": "https://www.linkedin.com/in/piyush-prahladka"
+   }
+  ]
+ },
+ {
+  "slug": "tony-gentilcore",
+  "name": "Tony Gentilcore",
+  "roles": [
+   {
+    "rank": 11,
+    "roster": "core",
+    "note": "Documented attendance",
+    "source": "https://www.glean.com/press/glean-raises-150m-series-f-at-7-2b-valuation-to-transform-how-companies-use-ai-to-accelerate-innovation"
+   }
+  ],
+  "education": [
+   {
+    "rank": 11,
+    "school": "Saint Louis University",
+    "status": "included",
+    "note": null,
+    "source": "https://www.glean.com/about"
+   }
+  ]
+ },
+ {
+  "slug": "harrison-chase",
+  "name": "Harrison Chase",
+  "roles": [
+   {
+    "rank": 12,
+    "roster": "core",
+    "note": "Documented attendance",
+    "source": "https://www.langchain.com/about"
+   }
+  ],
+  "education": [
+   {
+    "rank": 12,
+    "school": "Harvard",
+    "status": "included",
+    "note": null,
+    "source": "https://www.latent.space/p/langchain"
+   }
+  ]
+ },
+ {
+  "slug": "ankush-gola",
+  "name": "Ankush Gola",
+  "roles": [
+   {
+    "rank": 12,
+    "roster": "core",
+    "note": "Documented attendance",
+    "source": "https://www.langchain.com/about"
+   }
+  ],
+  "education": [
+   {
+    "rank": 12,
+    "school": "Princeton",
+    "status": "included",
+    "note": null,
+    "source": "https://ai.princeton.edu/news/2026/watch-langchain-co-founder-cto-comes-campus-founders-talk-series"
+   }
+  ]
+ },
+ {
+  "slug": "eric-glyman",
+  "name": "Eric Glyman",
+  "roles": [
+   {
+    "rank": 13,
+    "roster": "core",
+    "note": "Documented attendance",
+    "source": "https://www.forbes.com/sites/stevenli1/2022/11/14/they-built-ramp-into-an-8-billion-company-in-under-4-years-the-inside-story-of-how-they-did-it/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 13,
+    "school": "Harvard",
+    "status": "included",
+    "note": null,
+    "source": "https://ramp.com/authors/eric-glyman"
+   }
+  ]
+ },
+ {
+  "slug": "karim-atiyeh",
+  "name": "Karim Atiyeh",
+  "roles": [
+   {
+    "rank": 13,
+    "roster": "core",
+    "note": "Documented attendance",
+    "source": "https://www.forbes.com/sites/stevenli1/2022/11/14/they-built-ramp-into-an-8-billion-company-in-under-4-years-the-inside-story-of-how-they-did-it/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 13,
+    "school": "Harvard",
+    "status": "included",
+    "note": null,
+    "source": "https://ramp.com/authors/karim-atiyeh"
+   }
+  ]
+ },
+ {
+  "slug": "gene-lee",
+  "name": "Gene Lee",
+  "roles": [
+   {
+    "rank": 13,
+    "roster": "core",
+    "note": "Documented attendance",
+    "source": "https://www.forbes.com/sites/stevenli1/2022/11/14/they-built-ramp-into-an-8-billion-company-in-under-4-years-the-inside-story-of-how-they-did-it/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 13,
+    "school": "University of Chicago",
+    "status": "included",
+    "note": null,
+    "source": "https://www.linkedin.com/in/genejaelee"
+   }
+  ]
+ },
+ {
+  "slug": "vipul-ved-prakash",
+  "name": "Vipul Ved Prakash",
+  "roles": [
+   {
+    "rank": 14,
+    "roster": "core",
+    "note": "Documented attendance; left college before graduation",
+    "source": "https://www.together.ai/blog/seed-funding"
+   }
+  ],
+  "education": [
+   {
+    "rank": 14,
+    "school": "St. Stephen’s College, Delhi",
+    "status": "included",
+    "note": null,
+    "source": "https://www.business-standard.com/article/beyond-business/newsmaker-vipul-ved-prakash-rishab-aiyer-ghosh-113120501190_1.html"
+   }
+  ]
+ },
+ {
+  "slug": "ce-zhang",
+  "name": "Ce Zhang",
+  "roles": [
+   {
+    "rank": 14,
+    "roster": "core",
+    "note": "Documented attendance",
+    "source": "https://www.together.ai/blog/seed-funding"
+   }
+  ],
+  "education": [
+   {
+    "rank": 14,
+    "school": "Peking University",
+    "status": "included",
+    "note": null,
+    "source": "https://zhangce.github.io/"
+   },
+   {
+    "rank": 14,
+    "school": "University of Wisconsin–Madison",
+    "status": "included",
+    "note": null,
+    "source": "https://cs.uchicago.edu/people/ce-zhang/"
+   }
+  ]
+ },
+ {
+  "slug": "christopher-re",
+  "name": "Christopher Ré",
+  "roles": [
+   {
+    "rank": 14,
+    "roster": "core",
+    "note": "Documented attendance",
+    "source": "https://www.together.ai/blog/seed-funding"
+   },
+   {
+    "rank": 43,
+    "roster": "alternative",
+    "note": "Founding team academic advisor credited as a co-founder by Contrary and by Fortune as on the founding team. The current company page lists four others. Stanford is a faculty appointment.",
+    "source": "https://research.contrary.com/report/cartesia"
+   }
+  ],
+  "education": [
+   {
+    "rank": 14,
+    "school": "Cornell",
+    "status": "included",
+    "note": null,
+    "source": "https://cs.stanford.edu/people/chrismre/papers/re_thesis.pdf"
+   },
+   {
+    "rank": 14,
+    "school": "University of Washington",
+    "status": "included",
+    "note": null,
+    "source": "https://cs.stanford.edu/people/chrismre/papers/re_thesis.pdf"
+   },
+   {
+    "rank": 43,
+    "school": "Cornell",
+    "status": "sensitivity",
+    "note": null,
+    "source": "https://cs.stanford.edu/people/chrismre/papers/re_thesis.pdf"
+   },
+   {
+    "rank": 43,
+    "school": "University of Washington",
+    "status": "sensitivity",
+    "note": null,
+    "source": "https://cs.stanford.edu/people/chrismre/papers/re_thesis.pdf"
+   }
+  ]
+ },
+ {
+  "slug": "percy-liang",
+  "name": "Percy Liang",
+  "roles": [
+   {
+    "rank": 14,
+    "roster": "core",
+    "note": "Documented attendance",
+    "source": "https://www.together.ai/blog/seed-funding"
+   }
+  ],
+  "education": [
+   {
+    "rank": 14,
+    "school": "MIT",
+    "status": "included",
+    "note": null,
+    "source": "https://engineering.stanford.edu/people/percy-liang"
+   },
+   {
+    "rank": 14,
+    "school": "UC Berkeley",
+    "status": "included",
+    "note": null,
+    "source": "https://engineering.stanford.edu/people/percy-liang"
+   }
+  ]
+ },
+ {
+  "slug": "tri-dao",
+  "name": "Tri Dao",
+  "roles": [
+   {
+    "rank": 14,
+    "roster": "core",
+    "note": "Documented attendance",
+    "source": "https://www.together.ai/about-us"
+   }
+  ],
+  "education": [
+   {
+    "rank": 14,
+    "school": "Stanford",
+    "status": "included",
+    "note": null,
+    "source": "https://www.cs.princeton.edu/people/profile/td8762"
+   }
+  ]
+ },
+ {
+  "slug": "steven-hao",
+  "name": "Steven Hao",
+  "roles": [
+   {
+    "rank": 15,
+    "roster": "core",
+    "note": "Documented attendance",
+    "source": "https://www.davidsenra.com/episode/scott-wu"
+   }
+  ],
+  "education": [
+   {
+    "rank": 15,
+    "school": "MIT",
+    "status": "included",
+    "note": null,
+    "source": "https://www.crunchbase.com/person/steven-hao-250f"
+   }
+  ]
+ },
+ {
+  "slug": "walden-yan",
+  "name": "Walden Yan",
+  "roles": [
+   {
+    "rank": 15,
+    "roster": "core",
+    "note": "Documented attendance; left university before graduation",
+    "source": "https://www.davidsenra.com/episode/scott-wu"
+   }
+  ],
+  "education": [
+   {
+    "rank": 15,
+    "school": "Harvard",
+    "status": "included",
+    "note": null,
+    "source": "https://www.forbes.com/sites/richardnieva/2026/01/31/vibe-coding-startup-cognition-mints-another-ai-billionaire/"
+   }
+  ]
+ },
+ {
+  "slug": "scott-wu",
+  "name": "Scott Wu",
+  "roles": [
+   {
+    "rank": 15,
+    "roster": "core",
+    "note": "Documented attendance; left university before graduation",
+    "source": "https://www.davidsenra.com/episode/scott-wu"
+   }
+  ],
+  "education": [
+   {
+    "rank": 15,
+    "school": "Harvard",
+    "status": "included",
+    "note": null,
+    "source": "https://www.davidsenra.com/episode/scott-wu"
+   }
+  ]
+ },
+ {
+  "slug": "gabe-pereyra",
+  "name": "Gabe Pereyra",
+  "roles": [
+   {
+    "rank": 16,
+    "roster": "core",
+    "note": "Documented attendance; Oxford PhD study reported without a completed degree",
+    "source": "https://www.harvey.ai/blog/harveys-three-year-anniversary"
+   }
+  ],
+  "education": [
+   {
+    "rank": 16,
+    "school": "USC",
+    "status": "included",
+    "note": null,
+    "source": "https://www.harvey.ai/blog/author/gabe-pereyra"
+   },
+   {
+    "rank": 16,
+    "school": "Oxford",
+    "status": "included",
+    "note": null,
+    "source": "https://www.harvey.ai/blog/author/gabe-pereyra"
+   }
+  ]
+ },
+ {
+  "slug": "winston-weinberg",
+  "name": "Winston Weinberg",
+  "roles": [
+   {
+    "rank": 16,
+    "roster": "core",
+    "note": "Documented attendance",
+    "source": "https://www.harvey.ai/blog/harveys-three-year-anniversary"
+   }
+  ],
+  "education": [
+   {
+    "rank": 16,
+    "school": "Kenyon College",
+    "status": "included",
+    "note": null,
+    "source": "https://www.harvey.ai/blog/author/winston-weinberg"
+   },
+   {
+    "rank": 16,
+    "school": "USC",
+    "status": "included",
+    "note": null,
+    "source": "https://www.harvey.ai/blog/author/winston-weinberg"
+   }
+  ]
+ },
+ {
+  "slug": "lucy-guo",
+  "name": "Lucy Guo",
+  "roles": [
+   {
+    "rank": 17,
+    "roster": "core",
+    "note": "Attended Carnegie Mellon before leaving without a degree.",
+    "source": "https://www.ycombinator.com/companies/scale-ai"
+   }
+  ],
+  "education": [
+   {
+    "rank": 17,
+    "school": "Carnegie Mellon",
+    "status": "included",
+    "note": null,
+    "source": "https://www.ycombinator.com/founders/lucy-guo"
+   }
+  ]
+ },
+ {
+  "slug": "alexandr-wang",
+  "name": "Alexandr Wang",
+  "roles": [
+   {
+    "rank": 17,
+    "roster": "core",
+    "note": "Enrolled at MIT before leaving to start Scale AI.",
+    "source": "https://www.ycombinator.com/companies/scale-ai"
+   }
+  ],
+  "education": [
+   {
+    "rank": 17,
+    "school": "MIT",
+    "status": "included",
+    "note": null,
+    "source": "https://docs.house.gov/meetings/IF/IF00/20250409/118133/HHRG-119-IF00-Wstate-WangA-20250409.pdf"
+   }
+  ]
+ },
+ {
+  "slug": "aravind-srinivas",
+  "name": "Aravind Srinivas",
+  "roles": [
+   {
+    "rank": 18,
+    "roster": "core",
+    "note": "Dual degree at IIT Madras and PhD at UC Berkeley.",
+    "source": "https://laude.vc/portfolio/perplexity"
+   }
+  ],
+  "education": [
+   {
+    "rank": 18,
+    "school": "IIT Madras",
+    "status": "included",
+    "note": null,
+    "source": "https://acr.iitm.ac.in/latestyaas/dr-aravind-srinivas/"
+   },
+   {
+    "rank": 18,
+    "school": "UC Berkeley",
+    "status": "included",
+    "note": null,
+    "source": "https://engineering.berkeley.edu/news/2025/03/berkeley-alum-wants-to-make-the-planet-smarter/"
+   }
+  ]
+ },
+ {
+  "slug": "andy-konwinski",
+  "name": "Andy Konwinski",
+  "roles": [
+   {
+    "rank": 18,
+    "roster": "core",
+    "note": "Studied at UW–Oshkosh before his UW–Madison bachelor's and UC Berkeley graduate degrees.",
+    "source": "https://laude.vc/portfolio/perplexity"
+   }
+  ],
+  "education": [
+   {
+    "rank": 18,
+    "school": "University of Wisconsin–Oshkosh",
+    "status": "included",
+    "note": null,
+    "source": "https://dealroom.co/people/andy-konwinski/"
+   },
+   {
+    "rank": 18,
+    "school": "University of Wisconsin–Madison",
+    "status": "included",
+    "note": null,
+    "source": "https://www.uwalumni.com/news/andy-konwinski/"
+   },
+   {
+    "rank": 18,
+    "school": "UC Berkeley",
+    "status": "included",
+    "note": null,
+    "source": "https://engineering.berkeley.edu/news/2025/03/berkeley-alum-wants-to-make-the-planet-smarter/"
+   }
+  ]
+ },
+ {
+  "slug": "denis-yarats",
+  "name": "Denis Yarats",
+  "roles": [
+   {
+    "rank": 18,
+    "roster": "core",
+    "note": "Undergraduate study at Belarusian State University and doctorate at NYU.",
+    "source": "https://laude.vc/portfolio/perplexity"
+   }
+  ],
+  "education": [
+   {
+    "rank": 18,
+    "school": "Belarusian State University",
+    "status": "included",
+    "note": null,
+    "source": "https://devby.io/news/denis-yaretc"
+   },
+   {
+    "rank": 18,
+    "school": "NYU",
+    "status": "included",
+    "note": null,
+    "source": "https://entrepreneur.nyu.edu/blog/2025/10/23/from-research-to-real-world-impact-denis-yarats-courant-and-perplexity/"
+   }
+  ]
+ },
+ {
+  "slug": "johnny-ho",
+  "name": "Johnny Ho",
+  "roles": [
+   {
+    "rank": 18,
+    "roster": "core",
+    "note": "Harvard degree in math and computer science.",
+    "source": "https://laude.vc/portfolio/perplexity"
+   }
+  ],
+  "education": [
+   {
+    "rank": 18,
+    "school": "Harvard",
+    "status": "included",
+    "note": null,
+    "source": "https://aaeoy.org/wp-content/uploads/2026/05/Awardee-Profile-Ho.pdf"
+   }
+  ]
+ },
+ {
+  "slug": "george-sivulka",
+  "name": "George Sivulka",
+  "roles": [
+   {
+    "rank": 19,
+    "roster": "core",
+    "note": "Stanford bachelor's and master's, followed by doctoral study he left to build Hebbia.",
+    "source": "https://techcrunch.com/2024/07/09/ai-startup-hebbia-rased-130m-at-a-700m-valuation-on-13-million-of-profitable-revenue/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 19,
+    "school": "Stanford",
+    "status": "included",
+    "note": null,
+    "source": "https://www.fordham.edu/ai-for-the-greater-good/ai-conference-2026/speakers/george-sivulka/"
+   }
+  ]
+ },
+ {
+  "slug": "gabriel-stengel",
+  "name": "Gabriel Stengel",
+  "roles": [
+   {
+    "rank": 20,
+    "roster": "core",
+    "note": "Princeton undergraduate degree.",
+    "source": "https://tollbit.forbes.com/profile/rogo/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 20,
+    "school": "Princeton",
+    "status": "included",
+    "note": null,
+    "source": "https://www.linkedin.com/in/gabestengel"
+   }
+  ]
+ },
+ {
+  "slug": "john-willett",
+  "name": "John Willett",
+  "roles": [
+   {
+    "rank": 20,
+    "roster": "core",
+    "note": "Princeton undergraduate degree.",
+    "source": "https://tollbit.forbes.com/profile/rogo/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 20,
+    "school": "Princeton",
+    "status": "included",
+    "note": null,
+    "source": "https://tollbit.forbes.com/profile/rogo/"
+   }
+  ]
+ },
+ {
+  "slug": "tumas-rackaitis",
+  "name": "Tumas Rackaitis",
+  "roles": [
+   {
+    "rank": 20,
+    "roster": "core",
+    "note": "Oberlin computer science and mathematics, listed in 2021 commencement.",
+    "source": "https://tollbit.forbes.com/profile/rogo/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 20,
+    "school": "Oberlin College",
+    "status": "included",
+    "note": null,
+    "source": "https://www.oberlin.edu/sites/default/files/content/special-events/commencement/2021/2021_commencement_program.pdf"
+   }
+  ]
+ },
+ {
+  "slug": "kareem-amin",
+  "name": "Kareem Amin",
+  "roles": [
+   {
+    "rank": 21,
+    "roster": "core",
+    "note": "McGill engineering graduate.",
+    "source": "https://research.contrary.com/company/clay"
+   }
+  ],
+  "education": [
+   {
+    "rank": 21,
+    "school": "McGill",
+    "status": "included",
+    "note": null,
+    "source": "https://research.contrary.com/company/clay"
+   }
+  ]
+ },
+ {
+  "slug": "nicolae-rusan",
+  "name": "Nicolae Rusan",
+  "roles": [
+   {
+    "rank": 21,
+    "roster": "core",
+    "note": "McGill graduate and original co-founder.",
+    "source": "https://research.contrary.com/company/clay"
+   }
+  ],
+  "education": [
+   {
+    "rank": 21,
+    "school": "McGill",
+    "status": "included",
+    "note": null,
+    "source": "https://research.contrary.com/company/clay"
+   }
+  ]
+ },
+ {
+  "slug": "varun-anand",
+  "name": "Varun Anand",
+  "roles": [
+   {
+    "rank": 21,
+    "roster": "core",
+    "note": "University of Pennsylvania graduate who joined as co-founder in 2021.",
+    "source": "https://research.contrary.com/company/clay"
+   }
+  ],
+  "education": [
+   {
+    "rank": 21,
+    "school": "Penn",
+    "status": "included",
+    "note": null,
+    "source": "https://www.linkedin.com/in/vaanand"
+   }
+  ]
+ },
+ {
+  "slug": "parag-agrawal",
+  "name": "Parag Agrawal",
+  "roles": [
+   {
+    "rank": 22,
+    "roster": "core",
+    "note": "IIT Bombay bachelor's and Stanford PhD.",
+    "source": "https://portfolio.audacious.co/parallel.html"
+   }
+  ],
+  "education": [
+   {
+    "rank": 22,
+    "school": "IIT Bombay",
+    "status": "included",
+    "note": null,
+    "source": "https://www.columbia.edu/content/events/talk-about-parallelai"
+   },
+   {
+    "rank": 22,
+    "school": "Stanford",
+    "status": "included",
+    "note": null,
+    "source": "https://www.columbia.edu/content/events/talk-about-parallelai"
+   }
+  ]
+ },
+ {
+  "slug": "travers-nisbet",
+  "name": "Travers Nisbet",
+  "roles": [
+   {
+    "rank": 22,
+    "roster": "core",
+    "note": "University of Virginia attendance listed on his profile.",
+    "source": "https://portfolio.audacious.co/parallel.html"
+   }
+  ],
+  "education": [
+   {
+    "rank": 22,
+    "school": "University of Virginia",
+    "status": "included",
+    "note": null,
+    "source": "https://www.linkedin.com/in/tnisbet"
+   }
+  ]
+ },
+ {
+  "slug": "tuhin-srivastava",
+  "name": "Tuhin Srivastava",
+  "roles": [
+   {
+    "rank": 23,
+    "roster": "core",
+    "note": "USC electrical engineering degree.",
+    "source": "https://www.baseten.co/blog/announcing-our-series-b/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 23,
+    "school": "USC",
+    "status": "included",
+    "note": null,
+    "source": "https://www.crunchbase.com/person/tuhin-srivastava"
+   }
+  ]
+ },
+ {
+  "slug": "amir-haghighat",
+  "name": "Amir Haghighat",
+  "roles": [
+   {
+    "rank": 23,
+    "roster": "core",
+    "note": "UC Irvine attendance and research assistantship.",
+    "source": "https://www.baseten.co/blog/announcing-our-series-b/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 23,
+    "school": "UC Irvine",
+    "status": "included",
+    "note": null,
+    "source": "https://svtr.ai/persons/amir-haghighat?lang=en"
+   }
+  ]
+ },
+ {
+  "slug": "philip-howes",
+  "name": "Philip Howes",
+  "roles": [
+   {
+    "rank": 23,
+    "roster": "core",
+    "note": "University of Sydney PhD.",
+    "source": "https://www.baseten.co/blog/announcing-our-series-b/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 23,
+    "school": "University of Sydney",
+    "status": "included",
+    "note": null,
+    "source": "https://www.linkedin.com/in/philhowes"
+   }
+  ]
+ },
+ {
+  "slug": "pankaj-gupta",
+  "name": "Pankaj Gupta",
+  "roles": [
+   {
+    "rank": 23,
+    "roster": "core",
+    "note": "IIT Delhi graduate.",
+    "source": "https://www.baseten.co/blog/announcing-our-series-b/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 23,
+    "school": "IIT Delhi",
+    "status": "included",
+    "note": null,
+    "source": "https://www.baseten.co/author/pankaj-gupta/"
+   }
+  ]
+ },
+ {
+  "slug": "michael-truell",
+  "name": "Michael Truell",
+  "roles": [
+   {
+    "rank": 24,
+    "roster": "core",
+    "note": "Cursor — MIT attendance documented by MIT.",
+    "source": "https://news.mit.edu/news-clip/forbes-807"
+   }
+  ],
+  "education": [
+   {
+    "rank": 24,
+    "school": "MIT",
+    "status": "included",
+    "note": null,
+    "source": "https://news.mit.edu/news-clip/forbes-807"
+   }
+  ]
+ },
+ {
+  "slug": "sualeh-asif",
+  "name": "Sualeh Asif",
+  "roles": [
+   {
+    "rank": 24,
+    "roster": "core",
+    "note": "Cursor — MIT attendance documented by MIT.",
+    "source": "https://news.mit.edu/news-clip/forbes-807"
+   }
+  ],
+  "education": [
+   {
+    "rank": 24,
+    "school": "MIT",
+    "status": "included",
+    "note": null,
+    "source": "https://news.mit.edu/news-clip/forbes-807"
+   }
+  ]
+ },
+ {
+  "slug": "arvid-lunnemark",
+  "name": "Arvid Lunnemark",
+  "roles": [
+   {
+    "rank": 24,
+    "roster": "core",
+    "note": "Cursor — MIT attendance documented by MIT.",
+    "source": "https://news.mit.edu/news-clip/forbes-807"
+   }
+  ],
+  "education": [
+   {
+    "rank": 24,
+    "school": "MIT",
+    "status": "included",
+    "note": null,
+    "source": "https://news.mit.edu/news-clip/forbes-807"
+   }
+  ]
+ },
+ {
+  "slug": "aman-sanger",
+  "name": "Aman Sanger",
+  "roles": [
+   {
+    "rank": 24,
+    "roster": "core",
+    "note": "Cursor — MIT attendance documented by MIT.",
+    "source": "https://news.mit.edu/news-clip/forbes-807"
+   }
+  ],
+  "education": [
+   {
+    "rank": 24,
+    "school": "MIT",
+    "status": "included",
+    "note": null,
+    "source": "https://news.mit.edu/news-clip/forbes-807"
+   }
+  ]
+ },
+ {
+  "slug": "igor-babuschkin",
+  "name": "Igor Babuschkin",
+  "roles": [
+   {
+    "rank": 24,
+    "roster": "core",
+    "note": "xAI — Physics study at TU Dortmund and doctoral research at CERN. Degree completion and any separate doctoral university remain unverified.",
+    "source": "https://arstechnica.com/information-technology/2023/07/musk-announces-new-ai-company-that-seeks-to-understand-the-universe/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 24,
+    "school": "TU Dortmund University",
+    "status": "included",
+    "note": null,
+    "source": "https://sfb876.tu-dortmund.de/de/auto2720.html"
+   }
+  ]
+ },
+ {
+  "slug": "jimmy-ba",
+  "name": "Jimmy Ba",
+  "roles": [
+   {
+    "rank": 24,
+    "roster": "core",
+    "note": "xAI — Bachelor’s, master’s and doctorate at the University of Toronto.",
+    "source": "https://arstechnica.com/information-technology/2023/07/musk-announces-new-ai-company-that-seeks-to-understand-the-universe/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 24,
+    "school": "Toronto",
+    "status": "included",
+    "note": null,
+    "source": "https://dealroom.co/people/jimmy-ba/"
+   }
+  ]
+ },
+ {
+  "slug": "greg-yang",
+  "name": "Greg Yang",
+  "roles": [
+   {
+    "rank": 24,
+    "roster": "core",
+    "note": "xAI — Harvard mathematics study, with periods of leave.",
+    "source": "https://arstechnica.com/information-technology/2023/07/musk-announces-new-ai-company-that-seeks-to-understand-the-universe/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 24,
+    "school": "Harvard",
+    "status": "included",
+    "note": null,
+    "source": "https://www.linkedin.com/in/greg-yang-27ba15303"
+   }
+  ]
+ },
+ {
+  "slug": "yuhuai-wu",
+  "name": "Yuhuai Wu",
+  "roles": [
+   {
+    "rank": 24,
+    "roster": "core",
+    "note": "xAI — Undergraduate degree at UNB and doctorate at Toronto. Stanford appointment was postdoctoral.",
+    "source": "https://arstechnica.com/information-technology/2023/07/musk-announces-new-ai-company-that-seeks-to-understand-the-universe/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 24,
+    "school": "University of New Brunswick",
+    "status": "included",
+    "note": null,
+    "source": "https://www.unb.ca/alumni/news/category/noteworthy.html"
+   },
+   {
+    "rank": 24,
+    "school": "Toronto",
+    "status": "included",
+    "note": null,
+    "source": "https://www.cs.toronto.edu/~rgrosse/group/"
+   }
+  ]
+ },
+ {
+  "slug": "christian-szegedy",
+  "name": "Christian Szegedy",
+  "roles": [
+   {
+    "rank": 24,
+    "roster": "core",
+    "note": "xAI — Graduate study at Bonn. Eötvös Loránd attendance is reported in a secondary profile and awaits primary confirmation.",
+    "source": "https://arstechnica.com/information-technology/2023/07/musk-announces-new-ai-company-that-seeks-to-understand-the-universe/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 24,
+    "school": "University of Bonn",
+    "status": "included",
+    "note": null,
+    "source": "https://www.crunchbase.com/person/christian-szegedy"
+   },
+   {
+    "rank": 24,
+    "school": "Eötvös Loránd University",
+    "status": "excluded",
+    "note": "Secondary mention awaiting identity or enrollment corroboration",
+    "source": "https://cosign.co/chrszegedy"
+   }
+  ]
+ },
+ {
+  "slug": "toby-pohlen",
+  "name": "Toby Pohlen",
+  "roles": [
+   {
+    "rank": 24,
+    "roster": "core",
+    "note": "xAI — Bachelor’s and master’s at RWTH Aachen.",
+    "source": "https://arstechnica.com/information-technology/2023/07/musk-announces-new-ai-company-that-seeks-to-understand-the-universe/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 24,
+    "school": "RWTH Aachen University",
+    "status": "included",
+    "note": null,
+    "source": "https://uk.linkedin.com/in/toby-pohlen-a22254104"
+   }
+  ]
+ },
+ {
+  "slug": "guodong-zhang",
+  "name": "Guodong Zhang",
+  "roles": [
+   {
+    "rank": 24,
+    "roster": "core",
+    "note": "xAI — Zhejiang undergraduate degree, Toronto graduate study and visiting undergraduate study at UCLA in summer 2016. Also a visiting graduate student at the Institute for Advanced Study, an independent research institute.",
+    "source": "https://arstechnica.com/information-technology/2023/07/musk-announces-new-ai-company-that-seeks-to-understand-the-universe/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 24,
+    "school": "Zhejiang University",
+    "status": "included",
+    "note": null,
+    "source": "https://www.cs.toronto.edu/~gdzhang/docs/resume.pdf"
+   },
+   {
+    "rank": 24,
+    "school": "Toronto",
+    "status": "included",
+    "note": null,
+    "source": "https://www.cs.toronto.edu/~gdzhang/docs/resume.pdf"
+   },
+   {
+    "rank": 24,
+    "school": "UCLA",
+    "status": "included",
+    "note": "Visiting undergraduate, summer 2016",
+    "source": "https://www.cs.toronto.edu/~gdzhang/docs/resume.pdf"
+   }
+  ]
+ },
+ {
+  "slug": "zihang-dai",
+  "name": "Zihang Dai",
+  "roles": [
+   {
+    "rank": 24,
+    "roster": "core",
+    "note": "xAI — Tsinghua undergraduate degree and Carnegie Mellon graduate study. Institution attached to a separate 2011 education entry is unverified.",
+    "source": "https://arstechnica.com/information-technology/2023/07/musk-announces-new-ai-company-that-seeks-to-understand-the-universe/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 24,
+    "school": "Tsinghua",
+    "status": "included",
+    "note": null,
+    "source": "https://eu.36kr.com/zh/p/3173550643495302"
+   },
+   {
+    "rank": 24,
+    "school": "Carnegie Mellon",
+    "status": "included",
+    "note": null,
+    "source": "https://zihangdai.github.io/"
+   }
+  ]
+ },
+ {
+  "slug": "manuel-kroiss",
+  "name": "Manuel Kroiss",
+  "roles": [
+   {
+    "rank": 24,
+    "roster": "core",
+    "note": "xAI — Education unresolved. Same-name academic records could not be reliably linked.",
+    "source": "https://arstechnica.com/information-technology/2023/07/musk-announces-new-ai-company-that-seeks-to-understand-the-universe/"
+   }
+  ],
+  "education": []
+ },
+ {
+  "slug": "kyle-kosic",
+  "name": "Kyle Kosic",
+  "roles": [
+   {
+    "rank": 24,
+    "roster": "core",
+    "note": "xAI — Georgia Tech master's degree documented. Undergraduate school unverified.",
+    "source": "https://arstechnica.com/information-technology/2023/07/musk-announces-new-ai-company-that-seeks-to-understand-the-universe/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 24,
+    "school": "Georgia Tech",
+    "status": "included",
+    "note": null,
+    "source": "https://www.linkedin.com/in/kylekosic"
+   }
+  ]
+ },
+ {
+  "slug": "ross-nordeen",
+  "name": "Ross Nordeen",
+  "roles": [
+   {
+    "rank": 24,
+    "roster": "core",
+    "note": "xAI — Michigan Tech graduate.",
+    "source": "https://arstechnica.com/information-technology/2023/07/musk-announces-new-ai-company-that-seeks-to-understand-the-universe/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 24,
+    "school": "Michigan Technological University",
+    "status": "included",
+    "note": null,
+    "source": "https://www.sohu.com/a/700386132_355029"
+   }
+  ]
+ },
+ {
+  "slug": "matan-grinberg",
+  "name": "Matan Grinberg",
+  "roles": [
+   {
+    "rank": 25,
+    "roster": "core",
+    "note": "Documented; UC Berkeley PhD unfinished; Cambridge master’s listing corroborated by Cambridge affiliation at",
+    "source": "https://www.fastcompany.com/91279593/factory-ai-code-generation-matan-grinberg-eno-reyes"
+   }
+  ],
+  "education": [
+   {
+    "rank": 25,
+    "school": "Princeton",
+    "status": "included",
+    "note": null,
+    "source": "https://www.fastcompany.com/91279593/factory-ai-code-generation-matan-grinberg-eno-reyes"
+   },
+   {
+    "rank": 25,
+    "school": "Cambridge",
+    "status": "included",
+    "note": null,
+    "source": "https://www.crunchbase.com/person/matan-grinberg"
+   },
+   {
+    "rank": 25,
+    "school": "UC Berkeley",
+    "status": "included",
+    "note": null,
+    "source": "https://news.berkeley.edu/2025/02/07/20-uc-berkeley-alumni-students-and-faculty-shine-on-the-2025-forbes-30-under-30-list/"
+   }
+  ]
+ },
+ {
+  "slug": "eno-reyes",
+  "name": "Eno Reyes",
+  "roles": [
+   {
+    "rank": 25,
+    "roster": "core",
+    "note": "Documented",
+    "source": "https://www.fastcompany.com/91279593/factory-ai-code-generation-matan-grinberg-eno-reyes"
+   }
+  ],
+  "education": [
+   {
+    "rank": 25,
+    "school": "Princeton",
+    "status": "included",
+    "note": null,
+    "source": "https://www.cs.princeton.edu/news/congratulations-department-computer-science-class-2021"
+   }
+  ]
+ },
+ {
+  "slug": "karri-saarinen",
+  "name": "Karri Saarinen",
+  "roles": [
+   {
+    "rank": 26,
+    "roster": "core",
+    "note": "Documented",
+    "source": "https://linear.app/about"
+   }
+  ],
+  "education": [
+   {
+    "rank": 26,
+    "school": "University of Vaasa",
+    "status": "included",
+    "note": null,
+    "source": "https://www.crunchbase.com/person/karri-saarinen"
+   }
+  ]
+ },
+ {
+  "slug": "jori-lallo",
+  "name": "Jori Lallo",
+  "roles": [
+   {
+    "rank": 26,
+    "roster": "core",
+    "note": "Documented by alumni directory; program/completion unknown",
+    "source": "https://linear.app/about"
+   }
+  ],
+  "education": [
+   {
+    "rank": 26,
+    "school": "Aalto University",
+    "status": "included",
+    "note": null,
+    "source": "https://cosign.co/universities/aalto-university"
+   }
+  ]
+ },
+ {
+  "slug": "tuomas-artman",
+  "name": "Tuomas Artman",
+  "roles": [
+   {
+    "rank": 26,
+    "roster": "core",
+    "note": "Documented attendance; says he studied CS for one week at",
+    "source": "https://linear.app/about"
+   }
+  ],
+  "education": [
+   {
+    "rank": 26,
+    "school": "University of Helsinki",
+    "status": "included",
+    "note": null,
+    "source": "https://www.crunchbase.com/person/tuomas-artman"
+   }
+  ]
+ },
+ {
+  "slug": "dan-ashton",
+  "name": "Dan Ashton",
+  "roles": [
+   {
+    "rank": 27,
+    "roster": "core",
+    "note": "Documented",
+    "source": "https://brain.co/blog/introducing-brain-co-9gk9a"
+   }
+  ],
+  "education": [
+   {
+    "rank": 27,
+    "school": "Stanford",
+    "status": "included",
+    "note": null,
+    "source": "https://www.assu.stanford.edu/200/Previous-Executives"
+   }
+  ]
+ },
+ {
+  "slug": "mircea-pasoi",
+  "name": "Mircea Pașoi",
+  "roles": [
+   {
+    "rank": 27,
+    "roster": "core",
+    "note": "Documented",
+    "source": "https://brain.co/blog/introducing-brain-co-9gk9a"
+   }
+  ],
+  "education": [
+   {
+    "rank": 27,
+    "school": "University of Bucharest",
+    "status": "included",
+    "note": null,
+    "source": "https://fundraisingfox.com/people/mircea-pasoi"
+   }
+  ]
+ },
+ {
+  "slug": "revant-kapoor",
+  "name": "Revant Kapoor",
+  "roles": [
+   {
+    "rank": 27,
+    "roster": "core",
+    "note": "Documented",
+    "source": "https://brain.co/blog/introducing-brain-co-9gk9a"
+   }
+  ],
+  "education": [
+   {
+    "rank": 27,
+    "school": "Cornell",
+    "status": "included",
+    "note": null,
+    "source": "https://www.linkedin.com/in/revantk"
+   }
+  ]
+ },
+ {
+  "slug": "eric-wu",
+  "name": "Eric Wu",
+  "roles": [
+   {
+    "rank": 27,
+    "roster": "core",
+    "note": "Documented; original chairman and named co-founder",
+    "source": "https://brain.co/blog/introducing-brain-co-9gk9a"
+   }
+  ],
+  "education": [
+   {
+    "rank": 27,
+    "school": "University of Arizona",
+    "status": "included",
+    "note": null,
+    "source": "https://investor.opendoor.com/static-files/d5034c16-0679-4faa-8158-8150a71b6486"
+   }
+  ]
+ },
+ {
+  "slug": "brendan-foody",
+  "name": "Brendan Foody",
+  "roles": [
+   {
+    "rank": 28,
+    "roster": "core",
+    "note": "Documented; dropped out",
+    "source": "https://research.contrary.com/company/mercor"
+   }
+  ],
+  "education": [
+   {
+    "rank": 28,
+    "school": "Georgetown",
+    "status": "included",
+    "note": null,
+    "source": "https://research.contrary.com/company/mercor"
+   }
+  ]
+ },
+ {
+  "slug": "adarsh-hiremath",
+  "name": "Adarsh Hiremath",
+  "roles": [
+   {
+    "rank": 28,
+    "roster": "core",
+    "note": "Documented; dropped out",
+    "source": "https://research.contrary.com/company/mercor"
+   }
+  ],
+  "education": [
+   {
+    "rank": 28,
+    "school": "Harvard",
+    "status": "included",
+    "note": null,
+    "source": "https://research.contrary.com/company/mercor"
+   }
+  ]
+ },
+ {
+  "slug": "surya-midha",
+  "name": "Surya Midha",
+  "roles": [
+   {
+    "rank": 28,
+    "roster": "core",
+    "note": "Documented; dropped out",
+    "source": "https://research.contrary.com/company/mercor"
+   }
+  ],
+  "education": [
+   {
+    "rank": 28,
+    "school": "Georgetown",
+    "status": "included",
+    "note": null,
+    "source": "https://research.contrary.com/company/mercor"
+   }
+  ]
+ },
+ {
+  "slug": "arthur-mensch",
+  "name": "Arthur Mensch",
+  "roles": [
+   {
+    "rank": 29,
+    "roster": "core",
+    "note": "Documented",
+    "source": "https://mistral.ai/about/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 29,
+    "school": "École Polytechnique",
+    "status": "included",
+    "note": null,
+    "source": "https://www.polytechnique.edu/en/news/mistral-ai-french-ai-nugget-co-founded-two-x-alumni-raised-eu500-mlns-2023"
+   },
+   {
+    "rank": 29,
+    "school": "École Normale Supérieure Paris-Saclay",
+    "status": "included",
+    "note": null,
+    "source": "https://www.lemonde.fr/en/m-le-mag/article/2026/01/18/the-meteoric-rise-of-arthur-mensch-france-s-ai-champion_6749554_117.html"
+   },
+   {
+    "rank": 29,
+    "school": "Université Paris-Saclay",
+    "status": "included",
+    "note": null,
+    "source": "https://cv.hal.science/arthur-mensch"
+   },
+   {
+    "rank": 29,
+    "school": "Télécom Paris",
+    "status": "included",
+    "note": null,
+    "source": "https://www.telecom-paris.fr/arthur-mensch-champion-francais-ia-lemonde"
+   }
+  ]
+ },
+ {
+  "slug": "guillaume-lample",
+  "name": "Guillaume Lample",
+  "roles": [
+   {
+    "rank": 29,
+    "roster": "core",
+    "note": "Documented",
+    "source": "https://mistral.ai/about/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 29,
+    "school": "École Polytechnique",
+    "status": "included",
+    "note": null,
+    "source": "https://www.polytechnique.edu/en/news/mistral-ai-french-ai-nugget-co-founded-two-x-alumni-raised-eu500-mlns-2023"
+   },
+   {
+    "rank": 29,
+    "school": "Carnegie Mellon",
+    "status": "included",
+    "note": null,
+    "source": "https://www.lti.cs.cmu.edu/people/alumni/alumni-2017/lample-guillaume.html"
+   },
+   {
+    "rank": 29,
+    "school": "Sorbonne University",
+    "status": "included",
+    "note": null,
+    "source": "https://myedb.edite-de-paris.fr/Fiche/20109/"
+   }
+  ]
+ },
+ {
+  "slug": "timothee-lacroix",
+  "name": "Timothée Lacroix",
+  "roles": [
+   {
+    "rank": 29,
+    "roster": "core",
+    "note": "Documented; UC San Diego visiting lab study, École des Ponts ParisTech and Université Paris-Est doctoral affiliation",
+    "source": "https://mistral.ai/about/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 29,
+    "school": "École Normale Supérieure",
+    "status": "included",
+    "note": null,
+    "source": "https://ainowsummit.com/speakers/timothee-lacroix/"
+   },
+   {
+    "rank": 29,
+    "school": "Université Paris-Saclay",
+    "status": "included",
+    "note": null,
+    "source": "https://ainowsummit.com/speakers/timothee-lacroix/"
+   },
+   {
+    "rank": 29,
+    "school": "UC San Diego",
+    "status": "excluded",
+    "note": "Research visit; formal student status at host unverified",
+    "source": "https://www.silicon.fr/Thematique/actualites-1367/Breves/IA-generative-7-entrepreneurs-fran-ais-qui-vont-faire-2024-402719.htm"
+   },
+   {
+    "rank": 29,
+    "school": "École des Ponts ParisTech",
+    "status": "included",
+    "note": null,
+    "source": "https://ai.info/creators/timothee-lacroix"
+   },
+   {
+    "rank": 29,
+    "school": "Université Paris-Est",
+    "status": "included",
+    "note": null,
+    "source": "https://imagine.enpc.fr/~marletr/CV/CV_Renaud_Marlet-en.pdf"
+   }
+  ]
+ },
+ {
+  "slug": "bret-taylor",
+  "name": "Bret Taylor",
+  "roles": [
+   {
+    "rank": 30,
+    "roster": "core",
+    "note": "Documented",
+    "source": "https://sierra.ai/about"
+   }
+  ],
+  "education": [
+   {
+    "rank": 30,
+    "school": "Stanford",
+    "status": "included",
+    "note": null,
+    "source": "https://engineering.stanford.edu/news/stanford-friendships-fed-success-social-networking-innovator-friendfeed"
+   }
+  ]
+ },
+ {
+  "slug": "clay-bavor",
+  "name": "Clay Bavor",
+  "roles": [
+   {
+    "rank": 30,
+    "roster": "core",
+    "note": "Documented",
+    "source": "https://sierra.ai/about"
+   }
+  ],
+  "education": [
+   {
+    "rank": 30,
+    "school": "Princeton",
+    "status": "included",
+    "note": null,
+    "source": "https://ai.princeton.edu/news/2025/ai-lab-launches-talk-series-featuring-sierra-perplexity-co-founders"
+   }
+  ]
+ },
+ {
+  "slug": "anish-agarwal",
+  "name": "Anish Agarwal",
+  "roles": [
+   {
+    "rank": 31,
+    "roster": "core",
+    "note": "Documented",
+    "source": "https://www.engineering.columbia.edu/about/news/theorist-tech-ceo"
+   }
+  ],
+  "education": [
+   {
+    "rank": 31,
+    "school": "Caltech",
+    "status": "included",
+    "note": null,
+    "source": "https://campuspubs.library.caltech.edu/2147/1/Commencement_Program-2015.pdf"
+   },
+   {
+    "rank": 31,
+    "school": "MIT",
+    "status": "included",
+    "note": null,
+    "source": "https://www.engineering.columbia.edu/faculty-staff/directory/anish-agarwal"
+   }
+  ]
+ },
+ {
+  "slug": "raaz-dwivedi",
+  "name": "Raaz Dwivedi",
+  "roles": [
+   {
+    "rank": 31,
+    "roster": "core",
+    "note": "Documented",
+    "source": "https://www.engineering.columbia.edu/about/news/theorist-tech-ceo"
+   }
+  ],
+  "education": [
+   {
+    "rank": 31,
+    "school": "IIT Bombay",
+    "status": "included",
+    "note": null,
+    "source": "https://www.duffield.cornell.edu/people/raaz-dwivedi/"
+   },
+   {
+    "rank": 31,
+    "school": "UC Berkeley",
+    "status": "included",
+    "note": null,
+    "source": "https://www.duffield.cornell.edu/people/raaz-dwivedi/"
+   }
+  ]
+ },
+ {
+  "slug": "ahmed-lone",
+  "name": "Ahmed Lone",
+  "roles": [
+   {
+    "rank": 31,
+    "roster": "core",
+    "note": "Documented",
+    "source": "https://www.engineering.columbia.edu/about/news/theorist-tech-ceo"
+   }
+  ],
+  "education": [
+   {
+    "rank": 31,
+    "school": "Penn",
+    "status": "included",
+    "note": null,
+    "source": "https://newyorktech.com/people/ahmed-lone"
+   },
+   {
+    "rank": 31,
+    "school": "Columbia",
+    "status": "included",
+    "note": null,
+    "source": "https://www.engineering.columbia.edu/about/news/theorist-tech-ceo"
+   }
+  ]
+ },
+ {
+  "slug": "raj-agrawal",
+  "name": "Raj Agrawal",
+  "roles": [
+   {
+    "rank": 31,
+    "roster": "core",
+    "note": "Documented",
+    "source": "https://www.engineering.columbia.edu/about/news/theorist-tech-ceo"
+   }
+  ],
+  "education": [
+   {
+    "rank": 31,
+    "school": "UC Berkeley",
+    "status": "included",
+    "note": null,
+    "source": "https://svtr.ai/persons/raj-agrawal?lang=en"
+   },
+   {
+    "rank": 31,
+    "school": "MIT",
+    "status": "included",
+    "note": null,
+    "source": "https://svtr.ai/persons/raj-agrawal?lang=en"
+   }
+  ]
+ },
+ {
+  "slug": "kevin-liu",
+  "name": "Kevin Liu",
+  "roles": [
+   {
+    "rank": 32,
+    "roster": "core",
+    "note": "Documented",
+    "source": "https://metronome.com/blog/introducing-metronome"
+   }
+  ],
+  "education": [
+   {
+    "rank": 32,
+    "school": "Penn",
+    "status": "included",
+    "note": null,
+    "source": "https://www.linkedin.com/in/kevinyliu"
+   }
+  ]
+ },
+ {
+  "slug": "scott-woody",
+  "name": "Scott Woody",
+  "roles": [
+   {
+    "rank": 32,
+    "roster": "core",
+    "note": "Documented; left Stanford PhD",
+    "source": "https://metronome.com/blog/introducing-metronome"
+   }
+  ],
+  "education": [
+   {
+    "rank": 32,
+    "school": "UC Berkeley",
+    "status": "included",
+    "note": null,
+    "source": "https://fundraisingfox.com/people/scott-woody"
+   },
+   {
+    "rank": 32,
+    "school": "Stanford",
+    "status": "included",
+    "note": null,
+    "source": "https://research.contrary.com/company/metronome"
+   }
+  ]
+ },
+ {
+  "slug": "dave-ferguson",
+  "name": "Dave Ferguson",
+  "roles": [
+   {
+    "rank": 33,
+    "roster": "core",
+    "note": "Documented",
+    "source": "https://www.nuro.ai/company"
+   }
+  ],
+  "education": [
+   {
+    "rank": 33,
+    "school": "Carnegie Mellon",
+    "status": "included",
+    "note": null,
+    "source": "https://www.nuro.ai/company"
+   },
+   {
+    "rank": 33,
+    "school": "University of Otago",
+    "status": "included",
+    "note": null,
+    "source": "https://www.nuro.ai/company"
+   }
+  ]
+ },
+ {
+  "slug": "jiajun-zhu",
+  "name": "Jiajun Zhu",
+  "roles": [
+   {
+    "rank": 33,
+    "roster": "core",
+    "note": "Documented",
+    "source": "https://www.nuro.ai/company"
+   }
+  ],
+  "education": [
+   {
+    "rank": 33,
+    "school": "Fudan",
+    "status": "included",
+    "note": null,
+    "source": "https://www.nuro.ai/company"
+   },
+   {
+    "rank": 33,
+    "school": "University of Virginia",
+    "status": "included",
+    "note": null,
+    "source": "https://www.nuro.ai/company"
+   }
+  ]
+ },
+ {
+  "slug": "david-luan",
+  "name": "David Luan",
+  "roles": [
+   {
+    "rank": 34,
+    "roster": "core",
+    "note": "Founder and launch author",
+    "source": "https://www.adept.ai/blog/introducing-adept/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 34,
+    "school": "Yale",
+    "status": "included",
+    "note": "Undergraduate, class of 2013",
+    "source": "https://ventures.yale.edu/history-innovation-yale"
+   }
+  ]
+ },
+ {
+  "slug": "niki-parmar",
+  "name": "Niki Parmar",
+  "roles": [
+   {
+    "rank": 34,
+    "roster": "core",
+    "note": "Co-founder",
+    "source": "https://www.adept.ai/blog/introducing-adept/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 34,
+    "school": "USC",
+    "status": "included",
+    "note": "MS, computer science",
+    "source": "https://viterbischool.usc.edu/news/2023/03/attention-is-all-you-need-usc-alumni-paved-path-for-chatgpt/"
+   },
+   {
+    "rank": 34,
+    "school": "Pune Institute of Computer Technology",
+    "status": "included",
+    "note": "BE, information technology",
+    "source": "https://www.linkedin.com/in/nikiparmar"
+   }
+  ]
+ },
+ {
+  "slug": "ashish-vaswani",
+  "name": "Ashish Vaswani",
+  "roles": [
+   {
+    "rank": 34,
+    "roster": "core",
+    "note": "Co-founder",
+    "source": "https://www.adept.ai/blog/introducing-adept/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 34,
+    "school": "USC",
+    "status": "included",
+    "note": "PhD, computer science",
+    "source": "https://viterbischool.usc.edu/news/2023/03/attention-is-all-you-need-usc-alumni-paved-path-for-chatgpt/"
+   },
+   {
+    "rank": 34,
+    "school": "Birla Institute of Technology, Mesra",
+    "status": "included",
+    "note": "Undergraduate",
+    "source": "https://viterbischool.usc.edu/news/2023/03/attention-is-all-you-need-usc-alumni-paved-path-for-chatgpt/"
+   }
+  ]
+ },
+ {
+  "slug": "augustus-odena",
+  "name": "Augustus Odena",
+  "roles": [
+   {
+    "rank": 34,
+    "roster": "core",
+    "note": "Launch founding team and self-described co-founder",
+    "source": "https://www.linkedin.com/posts/adeptai_at-adept-our-mission-is-ambitious-and-activity-6924762383450038272-HYtq"
+   }
+  ],
+  "education": [
+   {
+    "rank": 34,
+    "school": "Columbia",
+    "status": "included",
+    "note": "Undergraduate math",
+    "source": "https://www.augustusodena.com/"
+   }
+  ]
+ },
+ {
+  "slug": "anmol-gulati",
+  "name": "Anmol Gulati",
+  "roles": [
+   {
+    "rank": 34,
+    "roster": "core",
+    "note": "Launch founding team and described as a co-founder by later employer",
+    "source": "https://www.linkedin.com/posts/adeptai_at-adept-our-mission-is-ambitious-and-activity-6924762383450038272-HYtq"
+   }
+  ],
+  "education": [
+   {
+    "rank": 34,
+    "school": "IIT Kharagpur",
+    "status": "included",
+    "note": "Integrated master’s, mathematics and computer science",
+    "source": "https://lacuna.tiptreesystems.com/author/anmol-gulati/aut_3ecaf06b6e62436a9a88d0508eb25842"
+   },
+   {
+    "rank": 34,
+    "school": "NYU",
+    "status": "included",
+    "note": "Visiting student",
+    "source": "https://lacuna.tiptreesystems.com/author/anmol-gulati/aut_3ecaf06b6e62436a9a88d0508eb25842"
+   }
+  ]
+ },
+ {
+  "slug": "erich-elsen",
+  "name": "Erich Elsen",
+  "roles": [
+   {
+    "rank": 34,
+    "roster": "alternative",
+    "note": "Launch founding team",
+    "source": "https://www.linkedin.com/posts/adeptai_at-adept-our-mission-is-ambitious-and-activity-6924762383450038272-HYtq"
+   }
+  ],
+  "education": [
+   {
+    "rank": 34,
+    "school": "University of Illinois Urbana-Champaign",
+    "status": "sensitivity",
+    "note": "Undergraduate mechanical engineering",
+    "source": "https://uofi150.news-gazette.com/people/erich-elsen"
+   },
+   {
+    "rank": 34,
+    "school": "Stanford",
+    "status": "sensitivity",
+    "note": "Graduate study, mechanical engineering",
+    "source": "https://uofi150.news-gazette.com/people/erich-elsen"
+   }
+  ]
+ },
+ {
+  "slug": "fred-bertsch",
+  "name": "Fred Bertsch",
+  "roles": [
+   {
+    "rank": 34,
+    "roster": "alternative",
+    "note": "Launch founding team",
+    "source": "https://www.linkedin.com/posts/adeptai_at-adept-our-mission-is-ambitious-and-activity-6924762383450038272-HYtq"
+   }
+  ],
+  "education": [
+   {
+    "rank": 34,
+    "school": "Cornell",
+    "status": "sensitivity",
+    "note": "Undergraduate and doctoral education",
+    "source": "https://www.linkedin.com/in/fred-bertsch"
+   }
+  ]
+ },
+ {
+  "slug": "maxwell-nye",
+  "name": "Maxwell Nye",
+  "roles": [
+   {
+    "rank": 34,
+    "roster": "core",
+    "note": "Launch founding team and self-described co-founder",
+    "source": "https://www.linkedin.com/posts/adeptai_at-adept-our-mission-is-ambitious-and-activity-6924762383450038272-HYtq"
+   }
+  ],
+  "education": [
+   {
+    "rank": 34,
+    "school": "Harvard",
+    "status": "included",
+    "note": "Undergraduate affiliation",
+    "source": "https://esp.mit.edu/teach/teachers/maxnye/bio.html"
+   },
+   {
+    "rank": 34,
+    "school": "MIT",
+    "status": "included",
+    "note": "PhD studies",
+    "source": "https://maxwellnye.com/"
+   }
+  ]
+ },
+ {
+  "slug": "kelsey-szot-schroeder",
+  "name": "Kelsey Szot (Schroeder)",
+  "roles": [
+   {
+    "rank": 34,
+    "roster": "core",
+    "note": "Launch founding team and later listed as co-founder and president",
+    "source": "https://www.linkedin.com/posts/adeptai_at-adept-our-mission-is-ambitious-and-activity-6924762383450038272-HYtq"
+   }
+  ],
+  "education": [
+   {
+    "rank": 34,
+    "school": "Stanford",
+    "status": "included",
+    "note": "BS and MS",
+    "source": "https://www.signalhire.com/profiles/kelsey-schroeder%27s-email/3172224"
+   }
+  ]
+ },
+ {
+  "slug": "mati-staniszewski",
+  "name": "Mati Staniszewski",
+  "roles": [
+   {
+    "rank": 35,
+    "roster": "core",
+    "note": "Co-founder",
+    "source": "https://elevenlabs.io/blog/authors/piotr-dabkowski"
+   }
+  ],
+  "education": [
+   {
+    "rank": 35,
+    "school": "Imperial College London",
+    "status": "included",
+    "note": "Degree in mathematics",
+    "source": "https://milkeninstitute.org/events/asia-summit-2026/speakers/mati-staniszewski"
+   }
+  ]
+ },
+ {
+  "slug": "piotr-dabkowski",
+  "name": "Piotr Dąbkowski",
+  "roles": [
+   {
+    "rank": 35,
+    "roster": "core",
+    "note": "Co-founder",
+    "source": "https://elevenlabs.io/blog/authors/piotr-dabkowski"
+   }
+  ],
+  "education": [
+   {
+    "rank": 35,
+    "school": "Oxford",
+    "status": "included",
+    "note": "BA",
+    "source": "https://tollbit.forbes.com/profile/piotr-dabkowski/"
+   },
+   {
+    "rank": 35,
+    "school": "Cambridge",
+    "status": "included",
+    "note": "MPhil studies",
+    "source": "https://elevenlabs.io/blog/authors/piotr-dabkowski"
+   }
+  ]
+ },
+ {
+  "slug": "cristobal-valenzuela",
+  "name": "Cristóbal Valenzuela",
+  "roles": [
+   {
+    "rank": 36,
+    "roster": "core",
+    "note": "Co-founder",
+    "source": "https://tisch.nyu.edu/giving/the-tisch-gala/tisch-gala-2026/cristobal-valenzuela"
+   }
+  ],
+  "education": [
+   {
+    "rank": 36,
+    "school": "NYU",
+    "status": "included",
+    "note": "MPS",
+    "source": "https://tisch.nyu.edu/giving/the-tisch-gala/tisch-gala-2026/cristobal-valenzuela"
+   },
+   {
+    "rank": 36,
+    "school": "Universidad Adolfo Ibáñez",
+    "status": "included",
+    "note": "Undergraduate economics and business management and master’s arts and design",
+    "source": "https://tisch.nyu.edu/giving/the-tisch-gala/tisch-gala-2026/cristobal-valenzuela"
+   }
+  ]
+ },
+ {
+  "slug": "anastasis-germanidis",
+  "name": "Anastasis Germanidis",
+  "roles": [
+   {
+    "rank": 36,
+    "roster": "core",
+    "note": "Co-founder",
+    "source": "https://tisch.nyu.edu/giving/the-tisch-gala/tisch-gala-2026/cristobal-valenzuela"
+   }
+  ],
+  "education": [
+   {
+    "rank": 36,
+    "school": "NYU",
+    "status": "included",
+    "note": "MPS",
+    "source": "https://tisch.nyu.edu/giving/the-tisch-gala/tisch-gala-2026/cristobal-valenzuela"
+   },
+   {
+    "rank": 36,
+    "school": "Wesleyan",
+    "status": "included",
+    "note": "Undergraduate, class of 2013",
+    "source": "https://www.wesleyan.edu/registrar/course_information/Student_Forums/StudentForumsSpring2012.pdf"
+   }
+  ]
+ },
+ {
+  "slug": "alejandro-matamala-ortiz",
+  "name": "Alejandro Matamala Ortiz",
+  "roles": [
+   {
+    "rank": 36,
+    "roster": "core",
+    "note": "Co-founder",
+    "source": "https://tisch.nyu.edu/giving/the-tisch-gala/tisch-gala-2026/cristobal-valenzuela"
+   }
+  ],
+  "education": [
+   {
+    "rank": 36,
+    "school": "NYU",
+    "status": "included",
+    "note": "MPS",
+    "source": "https://tisch.nyu.edu/giving/the-tisch-gala/tisch-gala-2026/cristobal-valenzuela"
+   },
+   {
+    "rank": 36,
+    "school": "Universidad del Pacífico",
+    "status": "included",
+    "note": "Licenciatura",
+    "source": "https://oei.int/wp-content/uploads/2025/04/programa-preliminar-2025-esp.pdf"
+   }
+  ]
+ },
+ {
+  "slug": "nini-hamrick",
+  "name": "Nini Hamrick",
+  "roles": [
+   {
+    "rank": 37,
+    "roster": "core",
+    "note": "Co-founder",
+    "source": "https://www.gsb.stanford.edu/newsroom/school-news/quantifying-stanford-gsbs-founder-effect"
+   }
+  ],
+  "education": [
+   {
+    "rank": 37,
+    "school": "Harvard",
+    "status": "included",
+    "note": "BA",
+    "source": "https://www.vannevarlabs.com/people/nini-hamrick/"
+   },
+   {
+    "rank": 37,
+    "school": "Stanford",
+    "status": "included",
+    "note": "MBA",
+    "source": "https://www.vannevarlabs.com/people/nini-hamrick/"
+   }
+  ]
+ },
+ {
+  "slug": "brett-granberg",
+  "name": "Brett Granberg",
+  "roles": [
+   {
+    "rank": 37,
+    "roster": "core",
+    "note": "Co-founder",
+    "source": "https://www.gsb.stanford.edu/newsroom/school-news/quantifying-stanford-gsbs-founder-effect"
+   }
+  ],
+  "education": [
+   {
+    "rank": 37,
+    "school": "University of Georgia",
+    "status": "included",
+    "note": "BS",
+    "source": "https://people.equilar.com/bio/person/brett-granberg-vannevar/28536114"
+   },
+   {
+    "rank": 37,
+    "school": "Stanford",
+    "status": "included",
+    "note": "MBA",
+    "source": "https://people.equilar.com/bio/person/brett-granberg-vannevar/28536114"
+   }
+  ]
+ },
+ {
+  "slug": "shivdev-rao",
+  "name": "Shivdev Rao",
+  "roles": [
+   {
+    "rank": 38,
+    "roster": "core",
+    "note": "Original co-founder",
+    "source": "https://www.usv.com/portfolio/company/abridge"
+   }
+  ],
+  "education": [
+   {
+    "rank": 38,
+    "school": "Carnegie Mellon",
+    "status": "included",
+    "note": "BA",
+    "source": "https://www.medschool.pitt.edu/sites/default/files/2018%20Pitt%20Med%20annual%20report_for_distribution_update.pdf"
+   },
+   {
+    "rank": 38,
+    "school": "University of Pittsburgh",
+    "status": "included",
+    "note": "MD",
+    "source": "https://www.medschool.pitt.edu/sites/default/files/2018%20Pitt%20Med%20annual%20report_for_distribution_update.pdf"
+   }
+  ]
+ },
+ {
+  "slug": "sandeep-konam",
+  "name": "Sandeep Konam",
+  "roles": [
+   {
+    "rank": 38,
+    "roster": "core",
+    "note": "Original co-founder",
+    "source": "https://www.usv.com/portfolio/company/abridge"
+   }
+  ],
+  "education": [
+   {
+    "rank": 38,
+    "school": "Carnegie Mellon",
+    "status": "included",
+    "note": "MS, robotics",
+    "source": "https://www.cs.cmu.edu/news/2020/robotics-institute-alumnus-named-forbes-30-under-30"
+   },
+   {
+    "rank": 38,
+    "school": "Rajiv Gandhi University of Knowledge Technologies, IIIT Idupulapaya",
+    "status": "included",
+    "note": "BTech",
+    "source": "https://www.sakshipost.com/news/telangana/telugu-man-nalgonda-north-america%E2%80%99s-forbes-top-30-127134"
+   }
+  ]
+ },
+ {
+  "slug": "florian-metze",
+  "name": "Florian Metze",
+  "roles": [
+   {
+    "rank": 38,
+    "roster": "core",
+    "note": "Original co-founder",
+    "source": "https://www.usv.com/portfolio/company/abridge"
+   }
+  ],
+  "education": [
+   {
+    "rank": 38,
+    "school": "Karlsruhe Institute of Technology",
+    "status": "included",
+    "note": "PhD, then named Universität Karlsruhe (TH)",
+    "source": "https://www.cs.cmu.edu/~fmetze/"
+   },
+   {
+    "rank": 38,
+    "school": "Université des Sciences Humaines de Strasbourg",
+    "status": "included",
+    "note": "Phonetics studies",
+    "source": "https://www.xing.com/profile/Florian_Metze"
+   },
+   {
+    "rank": 38,
+    "school": "University of St Andrews",
+    "status": "included",
+    "note": "Physics and electronics studies",
+    "source": "https://www.xing.com/profile/Florian_Metze"
+   },
+   {
+    "rank": 38,
+    "school": "Ludwig Maximilian University of Munich",
+    "status": "included",
+    "note": "Physics studies",
+    "source": "https://www.xing.com/profile/Florian_Metze"
+   }
+  ]
+ },
+ {
+  "slug": "zachary-lipton",
+  "name": "Zachary Lipton",
+  "roles": [
+   {
+    "rank": 38,
+    "roster": "alternative",
+    "note": "Seed investor lists as co-founder; separate account reports 2019 advisor entry after 2018 launch",
+    "source": "https://www.usv.com/portfolio/company/abridge"
+   }
+  ],
+  "education": [
+   {
+    "rank": 38,
+    "school": "Columbia",
+    "status": "sensitivity",
+    "note": "Undergraduate",
+    "source": "https://expertfile.com/experts/zachary.lipton/Zachary-Lipton"
+   },
+   {
+    "rank": 38,
+    "school": "UC San Diego",
+    "status": "sensitivity",
+    "note": "Graduate education",
+    "source": "https://expertfile.com/experts/zachary.lipton/Zachary-Lipton"
+   }
+  ]
+ },
+ {
+  "slug": "joshua-xu",
+  "name": "Joshua Xu",
+  "roles": [
+   {
+    "rank": 39,
+    "roster": "core",
+    "note": "Co-founder",
+    "source": "https://research.contrary.com/report/heygen"
+   }
+  ],
+  "education": [
+   {
+    "rank": 39,
+    "school": "Carnegie Mellon",
+    "status": "included",
+    "note": "MS, computer science",
+    "source": "https://www.heygen.com/author/joshua-xu"
+   },
+   {
+    "rank": 39,
+    "school": "Tongji University",
+    "status": "included",
+    "note": "Undergraduate",
+    "source": "https://research.contrary.com/report/heygen"
+   }
+  ]
+ },
+ {
+  "slug": "wayne-liang",
+  "name": "Wayne Liang",
+  "roles": [
+   {
+    "rank": 39,
+    "roster": "core",
+    "note": "Co-founder",
+    "source": "https://research.contrary.com/report/heygen"
+   }
+  ],
+  "education": [
+   {
+    "rank": 39,
+    "school": "Carnegie Mellon",
+    "status": "included",
+    "note": "Master’s",
+    "source": "https://research.contrary.com/report/heygen"
+   },
+   {
+    "rank": 39,
+    "school": "Tongji University",
+    "status": "included",
+    "note": "Undergraduate",
+    "source": "https://research.contrary.com/report/heygen"
+   }
+  ]
+ },
+ {
+  "slug": "david-zhu",
+  "name": "David Zhu",
+  "roles": [
+   {
+    "rank": 40,
+    "roster": "core",
+    "note": "Co-founder",
+    "source": "https://reevo.ai/about"
+   }
+  ],
+  "education": [
+   {
+    "rank": 40,
+    "school": "UC Berkeley",
+    "status": "included",
+    "note": "Graduated",
+    "source": "https://www.asiantechcollective.com/post/meet-david-zhu-ceo-and-co-founder-of-reevo"
+   }
+  ]
+ },
+ {
+  "slug": "cindy-hao",
+  "name": "Cindy Hao",
+  "roles": [
+   {
+    "rank": 40,
+    "roster": "core",
+    "note": "Co-founder",
+    "source": "https://reevo.ai/about"
+   }
+  ],
+  "education": [
+   {
+    "rank": 40,
+    "school": "USC",
+    "status": "included",
+    "note": "Undergraduate, Marshall School of Business",
+    "source": "https://www.linkedin.com/in/cindy-hao"
+   },
+   {
+    "rank": 40,
+    "school": "Penn",
+    "status": "included",
+    "note": "Wharton MBA",
+    "source": "https://www.linkedin.com/in/cindy-hao"
+   }
+  ]
+ },
+ {
+  "slug": "clement-fang",
+  "name": "Clement Fang",
+  "roles": [
+   {
+    "rank": 40,
+    "roster": "core",
+    "note": "Co-founder",
+    "source": "https://reevo.ai/about"
+   }
+  ],
+  "education": [
+   {
+    "rank": 40,
+    "school": "UCLA",
+    "status": "included",
+    "note": "Attended; degree and dates unknown",
+    "source": "https://www.linkedin.com/in/clement-fang-31885ab5"
+   }
+  ]
+ },
+ {
+  "slug": "curtis-tan",
+  "name": "Curtis Tan",
+  "roles": [
+   {
+    "rank": 40,
+    "roster": "core",
+    "note": "Co-founder",
+    "source": "https://reevo.ai/about"
+   }
+  ],
+  "education": [
+   {
+    "rank": 40,
+    "school": "UC Berkeley",
+    "status": "included",
+    "note": "BS, Haas",
+    "source": "https://www.signalhire.com/profiles/curtis-tan/239725679"
+   }
+  ]
+ },
+ {
+  "slug": "marc-freed-finnegan",
+  "name": "Marc Freed-Finnegan",
+  "roles": [
+   {
+    "rank": 41,
+    "roster": "core",
+    "note": "Co-founder",
+    "source": "https://chalk.ai/about"
+   }
+  ],
+  "education": [
+   {
+    "rank": 41,
+    "school": "Yale",
+    "status": "included",
+    "note": "Undergraduate, class of 2005",
+    "source": "https://ysaa.spizzwinks.com/person/50"
+   }
+  ]
+ },
+ {
+  "slug": "elliot-marx",
+  "name": "Elliot Marx",
+  "roles": [
+   {
+    "rank": 41,
+    "roster": "core",
+    "note": "Co-founder",
+    "source": "https://chalk.ai/about"
+   }
+  ],
+  "education": [
+   {
+    "rank": 41,
+    "school": "Stanford",
+    "status": "included",
+    "note": "BS and MS, computer science",
+    "source": "https://cfp.scipy.org/scipy2025/speaker/8FWHEP/"
+   }
+  ]
+ },
+ {
+  "slug": "andy-moreland",
+  "name": "Andy Moreland",
+  "roles": [
+   {
+    "rank": 41,
+    "roster": "core",
+    "note": "Co-founder",
+    "source": "https://chalk.ai/about"
+   }
+  ],
+  "education": [
+   {
+    "rank": 41,
+    "school": "Stanford",
+    "status": "included",
+    "note": "Undergraduate and graduate",
+    "source": "https://www.linkedin.com/in/amoreland"
+   }
+  ]
+ },
+ {
+  "slug": "cameron-mccord",
+  "name": "Cameron McCord",
+  "roles": [
+   {
+    "rank": 42,
+    "roster": "core",
+    "note": "Co-founder",
+    "source": "https://seas.harvard.edu/news/building-better-tools-complex-engineering-msmba-alum-co-founds-billion-dollar-start"
+   }
+  ],
+  "education": [
+   {
+    "rank": 42,
+    "school": "MIT",
+    "status": "included",
+    "note": "Undergraduate",
+    "source": "https://seas.harvard.edu/news/building-better-tools-complex-engineering-msmba-alum-co-founds-billion-dollar-start"
+   },
+   {
+    "rank": 42,
+    "school": "Harvard",
+    "status": "included",
+    "note": "MBA studies",
+    "source": "https://seas.harvard.edu/news/building-better-tools-complex-engineering-msmba-alum-co-founds-billion-dollar-start"
+   }
+  ]
+ },
+ {
+  "slug": "bryce-strauss",
+  "name": "Bryce Strauss",
+  "roles": [
+   {
+    "rank": 42,
+    "roster": "core",
+    "note": "Co-founder",
+    "source": "https://seas.harvard.edu/news/building-better-tools-complex-engineering-msmba-alum-co-founds-billion-dollar-start"
+   }
+  ],
+  "education": [
+   {
+    "rank": 42,
+    "school": "UT Austin",
+    "status": "included",
+    "note": "Bachelor’s, aerospace engineering",
+    "source": "https://seas.harvard.edu/news/building-better-tools-complex-engineering-msmba-alum-co-founds-billion-dollar-start"
+   },
+   {
+    "rank": 42,
+    "school": "Harvard",
+    "status": "included",
+    "note": "MS/MBA",
+    "source": "https://seas.harvard.edu/news/building-better-tools-complex-engineering-msmba-alum-co-founds-billion-dollar-start"
+   }
+  ]
+ },
+ {
+  "slug": "jason-hoch",
+  "name": "Jason Hoch",
+  "roles": [
+   {
+    "rank": 42,
+    "roster": "core",
+    "note": "Co-founder",
+    "source": "https://seas.harvard.edu/news/building-better-tools-complex-engineering-msmba-alum-co-founds-billion-dollar-start"
+   }
+  ],
+  "education": [
+   {
+    "rank": 42,
+    "school": "MIT",
+    "status": "included",
+    "note": "Undergraduate",
+    "source": "https://seas.harvard.edu/news/building-better-tools-complex-engineering-msmba-alum-co-founds-billion-dollar-start"
+   }
+  ]
+ },
+ {
+  "slug": "karan-goel",
+  "name": "Karan Goel",
+  "roles": [
+   {
+    "rank": 43,
+    "roster": "core",
+    "note": "Original founder. Pursued a PhD at Stanford. Sources differ on degree completion.",
+    "source": "https://www.cartesia.ai/company"
+   }
+  ],
+  "education": [
+   {
+    "rank": 43,
+    "school": "Stanford",
+    "status": "included",
+    "note": null,
+    "source": "https://new.delphi.ai/karan-goel"
+   },
+   {
+    "rank": 43,
+    "school": "Carnegie Mellon",
+    "status": "included",
+    "note": null,
+    "source": "https://new.delphi.ai/karan-goel"
+   },
+   {
+    "rank": 43,
+    "school": "IIT Delhi",
+    "status": "included",
+    "note": null,
+    "source": "https://new.delphi.ai/karan-goel"
+   }
+  ]
+ },
+ {
+  "slug": "albert-gu",
+  "name": "Albert Gu",
+  "roles": [
+   {
+    "rank": 43,
+    "roster": "core",
+    "note": "Original co-founder",
+    "source": "https://www.cartesia.ai/company"
+   }
+  ],
+  "education": [
+   {
+    "rank": 43,
+    "school": "Stanford",
+    "status": "included",
+    "note": null,
+    "source": "https://mediaspace.illinois.edu/media/t/1_3uv1y5vv"
+   },
+   {
+    "rank": 43,
+    "school": "Carnegie Mellon",
+    "status": "included",
+    "note": null,
+    "source": "https://mediaspace.illinois.edu/media/t/1_3uv1y5vv"
+   }
+  ]
+ },
+ {
+  "slug": "arjun-desai",
+  "name": "Arjun Desai",
+  "roles": [
+   {
+    "rank": 43,
+    "roster": "core",
+    "note": "Original co-founder. Stanford graduate and medical studies; Duke undergraduate.",
+    "source": "https://www.cartesia.ai/company"
+   }
+  ],
+  "education": [
+   {
+    "rank": 43,
+    "school": "Stanford",
+    "status": "included",
+    "note": null,
+    "source": "https://www.crunchbase.com/person/arjun-desai-535f"
+   },
+   {
+    "rank": 43,
+    "school": "Duke",
+    "status": "included",
+    "note": null,
+    "source": "https://www.crunchbase.com/person/arjun-desai-535f"
+   }
+  ]
+ },
+ {
+  "slug": "brandon-yang",
+  "name": "Brandon Yang",
+  "roles": [
+   {
+    "rank": 43,
+    "roster": "core",
+    "note": "Original co-founder. Stanford bachelor's and doctoral studies reportedly on leave.",
+    "source": "https://www.cartesia.ai/company"
+   }
+  ],
+  "education": [
+   {
+    "rank": 43,
+    "school": "Stanford",
+    "status": "included",
+    "note": null,
+    "source": "https://cosign.co/x/bclyang"
+   }
+  ]
+ },
+ {
+  "slug": "barry-mccardel",
+  "name": "Barry McCardel",
+  "roles": [
+   {
+    "rank": 44,
+    "roster": "core",
+    "note": "Original co-founder",
+    "source": "https://hex.tech/blog/hex-vs-mode/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 44,
+    "school": "Northwestern",
+    "status": "included",
+    "note": null,
+    "source": "https://quild.beehiiv.com/p/quild-19-hex"
+   }
+  ]
+ },
+ {
+  "slug": "caitlin-colgrove",
+  "name": "Caitlin Colgrove",
+  "roles": [
+   {
+    "rank": 44,
+    "roster": "core",
+    "note": "Original co-founder",
+    "source": "https://hex.tech/blog/hex-vs-mode/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 44,
+    "school": "Stanford",
+    "status": "included",
+    "note": null,
+    "source": "https://quild.beehiiv.com/p/quild-19-hex"
+   }
+  ]
+ },
+ {
+  "slug": "glen-takahashi",
+  "name": "Glen Takahashi",
+  "roles": [
+   {
+    "rank": 44,
+    "roster": "core",
+    "note": "Original co-founder",
+    "source": "https://hex.tech/blog/hex-vs-mode/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 44,
+    "school": "UCLA",
+    "status": "included",
+    "note": "B.S. in Computer Science, 2011–2015",
+    "source": "https://glentaka.com/"
+   }
+  ]
+ },
+ {
+  "slug": "gil-feig",
+  "name": "Gil Feig",
+  "roles": [
+   {
+    "rank": 45,
+    "roster": "core",
+    "note": "Original co-founder",
+    "source": "https://www.merge.dev/about"
+   }
+  ],
+  "education": [
+   {
+    "rank": 45,
+    "school": "Columbia",
+    "status": "included",
+    "note": null,
+    "source": "https://www.merge.dev/blog/why-we-started-merge"
+   }
+  ]
+ },
+ {
+  "slug": "shensi-ding",
+  "name": "Shensi Ding",
+  "roles": [
+   {
+    "rank": 45,
+    "roster": "core",
+    "note": "Original co-founder",
+    "source": "https://www.merge.dev/about"
+   }
+  ],
+  "education": [
+   {
+    "rank": 45,
+    "school": "Columbia",
+    "status": "included",
+    "note": null,
+    "source": "https://www.merge.dev/blog/why-we-started-merge"
+   }
+  ]
+ },
+ {
+  "slug": "grant-lafontaine",
+  "name": "Grant LaFontaine",
+  "roles": [
+   {
+    "rank": 46,
+    "roster": "core",
+    "note": "Original co-founder",
+    "source": "https://www.ycombinator.com/companies/whatnot"
+   }
+  ],
+  "education": [
+   {
+    "rank": 46,
+    "school": "Cornell",
+    "status": "included",
+    "note": null,
+    "source": "https://mastersofscale.com/people/grant-lafontaine/"
+   }
+  ]
+ },
+ {
+  "slug": "logan-head",
+  "name": "Logan Head",
+  "roles": [
+   {
+    "rank": 46,
+    "roster": "core",
+    "note": "Original co-founder",
+    "source": "https://www.ycombinator.com/companies/whatnot"
+   }
+  ],
+  "education": [
+   {
+    "rank": 46,
+    "school": "University of Montana",
+    "status": "included",
+    "note": null,
+    "source": "https://www.theofficialboard.com/biography/logan-head-g19d7"
+   }
+  ]
+ },
+ {
+  "slug": "jay-chia",
+  "name": "Jay Chia",
+  "roles": [
+   {
+    "rank": 47,
+    "roster": "core",
+    "note": "Original co-founder",
+    "source": "https://www.ycombinator.com/companies/eventual"
+   }
+  ],
+  "education": [
+   {
+    "rank": 47,
+    "school": "Cornell",
+    "status": "included",
+    "note": null,
+    "source": "https://www.ycombinator.com/companies/eventual"
+   }
+  ]
+ },
+ {
+  "slug": "sammy-sidhu",
+  "name": "Sammy Sidhu",
+  "roles": [
+   {
+    "rank": 47,
+    "roster": "core",
+    "note": "Original co-founder",
+    "source": "https://www.ycombinator.com/companies/eventual"
+   }
+  ],
+  "education": [
+   {
+    "rank": 47,
+    "school": "UC Berkeley",
+    "status": "included",
+    "note": null,
+    "source": "https://www.ycombinator.com/companies/eventual"
+   }
+  ]
+ },
+ {
+  "slug": "max-rhodes",
+  "name": "Max Rhodes",
+  "roles": [
+   {
+    "rank": 48,
+    "roster": "core",
+    "note": "Original co-founder",
+    "source": "https://www.faire.com/news/2025-03-19-marcelo-cortes-faires-co-founder-and-chief-architect"
+   }
+  ],
+  "education": [
+   {
+    "rank": 48,
+    "school": "Yale",
+    "status": "included",
+    "note": null,
+    "source": "https://www.crunchbase.com/person/max-rhodes"
+   }
+  ]
+ },
+ {
+  "slug": "marcelo-cortes",
+  "name": "Marcelo Cortes",
+  "roles": [
+   {
+    "rank": 48,
+    "roster": "core",
+    "note": "Original co-founder",
+    "source": "https://www.faire.com/news/2025-03-19-marcelo-cortes-faires-co-founder-and-chief-architect"
+   }
+  ],
+  "education": [
+   {
+    "rank": 48,
+    "school": "University of Waterloo",
+    "status": "included",
+    "note": null,
+    "source": "https://uwaterloo.ca/news/global-impact/bringing-unicorn-life"
+   }
+  ]
+ },
+ {
+  "slug": "jeffrey-kolovson",
+  "name": "Jeffrey Kolovson",
+  "roles": [
+   {
+    "rank": 48,
+    "roster": "core",
+    "note": "Original co-founder. Oxford's New College is listed in a secondary directory with no separate degree specified.",
+    "source": "https://www.faire.com/news/2025-03-19-marcelo-cortes-faires-co-founder-and-chief-architect"
+   }
+  ],
+  "education": [
+   {
+    "rank": 48,
+    "school": "Dartmouth",
+    "status": "included",
+    "note": null,
+    "source": "https://magnuson.dartmouth.edu/our-board"
+   },
+   {
+    "rank": 48,
+    "school": "Oxford",
+    "status": "excluded",
+    "note": "Isolated directory mention; enrollment unverified",
+    "source": "https://me.sh/profile/jeffrey-kolovson"
+   }
+  ]
+ },
+ {
+  "slug": "daniele-perito",
+  "name": "Daniele Perito",
+  "roles": [
+   {
+    "rank": 48,
+    "roster": "core",
+    "note": "Original co-founder. Sapienza bachelor's and master's, Birmingham exchange master's study, Grenoble PhD hosted at Inria Rhône-Alpes, UC Irvine and Stanford graduate research visits, and UC Berkeley postdoctoral research. Postdoc is an academic affiliation with a different status from enrollment.",
+    "source": "https://www.faire.com/news/2025-03-19-marcelo-cortes-faires-co-founder-and-chief-architect"
+   }
+  ],
+  "education": [
+   {
+    "rank": 48,
+    "school": "Sapienza University of Rome",
+    "status": "included",
+    "note": null,
+    "source": "https://yespress.io/daniele-perito"
+   },
+   {
+    "rank": 48,
+    "school": "University of Birmingham",
+    "status": "included",
+    "note": null,
+    "source": "https://www.inrialpes.fr/planete/people/perito/index.php"
+   },
+   {
+    "rank": 48,
+    "school": "University of Grenoble",
+    "status": "included",
+    "note": null,
+    "source": "https://yespress.io/daniele-perito"
+   },
+   {
+    "rank": 48,
+    "school": "UC Irvine",
+    "status": "excluded",
+    "note": "Graduate research visit; formal student status at host unverified",
+    "source": "https://www.inrialpes.fr/planete/people/perito/index.php"
+   },
+   {
+    "rank": 48,
+    "school": "Stanford",
+    "status": "excluded",
+    "note": "Graduate research visit; formal student status at host unverified",
+    "source": "https://yespress.io/daniele-perito"
+   },
+   {
+    "rank": 48,
+    "school": "UC Berkeley",
+    "status": "excluded",
+    "note": "Postdoctoral job",
+    "source": "https://yespress.io/daniele-perito"
+   }
+  ]
+ },
+ {
+  "slug": "anastasios-angelopoulos",
+  "name": "Anastasios Angelopoulos",
+  "roles": [
+   {
+    "rank": 49,
+    "roster": "core",
+    "note": "Original incorporated company co-founder. Simons Institute visiting graduate student appointment was at UC Berkeley.",
+    "source": "https://lsvp.com/company/arena/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 49,
+    "school": "Stanford",
+    "status": "included",
+    "note": null,
+    "source": "https://people.eecs.berkeley.edu/~angelopoulos/media_public/anastasios_angelopoulos_cv.pdf"
+   },
+   {
+    "rank": 49,
+    "school": "UC Berkeley",
+    "status": "included",
+    "note": null,
+    "source": "https://people.eecs.berkeley.edu/~angelopoulos/media_public/anastasios_angelopoulos_cv.pdf"
+   }
+  ]
+ },
+ {
+  "slug": "wei-lin-chiang",
+  "name": "Wei-Lin Chiang",
+  "roles": [
+   {
+    "rank": 49,
+    "roster": "core",
+    "note": "Original incorporated company co-founder.",
+    "source": "https://lsvp.com/company/arena/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 49,
+    "school": "UC Berkeley",
+    "status": "included",
+    "note": null,
+    "source": "https://infwinston.github.io/files/docs/CV.pdf"
+   },
+   {
+    "rank": 49,
+    "school": "National Taiwan University",
+    "status": "included",
+    "note": null,
+    "source": "https://infwinston.github.io/files/docs/CV.pdf"
+   }
+  ]
+ },
+ {
+  "slug": "ion-stoica",
+  "name": "Ion Stoica",
+  "roles": [
+   {
+    "rank": 49,
+    "roster": "core",
+    "note": "Original incorporated company co-founder. UC Berkeley and Tsinghua were faculty appointments.",
+    "source": "https://lsvp.com/company/arena/"
+   }
+  ],
+  "education": [
+   {
+    "rank": 49,
+    "school": "Carnegie Mellon",
+    "status": "included",
+    "note": null,
+    "source": "https://www2.eecs.berkeley.edu/Faculty/Homepages/stoica.html"
+   },
+   {
+    "rank": 49,
+    "school": "Politehnica University of Bucharest",
+    "status": "included",
+    "note": null,
+    "source": "https://www2.eecs.berkeley.edu/Faculty/Homepages/stoica.html"
+   }
+  ]
+ },
+ {
+  "slug": "boris-sofman",
+  "name": "Boris Sofman",
+  "roles": [
+   {
+    "rank": 50,
+    "roster": "core",
+    "note": "Original co-founder",
+    "source": "https://bedrockrobotics.com/about"
+   }
+  ],
+  "education": [
+   {
+    "rank": 50,
+    "school": "Carnegie Mellon",
+    "status": "included",
+    "note": null,
+    "source": "https://www.cs.cmu.edu/news/2006/graduate-student-boris-sofman-receives-inaugural-sandia-labscarnegie-mellon-fellowship"
+   }
+  ]
+ },
+ {
+  "slug": "kevin-peterson",
+  "name": "Kevin Peterson",
+  "roles": [
+   {
+    "rank": 50,
+    "roster": "core",
+    "note": "Original co-founder",
+    "source": "https://bedrockrobotics.com/about"
+   }
+  ],
+  "education": [
+   {
+    "rank": 50,
+    "school": "Carnegie Mellon",
+    "status": "included",
+    "note": null,
+    "source": "https://fundraisingfox.com/people/kevin-peterson"
+   }
+  ]
+ },
+ {
+  "slug": "tom-eliaz",
+  "name": "Tom Eliaz",
+  "roles": [
+   {
+    "rank": 50,
+    "roster": "core",
+    "note": "Original co-founder",
+    "source": "https://bedrockrobotics.com/about"
+   }
+  ],
+  "education": [
+   {
+    "rank": 50,
+    "school": "Penn",
+    "status": "included",
+    "note": null,
+    "source": "https://svtr.ai/persons/tom-eliaz?lang=en"
+   }
+  ]
+ },
+ {
+  "slug": "ajay-gummalla",
+  "name": "Ajay Gummalla",
+  "roles": [
+   {
+    "rank": 50,
+    "roster": "core",
+    "note": "Original co-founder",
+    "source": "https://bedrockrobotics.com/about"
+   }
+  ],
+  "education": [
+   {
+    "rank": 50,
+    "school": "IIT Madras",
+    "status": "included",
+    "note": null,
+    "source": "https://people.equilar.com/bio/person/ajay-gummalla-bedrock-robotics/69045976"
+   },
+   {
+    "rank": 50,
+    "school": "Georgia Tech",
+    "status": "included",
+    "note": null,
+    "source": "https://people.equilar.com/bio/person/ajay-gummalla-bedrock-robotics/69045976"
+   }
+  ]
+ }
+]
