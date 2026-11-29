@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { PageHeader, Section, SourceLink } from "@/components/ui";
-import { PARAFORM_URL, TRAYO_URL, UPDATED, WORKBOOK, counts, founders } from "@/lib/data";
+import { PARAFORM_URL, RATE_BASE, TRAYO_URL, UPDATED, WORKBOOK, counts, founders, rates, schools } from "@/lib/data";
+import { num, rate } from "@/lib/format";
 
 export const metadata: Metadata = { title: "Methodology" };
 
@@ -15,6 +16,7 @@ const SOURCES = [
 
 export default function MethodologyPage() {
   const disputed = founders.length - counts.coreFounders;
+  const livingCounts = schools.filter((s) => s.perAlumni && s.size?.alumniBasis === "living").length;
   return (
     <>
       <PageHeader title="Methodology">Reviewed {UPDATED}. All figures are dated snapshots of public records.</PageHeader>
@@ -37,6 +39,36 @@ export default function MethodologyPage() {
           </p>
         </div>
       </Section>
+
+      {rates.students.schools ? (
+        <Section title="Founders per capita">
+          <div className="grid max-w-2xl gap-4">
+            <p>
+              Raw counts favour large schools, so each school’s founders are also divided by two published size figures:
+              founders per {num(RATE_BASE.students)} enrolled students and founders per {num(RATE_BASE.alumni)} alumni.
+              A rate of 10 per {num(RATE_BASE.alumni)} alumni is 0.01% of alumni.
+            </p>
+            <p>
+              Enrollment is the latest total headcount, undergraduate and graduate, from the school or a statistical
+              agency, and is available for {rates.students.schools} of {counts.schools} schools. Alumni is the school’s
+              own count, available for {rates.alumni.schools}: living alumni at {livingCounts} and everyone since founding
+              at the other {rates.alumni.schools - livingCounts}, which makes those rates look lower. Each figure links to
+              its source on the school’s page.
+            </p>
+            <p>
+              Each school page also compares its rate with all schools pooled: every founder affiliation at a school with
+              a figure, divided by those schools’ combined population. That pooled rate is {rate(rates.students.pooled)}{" "}
+              per {num(RATE_BASE.students)} students and {rate(rates.alumni.pooled)} per {num(RATE_BASE.alumni)} alumni.
+            </p>
+            <p>
+              These are rough rates. Enrollment describes today’s student body, while founders attended over several
+              decades. Schools define and date their alumni counts differently. Only schools with at least one founder
+              appear, so the pooled rate overstates the rate across all universities. And with one or two founders, a
+              small school ranks high by arithmetic alone, so read each rate next to the founder count.
+            </p>
+          </div>
+        </Section>
+      ) : null}
 
       <Section title="Employees">
         <div className="grid max-w-2xl gap-4">

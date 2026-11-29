@@ -4,9 +4,9 @@ import { notFound } from "next/navigation";
 import { BarList } from "@/components/bar-list";
 import { FounderCard } from "@/components/founder-card";
 import { PageHeader, Section, SourceLink, Stat, Table } from "@/components/ui";
-import { TRAYO_URL, employees, getSchool, schools, startups } from "@/lib/data";
+import { RATE_BASE, TRAYO_URL, employees, getSchool, schools, startups } from "@/lib/data";
 import { toCard } from "@/lib/cards";
-import { num, pct, score } from "@/lib/format";
+import { num, pct, rate, score, times } from "@/lib/format";
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -40,6 +40,27 @@ export default async function SchoolPage({ params }: Params) {
   const trayo = employees.trayo.find((row) => row.school === school.name);
   const examples = employees.examples.filter((e) => e.school === school.name);
   const startupName = new Map(startups.map((s) => [s.rank, s]));
+
+  const size = school.size;
+  const dated = (label: string, year: string | null) => (year ? `${label}, ${year}` : label);
+  const sizeRows = size
+    ? [
+        {
+          label: dated("Enrolled students", size.enrollmentYear),
+          people: size.enrollment,
+          source: size.enrollmentSource,
+          per: school.perStudents,
+          base: RATE_BASE.students,
+        },
+        {
+          label: dated(size.alumniBasis === "total" ? "Alumni since founding" : "Living alumni", size.alumniYear),
+          people: size.alumni,
+          source: size.alumniSource,
+          per: school.perAlumni,
+          base: RATE_BASE.alumni,
+        },
+      ].filter((row) => row.people != null)
+    : [];
 
   return (
     <>
@@ -83,6 +104,33 @@ export default async function SchoolPage({ params }: Params) {
           }))}
         />
       </Section>
+
+      {sizeRows.length ? (
+        <Section
+          title="Founders per capita"
+          note={
+            <>
+              Founders divided by the school’s published size. The last column compares each rate with every school
+              that has the figure, pooled: 1× is average.
+              {size?.note ? ` ${size.note}` : ""}
+            </>
+          }
+        >
+          <Table
+            head={["Measure", "People", "Founders per capita", "Against all schools"]}
+            rows={sizeRows.map((row) => [
+              row.label,
+              <SourceLink key="p" href={row.source ?? ""}>
+                <span className="num">{num(row.people!)}</span>
+              </SourceLink>,
+              <span key="r">
+                <span className="num">{rate(row.per!.rate)}</span> per {num(row.base)}
+              </span>,
+              <span key="i" className="num">{times(row.per!.index)}</span>,
+            ])}
+          />
+        </Section>
+      ) : null}
 
       {trayo ? (
         <Section
