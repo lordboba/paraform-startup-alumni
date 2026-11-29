@@ -1,0 +1,1077 @@
+[
+ {
+  "school": "Stanford",
+  "lat": 37.4275,
+  "lng": -122.1703,
+  "country": "United States",
+  "countryId": "840",
+  "state": "California",
+  "stateId": "06",
+  "source": "https://en.wikipedia.org/wiki/Stanford_University"
+ },
+ {
+  "school": "Harvard",
+  "lat": 42.3744,
+  "lng": -71.1169,
+  "country": "United States",
+  "countryId": "840",
+  "state": "Massachusetts",
+  "stateId": "25",
+  "source": "https://en.wikipedia.org/wiki/Harvard_University"
+ },
+ {
+  "school": "MIT",
+  "lat": 42.3597,
+  "lng": -71.0919,
+  "country": "United States",
+  "countryId": "840",
+  "state": "Massachusetts",
+  "stateId": "25",
+  "source": "https://en.wikipedia.org/wiki/Massachusetts_Institute_of_Technology"
+ },
+ {
+  "school": "Carnegie Mellon",
+  "lat": 40.4425,
+  "lng": -79.9433,
+  "country": "United States",
+  "countryId": "840",
+  "state": "Pennsylvania",
+  "stateId": "42",
+  "source": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University"
+ },
+ {
+  "school": "UC Berkeley",
+  "lat": 37.8719,
+  "lng": -122.2583,
+  "country": "United States",
+  "countryId": "840",
+  "state": "California",
+  "stateId": "06",
+  "source": "https://en.wikipedia.org/wiki/University_of_California%2C_Berkeley"
+ },
+ {
+  "school": "Toronto",
+  "lat": 43.6617,
+  "lng": -79.395,
+  "country": "Canada",
+  "countryId": "124",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/University_of_Toronto"
+ },
+ {
+  "school": "Princeton",
+  "lat": 40.3453,
+  "lng": -74.6561,
+  "country": "United States",
+  "countryId": "840",
+  "state": "New Jersey",
+  "stateId": "34",
+  "source": "https://en.wikipedia.org/wiki/Princeton_University"
+ },
+ {
+  "school": "USC",
+  "lat": 34.0206,
+  "lng": -118.2848,
+  "country": "United States",
+  "countryId": "840",
+  "state": "California",
+  "stateId": "06",
+  "source": "https://en.wikipedia.org/wiki/University_of_Southern_California"
+ },
+ {
+  "school": "NYU",
+  "lat": 40.73,
+  "lng": -73.995,
+  "country": "United States",
+  "countryId": "840",
+  "state": "New York",
+  "stateId": "36",
+  "source": "https://en.wikipedia.org/wiki/New_York_University"
+ },
+ {
+  "school": "Penn",
+  "lat": 39.9519,
+  "lng": -75.1936,
+  "country": "United States",
+  "countryId": "840",
+  "state": "Pennsylvania",
+  "stateId": "42",
+  "source": "https://en.wikipedia.org/wiki/University_of_Pennsylvania"
+ },
+ {
+  "school": "Columbia",
+  "lat": 40.8075,
+  "lng": -73.9619,
+  "country": "United States",
+  "countryId": "840",
+  "state": "New York",
+  "stateId": "36",
+  "source": "https://en.wikipedia.org/wiki/Columbia_University"
+ },
+ {
+  "school": "Cornell",
+  "lat": 42.4492,
+  "lng": -76.4839,
+  "country": "United States",
+  "countryId": "840",
+  "state": "New York",
+  "stateId": "36",
+  "source": "https://en.wikipedia.org/wiki/Cornell_University"
+ },
+ {
+  "school": "École Polytechnique",
+  "lat": 48.7125,
+  "lng": 2.21,
+  "country": "France",
+  "countryId": "250",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/%C3%89cole_polytechnique"
+ },
+ {
+  "school": "IIT Delhi",
+  "lat": 28.545,
+  "lng": 77.1922,
+  "country": "India",
+  "countryId": "356",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/IIT_Delhi"
+ },
+ {
+  "school": "UCLA",
+  "lat": 34.0722,
+  "lng": -118.4427,
+  "country": "United States",
+  "countryId": "840",
+  "state": "California",
+  "stateId": "06",
+  "source": "https://en.wikipedia.org/wiki/University_of_California%2C_Los_Angeles"
+ },
+ {
+  "school": "Caltech",
+  "lat": 34.1375,
+  "lng": -118.125,
+  "country": "United States",
+  "countryId": "840",
+  "state": "California",
+  "stateId": "06",
+  "source": "https://en.wikipedia.org/wiki/California_Institute_of_Technology"
+ },
+ {
+  "school": "Cambridge",
+  "lat": 52.2053,
+  "lng": 0.1172,
+  "country": "United Kingdom",
+  "countryId": "826",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/University_of_Cambridge"
+ },
+ {
+  "school": "IIT Bombay",
+  "lat": 19.1336,
+  "lng": 72.9154,
+  "country": "India",
+  "countryId": "356",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/IIT_Bombay"
+ },
+ {
+  "school": "Oxford",
+  "lat": 51.755,
+  "lng": -1.255,
+  "country": "United Kingdom",
+  "countryId": "826",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/University_of_Oxford"
+ },
+ {
+  "school": "University of Washington",
+  "lat": 47.6542,
+  "lng": -122.3081,
+  "country": "United States",
+  "countryId": "840",
+  "state": "Washington",
+  "stateId": "53",
+  "source": "https://en.wikipedia.org/wiki/University_of_Washington"
+ },
+ {
+  "school": "Yale",
+  "lat": 41.3164,
+  "lng": -72.9222,
+  "country": "United States",
+  "countryId": "840",
+  "state": "Connecticut",
+  "stateId": "09",
+  "source": "https://en.wikipedia.org/wiki/Yale_University"
+ },
+ {
+  "school": "Dartmouth",
+  "lat": 43.7033,
+  "lng": -72.2883,
+  "country": "United States",
+  "countryId": "840",
+  "state": "New Hampshire",
+  "stateId": "33",
+  "source": "https://en.wikipedia.org/wiki/Dartmouth_College"
+ },
+ {
+  "school": "Fudan",
+  "lat": 31.2989,
+  "lng": 121.4992,
+  "country": "China",
+  "countryId": "156",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/Fudan_University"
+ },
+ {
+  "school": "Georgetown",
+  "lat": 38.9072,
+  "lng": -77.0728,
+  "country": "United States",
+  "countryId": "840",
+  "state": "District of Columbia",
+  "stateId": "11",
+  "source": "https://en.wikipedia.org/wiki/Georgetown_University"
+ },
+ {
+  "school": "Georgia Tech",
+  "lat": 33.776,
+  "lng": -84.396,
+  "country": "United States",
+  "countryId": "840",
+  "state": "Georgia",
+  "stateId": "13",
+  "source": "https://en.wikipedia.org/wiki/Georgia_Tech"
+ },
+ {
+  "school": "IIT Madras",
+  "lat": 12.9915,
+  "lng": 80.2336,
+  "country": "India",
+  "countryId": "356",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/IIT_Madras"
+ },
+ {
+  "school": "McGill",
+  "lat": 45.505,
+  "lng": -73.5775,
+  "country": "Canada",
+  "countryId": "124",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/McGill_University"
+ },
+ {
+  "school": "Peking University",
+  "lat": 39.99,
+  "lng": 116.3014,
+  "country": "China",
+  "countryId": "156",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/Peking_University"
+ },
+ {
+  "school": "Sapienza University of Rome",
+  "lat": 41.9033,
+  "lng": 12.5158,
+  "country": "Italy",
+  "countryId": "380",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/Sapienza_University_of_Rome"
+ },
+ {
+  "school": "Tongji University",
+  "lat": 31.2827,
+  "lng": 121.5066,
+  "country": "China",
+  "countryId": "156",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/Tongji_University"
+ },
+ {
+  "school": "Université Paris-Saclay",
+  "lat": 48.7117,
+  "lng": 2.1713,
+  "country": "France",
+  "countryId": "250",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/Paris-Saclay_University"
+ },
+ {
+  "school": "University of Sydney",
+  "lat": -33.8875,
+  "lng": 151.19,
+  "country": "Australia",
+  "countryId": "036",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/University_of_Sydney"
+ },
+ {
+  "school": "University of Virginia",
+  "lat": 38.0356,
+  "lng": -78.5033,
+  "country": "United States",
+  "countryId": "840",
+  "state": "Virginia",
+  "stateId": "51",
+  "source": "https://en.wikipedia.org/wiki/University_of_Virginia"
+ },
+ {
+  "school": "University of Warsaw",
+  "lat": 52.2403,
+  "lng": 21.0192,
+  "country": "Poland",
+  "countryId": "616",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/University_of_Warsaw"
+ },
+ {
+  "school": "University of Wisconsin–Madison",
+  "lat": 43.0753,
+  "lng": -89.4042,
+  "country": "United States",
+  "countryId": "840",
+  "state": "Wisconsin",
+  "stateId": "55",
+  "source": "https://en.wikipedia.org/wiki/University_of_Wisconsin%E2%80%93Madison"
+ },
+ {
+  "school": "UT Austin",
+  "lat": 30.285,
+  "lng": -97.735,
+  "country": "United States",
+  "countryId": "840",
+  "state": "Texas",
+  "stateId": "48",
+  "source": "https://en.wikipedia.org/wiki/University_of_Texas_at_Austin"
+ },
+ {
+  "school": "Aalto University",
+  "lat": 60.1861,
+  "lng": 24.8286,
+  "country": "Finland",
+  "countryId": "246",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/Aalto_University"
+ },
+ {
+  "school": "Belarusian State University",
+  "lat": 53.9006,
+  "lng": 27.5586,
+  "country": "Belarus",
+  "countryId": "112",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/Minsk",
+  "note": "Placed at Minsk, the town the school is in."
+ },
+ {
+  "school": "Birla Institute of Technology, Mesra",
+  "lat": 23.4167,
+  "lng": 85.4403,
+  "country": "India",
+  "countryId": "356",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/Birla_Institute_of_Technology%2C_Mesra"
+ },
+ {
+  "school": "Brandeis",
+  "lat": 42.3657,
+  "lng": -71.2597,
+  "country": "United States",
+  "countryId": "840",
+  "state": "Massachusetts",
+  "stateId": "25",
+  "source": "https://en.wikipedia.org/wiki/Brandeis_University"
+ },
+ {
+  "school": "Carleton",
+  "lat": 44.4619,
+  "lng": -93.1536,
+  "country": "United States",
+  "countryId": "840",
+  "state": "Minnesota",
+  "stateId": "27",
+  "source": "https://en.wikipedia.org/wiki/Carleton_College"
+ },
+ {
+  "school": "Colby",
+  "lat": 44.5642,
+  "lng": -69.6631,
+  "country": "United States",
+  "countryId": "840",
+  "state": "Maine",
+  "stateId": "23",
+  "source": "https://en.wikipedia.org/wiki/Colby_College"
+ },
+ {
+  "school": "Duke",
+  "lat": 36.0014,
+  "lng": -78.9383,
+  "country": "United States",
+  "countryId": "840",
+  "state": "North Carolina",
+  "stateId": "37",
+  "source": "https://en.wikipedia.org/wiki/Duke_University"
+ },
+ {
+  "school": "École des Ponts ParisTech",
+  "lat": 48.8411,
+  "lng": 2.5878,
+  "country": "France",
+  "countryId": "250",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/%C3%89cole_nationale_des_ponts_et_chauss%C3%A9es"
+ },
+ {
+  "school": "École Normale Supérieure",
+  "lat": 48.8419,
+  "lng": 2.3447,
+  "country": "France",
+  "countryId": "250",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/%C3%89cole_normale_sup%C3%A9rieure_(Paris)"
+ },
+ {
+  "school": "École Normale Supérieure Paris-Saclay",
+  "lat": 48.7887,
+  "lng": 2.3266,
+  "country": "France",
+  "countryId": "250",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/%C3%89cole_normale_sup%C3%A9rieure_Paris-Saclay"
+ },
+ {
+  "school": "IIT Kharagpur",
+  "lat": 22.3197,
+  "lng": 87.31,
+  "country": "India",
+  "countryId": "356",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/IIT_Kharagpur"
+ },
+ {
+  "school": "Imperial College London",
+  "lat": 51.4983,
+  "lng": -0.1769,
+  "country": "United Kingdom",
+  "countryId": "826",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/Imperial_College_London"
+ },
+ {
+  "school": "Indiana University Bloomington",
+  "lat": 39.1672,
+  "lng": -86.5214,
+  "country": "United States",
+  "countryId": "840",
+  "state": "Indiana",
+  "stateId": "18",
+  "source": "https://en.wikipedia.org/wiki/Indiana_University_Bloomington"
+ },
+ {
+  "school": "Karlsruhe Institute of Technology",
+  "lat": 49.0094,
+  "lng": 8.4117,
+  "country": "Germany",
+  "countryId": "276",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/Karlsruhe_Institute_of_Technology"
+ },
+ {
+  "school": "Kenyon College",
+  "lat": 40.3764,
+  "lng": -82.3958,
+  "country": "United States",
+  "countryId": "840",
+  "state": "Ohio",
+  "stateId": "39",
+  "source": "https://en.wikipedia.org/wiki/Kenyon_College"
+ },
+ {
+  "school": "Kettering",
+  "lat": 43.0125,
+  "lng": -83.7125,
+  "country": "United States",
+  "countryId": "840",
+  "state": "Michigan",
+  "stateId": "26",
+  "source": "https://en.wikipedia.org/wiki/Kettering_University"
+ },
+ {
+  "school": "Kharkiv Polytechnic Institute",
+  "lat": 50,
+  "lng": 36.25,
+  "country": "Ukraine",
+  "countryId": "804",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/Kharkiv_Polytechnic_Institute"
+ },
+ {
+  "school": "KTH Royal Institute of Technology",
+  "lat": 59.3472,
+  "lng": 18.0728,
+  "country": "Sweden",
+  "countryId": "752",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/KTH_Royal_Institute_of_Technology"
+ },
+ {
+  "school": "Kyiv Polytechnic Institute",
+  "lat": 50.4497,
+  "lng": 30.4608,
+  "country": "Ukraine",
+  "countryId": "804",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/Kyiv_Polytechnic_Institute"
+ },
+ {
+  "school": "Ludwig Maximilian University of Munich",
+  "lat": 48.1508,
+  "lng": 11.5803,
+  "country": "Germany",
+  "countryId": "276",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/LMU_Munich"
+ },
+ {
+  "school": "Michigan Technological University",
+  "lat": 47.12,
+  "lng": -88.55,
+  "country": "United States",
+  "countryId": "840",
+  "state": "Michigan",
+  "stateId": "26",
+  "source": "https://en.wikipedia.org/wiki/Michigan_Technological_University"
+ },
+ {
+  "school": "National Taiwan University",
+  "lat": 25.0167,
+  "lng": 121.5333,
+  "country": "Taiwan",
+  "countryId": "158",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/National_Taiwan_University"
+ },
+ {
+  "school": "Northwestern",
+  "lat": 42.0558,
+  "lng": -87.6747,
+  "country": "United States",
+  "countryId": "840",
+  "state": "Illinois",
+  "stateId": "17",
+  "source": "https://en.wikipedia.org/wiki/Northwestern_University"
+ },
+ {
+  "school": "Oberlin College",
+  "lat": 41.2931,
+  "lng": -82.2217,
+  "country": "United States",
+  "countryId": "840",
+  "state": "Ohio",
+  "stateId": "39",
+  "source": "https://en.wikipedia.org/wiki/Oberlin_College"
+ },
+ {
+  "school": "Olin College of Engineering",
+  "lat": 42.2935,
+  "lng": -71.2639,
+  "country": "United States",
+  "countryId": "840",
+  "state": "Massachusetts",
+  "stateId": "25",
+  "source": "https://en.wikipedia.org/wiki/Olin_College_of_Engineering"
+ },
+ {
+  "school": "Open University of Israel",
+  "lat": 32.1886,
+  "lng": 34.8878,
+  "country": "Israel",
+  "countryId": "376",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/Open_University_of_Israel"
+ },
+ {
+  "school": "Politehnica University of Bucharest",
+  "lat": 44.4383,
+  "lng": 26.0514,
+  "country": "Romania",
+  "countryId": "642",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/Politehnica_University_of_Bucharest"
+ },
+ {
+  "school": "Pune Institute of Computer Technology",
+  "lat": 18.5211,
+  "lng": 73.8553,
+  "country": "India",
+  "countryId": "356",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/Pune",
+  "note": "Placed at Pune, the town the school is in."
+ },
+ {
+  "school": "Queen’s University",
+  "lat": 44.225,
+  "lng": -76.495,
+  "country": "Canada",
+  "countryId": "124",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/Queen's_University_at_Kingston"
+ },
+ {
+  "school": "Rajiv Gandhi University of Knowledge Technologies, IIIT Idupulapaya",
+  "lat": 14.3667,
+  "lng": 78.4667,
+  "country": "India",
+  "countryId": "356",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/Vempalle",
+  "note": "Placed at Vempalle, the town the school is in."
+ },
+ {
+  "school": "RWTH Aachen University",
+  "lat": 50.7778,
+  "lng": 6.0781,
+  "country": "Germany",
+  "countryId": "276",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/RWTH_Aachen_University"
+ },
+ {
+  "school": "Saint Louis University",
+  "lat": 38.6364,
+  "lng": -90.2342,
+  "country": "United States",
+  "countryId": "840",
+  "state": "Missouri",
+  "stateId": "29",
+  "source": "https://en.wikipedia.org/wiki/Saint_Louis_University"
+ },
+ {
+  "school": "Sorbonne University",
+  "lat": 48.8511,
+  "lng": 2.3406,
+  "country": "France",
+  "countryId": "250",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/Sorbonne_University"
+ },
+ {
+  "school": "St. Stephen’s College, Delhi",
+  "lat": 28.6856,
+  "lng": 77.2116,
+  "country": "India",
+  "countryId": "356",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/St._Stephen's_College%2C_Delhi"
+ },
+ {
+  "school": "Télécom Paris",
+  "lat": 48.7128,
+  "lng": 2.1994,
+  "country": "France",
+  "countryId": "250",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/T%C3%A9l%C3%A9com_Paris"
+ },
+ {
+  "school": "Tsinghua",
+  "lat": 40,
+  "lng": 116.3267,
+  "country": "China",
+  "countryId": "156",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/Tsinghua_University"
+ },
+ {
+  "school": "TU Berlin",
+  "lat": 52.5119,
+  "lng": 13.3264,
+  "country": "Germany",
+  "countryId": "276",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/Technische_Universit%C3%A4t_Berlin"
+ },
+ {
+  "school": "TU Delft",
+  "lat": 52.0017,
+  "lng": 4.3725,
+  "country": "Netherlands",
+  "countryId": "528",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/Delft_University_of_Technology"
+ },
+ {
+  "school": "TU Dortmund University",
+  "lat": 51.4925,
+  "lng": 7.4142,
+  "country": "Germany",
+  "countryId": "276",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/Technical_University_of_Dortmund"
+ },
+ {
+  "school": "UC Irvine",
+  "lat": 33.6456,
+  "lng": -117.8425,
+  "country": "United States",
+  "countryId": "840",
+  "state": "California",
+  "stateId": "06",
+  "source": "https://en.wikipedia.org/wiki/University_of_California%2C_Irvine"
+ },
+ {
+  "school": "UC Santa Barbara",
+  "lat": 34.4164,
+  "lng": -119.8464,
+  "country": "United States",
+  "countryId": "840",
+  "state": "California",
+  "stateId": "06",
+  "source": "https://en.wikipedia.org/wiki/University_of_California%2C_Santa_Barbara"
+ },
+ {
+  "school": "UC Santa Cruz",
+  "lat": 37,
+  "lng": -122.06,
+  "country": "United States",
+  "countryId": "840",
+  "state": "California",
+  "stateId": "06",
+  "source": "https://en.wikipedia.org/wiki/University_of_California%2C_Santa_Cruz"
+ },
+ {
+  "school": "Universidad Adolfo Ibáñez",
+  "lat": -33.486,
+  "lng": -70.518,
+  "country": "Chile",
+  "countryId": "152",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/Adolfo_Ib%C3%A1%C3%B1ez_University"
+ },
+ {
+  "school": "Universidad del Pacífico",
+  "lat": -12.0839,
+  "lng": -77.0483,
+  "country": "Peru",
+  "countryId": "604",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/Universidad_del_Pac%C3%ADfico_(Peru)"
+ },
+ {
+  "school": "Université des Sciences Humaines de Strasbourg",
+  "lat": 48.5803,
+  "lng": 7.7644,
+  "country": "France",
+  "countryId": "250",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/University_of_Strasbourg"
+ },
+ {
+  "school": "Université Paris-Est",
+  "lat": 48.8529,
+  "lng": 2.6027,
+  "country": "France",
+  "countryId": "250",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/Champs-sur-Marne",
+  "note": "Placed at Champs-sur-Marne, the town the school is in."
+ },
+ {
+  "school": "University of Amsterdam",
+  "lat": 52.3683,
+  "lng": 4.8903,
+  "country": "Netherlands",
+  "countryId": "528",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/University_of_Amsterdam"
+ },
+ {
+  "school": "University of Arizona",
+  "lat": 32.2319,
+  "lng": -110.9527,
+  "country": "United States",
+  "countryId": "840",
+  "state": "Arizona",
+  "stateId": "04",
+  "source": "https://en.wikipedia.org/wiki/University_of_Arizona"
+ },
+ {
+  "school": "University of Birmingham",
+  "lat": 52.4506,
+  "lng": -1.9306,
+  "country": "United Kingdom",
+  "countryId": "826",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/University_of_Birmingham"
+ },
+ {
+  "school": "University of Bonn",
+  "lat": 50.7339,
+  "lng": 7.1022,
+  "country": "Germany",
+  "countryId": "276",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/University_of_Bonn"
+ },
+ {
+  "school": "University of British Columbia",
+  "lat": 49.2647,
+  "lng": -123.2528,
+  "country": "Canada",
+  "countryId": "124",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/University_of_British_Columbia"
+ },
+ {
+  "school": "University of Bucharest",
+  "lat": 44.4356,
+  "lng": 26.1011,
+  "country": "Romania",
+  "countryId": "642",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/University_of_Bucharest"
+ },
+ {
+  "school": "University of Chicago",
+  "lat": 41.7897,
+  "lng": -87.5997,
+  "country": "United States",
+  "countryId": "840",
+  "state": "Illinois",
+  "stateId": "17",
+  "source": "https://en.wikipedia.org/wiki/University_of_Chicago"
+ },
+ {
+  "school": "University of East Anglia",
+  "lat": 52.6217,
+  "lng": 1.2417,
+  "country": "United Kingdom",
+  "countryId": "826",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/University_of_East_Anglia"
+ },
+ {
+  "school": "University of Georgia",
+  "lat": 33.9558,
+  "lng": -83.3745,
+  "country": "United States",
+  "countryId": "840",
+  "state": "Georgia",
+  "stateId": "13",
+  "source": "https://en.wikipedia.org/wiki/University_of_Georgia"
+ },
+ {
+  "school": "University of Grenoble",
+  "lat": 45.1894,
+  "lng": 5.77,
+  "country": "France",
+  "countryId": "250",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/Grenoble_Alpes_University"
+ },
+ {
+  "school": "University of Helsinki",
+  "lat": 60.1694,
+  "lng": 24.9486,
+  "country": "Finland",
+  "countryId": "246",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/University_of_Helsinki"
+ },
+ {
+  "school": "University of Michigan",
+  "lat": 42.2769,
+  "lng": -83.7381,
+  "country": "United States",
+  "countryId": "840",
+  "state": "Michigan",
+  "stateId": "26",
+  "source": "https://en.wikipedia.org/wiki/University_of_Michigan"
+ },
+ {
+  "school": "University of Montana",
+  "lat": 46.86,
+  "lng": -113.9853,
+  "country": "United States",
+  "countryId": "840",
+  "state": "Montana",
+  "stateId": "30",
+  "source": "https://en.wikipedia.org/wiki/University_of_Montana"
+ },
+ {
+  "school": "University of New Brunswick",
+  "lat": 45.9458,
+  "lng": -66.6417,
+  "country": "Canada",
+  "countryId": "124",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/University_of_New_Brunswick"
+ },
+ {
+  "school": "University of Otago",
+  "lat": -45.8656,
+  "lng": 170.5139,
+  "country": "New Zealand",
+  "countryId": "554",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/University_of_Otago"
+ },
+ {
+  "school": "University of Pittsburgh",
+  "lat": 40.4446,
+  "lng": -79.9533,
+  "country": "United States",
+  "countryId": "840",
+  "state": "Pennsylvania",
+  "stateId": "42",
+  "source": "https://en.wikipedia.org/wiki/University_of_Pittsburgh"
+ },
+ {
+  "school": "University of St Andrews",
+  "lat": 56.3404,
+  "lng": -2.7955,
+  "country": "United Kingdom",
+  "countryId": "826",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/St_Andrews",
+  "note": "Placed at St Andrews, the town the school is in."
+ },
+ {
+  "school": "University of Vaasa",
+  "lat": 63.1055,
+  "lng": 21.5929,
+  "country": "Finland",
+  "countryId": "246",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/University_of_Vaasa"
+ },
+ {
+  "school": "University of Waterloo",
+  "lat": 43.4769,
+  "lng": -80.5547,
+  "country": "Canada",
+  "countryId": "124",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/University_of_Waterloo"
+ },
+ {
+  "school": "University of Wisconsin–Oshkosh",
+  "lat": 44.0267,
+  "lng": -88.5508,
+  "country": "United States",
+  "countryId": "840",
+  "state": "Wisconsin",
+  "stateId": "55",
+  "source": "https://en.wikipedia.org/wiki/University_of_Wisconsin%E2%80%93Oshkosh"
+ },
+ {
+  "school": "Utrecht University",
+  "lat": 52.0853,
+  "lng": 5.175,
+  "country": "Netherlands",
+  "countryId": "528",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/Utrecht_University"
+ },
+ {
+  "school": "Virginia Tech",
+  "lat": 37.225,
+  "lng": -80.425,
+  "country": "United States",
+  "countryId": "840",
+  "state": "Virginia",
+  "stateId": "51",
+  "source": "https://en.wikipedia.org/wiki/Virginia_Tech"
+ },
+ {
+  "school": "Vrije Universiteit Amsterdam",
+  "lat": 52.3339,
+  "lng": 4.865,
+  "country": "Netherlands",
+  "countryId": "528",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/Vrije_Universiteit_Amsterdam"
+ },
+ {
+  "school": "Wesleyan",
+  "lat": 41.5556,
+  "lng": -72.6558,
+  "country": "United States",
+  "countryId": "840",
+  "state": "Connecticut",
+  "stateId": "09",
+  "source": "https://en.wikipedia.org/wiki/Wesleyan_University"
+ },
+ {
+  "school": "Zhejiang University",
+  "lat": 30.2636,
+  "lng": 120.1208,
+  "country": "China",
+  "countryId": "156",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/Zhejiang_University"
+ }
+]

@@ -101,3 +101,70 @@ export type School = {
   /** Founders per 100,000 alumni. */
   perAlumni: FounderRate | null;
 };
+
+/** A point on the map with the regions it falls in. */
+export type Place = {
+  lat: number;
+  lng: number;
+  country: string;
+  countryId: string;
+  state: string | null;
+  stateId: string | null;
+  source: string;
+  note?: string;
+};
+
+/** Founders who went on to build at one headquarters city. */
+export type Flow = { hq: string; founders: number };
+
+/** A country or US state, with everything the map ranks it by. */
+export type MapRegion = {
+  id: string;
+  name: string;
+  /** Distinct founders who studied here. */
+  founders: number;
+  schools: number;
+  startups: number;
+  /** Founders who studied here per million residents. */
+  perMillion: number | null;
+  /** Distinct founders of startups headquartered here. */
+  built: number;
+  /** Founders who built here minus founders who studied here. */
+  net: number;
+  /** Share of founders who studied here and also built a startup here. */
+  stayed: number | null;
+  /** Median distance from school to the startup's headquarters. */
+  km: number | null;
+  meanScore: number | null;
+  topSchool: string | null;
+  schoolList: { name: string; founders: number }[];
+  flows: Flow[];
+};
+
+export type MapSchool = {
+  slug: string;
+  name: string;
+  x: number;
+  y: number;
+  regionId: string;
+  founders: number;
+  startups: number;
+  perStudents: number | null;
+  perAlumni: number | null;
+  km: number | null;
+  flows: Flow[];
+};
+
+/** One projected map: every outline, plus the regions and schools that carry data. */
+export type MapView = {
+  key: "world" | "us";
+  label: string;
+  noun: "country" | "state";
+  width: number;
+  height: number;
+  shapes: { id: string; name: string; d: string }[];
+  regions: MapRegion[];
+  schools: MapSchool[];
+  /** Headquarters cities that fall inside this map. */
+  hqs: Record<string, { x: number; y: number }>;
+};

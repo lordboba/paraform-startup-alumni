@@ -1,0 +1,271 @@
+{
+ "source": "https://www.wikidata.org/wiki/Property:P1082",
+ "countries": [
+  {
+   "id": "036",
+   "name": "Australia",
+   "population": 27614411,
+   "year": "2025"
+  },
+  {
+   "id": "112",
+   "name": "Belarus",
+   "population": 9056080,
+   "year": "2026"
+  },
+  {
+   "id": "124",
+   "name": "Canada",
+   "population": 36991981,
+   "year": "2021"
+  },
+  {
+   "id": "152",
+   "name": "Chile",
+   "population": 19458000,
+   "year": "2021"
+  },
+  {
+   "id": "156",
+   "name": "China",
+   "population": 1404890000,
+   "year": "2025"
+  },
+  {
+   "id": "158",
+   "name": "Taiwan",
+   "population": 23262544,
+   "year": "2026"
+  },
+  {
+   "id": "246",
+   "name": "Finland",
+   "population": 5652881,
+   "year": "2025"
+  },
+  {
+   "id": "250",
+   "name": "France",
+   "population": 68605616,
+   "year": "2025"
+  },
+  {
+   "id": "276",
+   "name": "Germany",
+   "population": 83467117,
+   "year": "2025"
+  },
+  {
+   "id": "356",
+   "name": "India",
+   "population": 1326093247,
+   "year": "2020"
+  },
+  {
+   "id": "376",
+   "name": "Israel",
+   "population": 9840000,
+   "year": "2023"
+  },
+  {
+   "id": "380",
+   "name": "Italy",
+   "population": 58850717,
+   "year": "2023"
+  },
+  {
+   "id": "528",
+   "name": "Netherlands",
+   "population": 17100715,
+   "year": "2013"
+  },
+  {
+   "id": "554",
+   "name": "New Zealand",
+   "population": 5307800,
+   "year": "2024"
+  },
+  {
+   "id": "604",
+   "name": "Peru",
+   "population": 34157732,
+   "year": "2025"
+  },
+  {
+   "id": "616",
+   "name": "Poland",
+   "population": 37563071,
+   "year": "2024"
+  },
+  {
+   "id": "642",
+   "name": "Romania",
+   "population": 19053815,
+   "year": "2022"
+  },
+  {
+   "id": "752",
+   "name": "Sweden",
+   "population": 10609460,
+   "year": "2025"
+  },
+  {
+   "id": "804",
+   "name": "Ukraine",
+   "population": 41167335,
+   "year": "2022"
+  },
+  {
+   "id": "826",
+   "name": "United Kingdom",
+   "population": 67326569,
+   "year": "2021"
+  },
+  {
+   "id": "840",
+   "name": "United States",
+   "population": 340110988,
+   "year": "2024"
+  }
+ ],
+ "states": [
+  {
+   "id": "04",
+   "name": "Arizona",
+   "population": 7151502,
+   "year": "2020"
+  },
+  {
+   "id": "06",
+   "name": "California",
+   "population": 39538223,
+   "year": "2020"
+  },
+  {
+   "id": "09",
+   "name": "Connecticut",
+   "population": 3605944,
+   "year": "2020"
+  },
+  {
+   "id": "11",
+   "name": "District of Columbia",
+   "population": 689545,
+   "year": "2020"
+  },
+  {
+   "id": "13",
+   "name": "Georgia",
+   "population": 10711908,
+   "year": "2020"
+  },
+  {
+   "id": "17",
+   "name": "Illinois",
+   "population": 12812508,
+   "year": "2020"
+  },
+  {
+   "id": "18",
+   "name": "Indiana",
+   "population": 6785528,
+   "year": "2020"
+  },
+  {
+   "id": "23",
+   "name": "Maine",
+   "population": 1362359,
+   "year": "2020"
+  },
+  {
+   "id": "25",
+   "name": "Massachusetts",
+   "population": 7029917,
+   "year": "2020"
+  },
+  {
+   "id": "26",
+   "name": "Michigan",
+   "population": 10077331,
+   "year": "2020"
+  },
+  {
+   "id": "27",
+   "name": "Minnesota",
+   "population": 5706494,
+   "year": "2020"
+  },
+  {
+   "id": "29",
+   "name": "Missouri",
+   "population": 6154913,
+   "year": "2020"
+  },
+  {
+   "id": "30",
+   "name": "Montana",
+   "population": 1084225,
+   "year": "2020"
+  },
+  {
+   "id": "33",
+   "name": "New Hampshire",
+   "population": 1377529,
+   "year": "2020"
+  },
+  {
+   "id": "34",
+   "name": "New Jersey",
+   "population": 9288994,
+   "year": "2020"
+  },
+  {
+   "id": "36",
+   "name": "New York",
+   "population": 20201249,
+   "year": "2020"
+  },
+  {
+   "id": "37",
+   "name": "North Carolina",
+   "population": 10439388,
+   "year": "2020"
+  },
+  {
+   "id": "39",
+   "name": "Ohio",
+   "population": 11799448,
+   "year": "2020"
+  },
+  {
+   "id": "42",
+   "name": "Pennsylvania",
+   "population": 13002700,
+   "year": "2020"
+  },
+  {
+   "id": "48",
+   "name": "Texas",
+   "population": 29145505,
+   "year": "2020"
+  },
+  {
+   "id": "51",
+   "name": "Virginia",
+   "population": 8631393,
+   "year": "2020"
+  },
+  {
+   "id": "53",
+   "name": "Washington",
+   "population": 7705281,
+   "year": "2020"
+  },
+  {
+   "id": "55",
+   "name": "Wisconsin",
+   "population": 5893718,
+   "year": "2020"
+  }
+ ]
+}

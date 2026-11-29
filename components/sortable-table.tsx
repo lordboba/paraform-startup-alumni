@@ -16,7 +16,8 @@ export type Column = {
 };
 export type Row = {
   id: string;
-  href: string;
+  /** Where the row's name links to. Leave out when the table selects rows instead. */
+  href?: string;
   /** Raw values used for sorting and search. */
   values: Record<string, number | string | null>;
   /** Display strings; falls back to the raw value. */
@@ -36,6 +37,8 @@ export function SortableTable({
   initialSort,
   initialDirection = "desc",
   searchLabel,
+  onSelect,
+  selectedId,
 }: {
   columns: Column[];
   rows: Row[];
@@ -43,6 +46,9 @@ export function SortableTable({
   initialSort: string;
   initialDirection?: "asc" | "desc";
   searchLabel: string;
+  /** Turns each row's name into a button that selects the row. */
+  onSelect?: (id: string) => void;
+  selectedId?: string | null;
 }) {
   const [sort, setSort] = useState({ key: initialSort, direction: initialDirection });
   const [query, setQuery] = useState("");
@@ -135,7 +141,10 @@ export function SortableTable({
           </thead>
           <tbody>
             {visible.map((row) => (
-              <tr key={row.id} className="border-b border-line transition-colors hover:bg-wash">
+              <tr
+                key={row.id}
+                className={`border-b border-line transition-colors hover:bg-wash ${row.id === selectedId ? "bg-wash" : ""}`}
+              >
                 {columns.map((column) => {
                   const raw = row.values[column.key];
                   const text = row.text?.[column.key] ?? (raw == null ? "–" : String(raw));
@@ -146,12 +155,23 @@ export function SortableTable({
                         raw == null ? "text-faint" : ""
                       } ${column.hideOnMobile ? "hidden md:table-cell" : ""}`}
                     >
-                      {column.key === linkKey ? (
+                      {column.key !== linkKey ? (
+                        text
+                      ) : onSelect ? (
+                        <button
+                          type="button"
+                          aria-pressed={row.id === selectedId}
+                          onClick={() => onSelect(row.id)}
+                          className="text-left font-medium hover:underline hover:underline-offset-4"
+                        >
+                          {text}
+                        </button>
+                      ) : row.href ? (
                         <Link href={row.href} className="font-medium hover:underline hover:underline-offset-4">
                           {text}
                         </Link>
                       ) : (
-                        text
+                        <span className="font-medium">{text}</span>
                       )}
                     </td>
                   );

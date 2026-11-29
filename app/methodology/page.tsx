@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { PageHeader, Section, SourceLink } from "@/components/ui";
 import { PARAFORM_URL, RATE_BASE, TRAYO_URL, UPDATED, WORKBOOK, counts, founders, rates, schools } from "@/lib/data";
 import { num, rate } from "@/lib/format";
+import { populationSource } from "@/lib/geo";
 
 export const metadata: Metadata = { title: "Methodology" };
 
@@ -80,6 +81,30 @@ export default function MethodologyPage() {
           </div>
         </Section>
       ) : null}
+
+      <Section title="Map">
+        <div className="grid max-w-2xl gap-4">
+          <p>
+            Each school sits at the coordinates on its English Wikipedia article, or at the town it is in where the
+            article gives none. Its country and US state come from that point. A founder counts once in each place they
+            studied, however many schools they attended there, so a place’s total can be lower than the sum of its
+            schools.
+          </p>
+          <p>
+            “Built there” counts the founders of startups headquartered in a place, using the headquarters city in the
+            Paraform ranking. Net flow is built there minus studied there. “Stayed” is the share of founders who
+            studied in a place and also founded a startup headquartered in it. Distance is measured in a straight line
+            from school to headquarters, averaged per founder, and the median founder is shown.
+          </p>
+          <p>
+            Founders per million residents uses population figures from{" "}
+            <SourceLink href={populationSource}>Wikidata</SourceLink>, whose reference years range from 2013 to 2026.
+            All 50 startups are headquartered in the United States, Toronto or Paris, so every other country shows a
+            net outflow by construction. A place with one founder is left unranked on the per-resident, stayed and
+            distance measures.
+          </p>
+        </div>
+      </Section>
 
       <Section title="Employees">
         <div className="grid max-w-2xl gap-4">

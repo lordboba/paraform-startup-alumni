@@ -1,0 +1,92 @@
+[
+ {
+  "hq": "Palo Alto",
+  "lat": 37.4444,
+  "lng": -122.16,
+  "country": "United States",
+  "countryId": "840",
+  "state": "California",
+  "stateId": "06",
+  "source": "https://en.wikipedia.org/wiki/Palo_Alto%2C_California"
+ },
+ {
+  "hq": "San Francisco",
+  "lat": 37.7775,
+  "lng": -122.4164,
+  "country": "United States",
+  "countryId": "840",
+  "state": "California",
+  "stateId": "06",
+  "source": "https://en.wikipedia.org/wiki/San_Francisco"
+ },
+ {
+  "hq": "Mountain View",
+  "lat": 37.3861,
+  "lng": -122.0839,
+  "country": "United States",
+  "countryId": "840",
+  "state": "California",
+  "stateId": "06",
+  "source": "https://en.wikipedia.org/wiki/Mountain_View%2C_California"
+ },
+ {
+  "hq": "New York",
+  "lat": 40.7128,
+  "lng": -74.0061,
+  "country": "United States",
+  "countryId": "840",
+  "state": "New York",
+  "stateId": "36",
+  "source": "https://en.wikipedia.org/wiki/New_York_City"
+ },
+ {
+  "hq": "Redwood City",
+  "lat": 37.4828,
+  "lng": -122.2361,
+  "country": "United States",
+  "countryId": "840",
+  "state": "California",
+  "stateId": "06",
+  "source": "https://en.wikipedia.org/wiki/Redwood_City%2C_California"
+ },
+ {
+  "hq": "Toronto",
+  "lat": 43.6525,
+  "lng": -79.3817,
+  "country": "Canada",
+  "countryId": "124",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/Toronto"
+ },
+ {
+  "hq": "Paris",
+  "lat": 48.8567,
+  "lng": 2.3522,
+  "country": "France",
+  "countryId": "250",
+  "state": null,
+  "stateId": null,
+  "source": "https://en.wikipedia.org/wiki/Paris"
+ },
+ {
+  "hq": "Los Angeles",
+  "lat": 34.05,
+  "lng": -118.25,
+  "country": "United States",
+  "countryId": "840",
+  "state": "California",
+  "stateId": "06",
+  "source": "https://en.wikipedia.org/wiki/Los_Angeles"
+ },
+ {
+  "hq": "Menlo Park",
+  "lat": 37.4528,
+  "lng": -122.1833,
+  "country": "United States",
+  "countryId": "840",
+  "state": "California",
+  "stateId": "06",
+  "source": "https://en.wikipedia.org/wiki/Menlo_Park%2C_California"
+ }
+]
