@@ -72,7 +72,10 @@ export default function MethodologyPage() {
               These are rough rates. Enrollment describes today’s student body, while founders attended over several
               decades. Schools define and date their alumni counts differently. Only schools with at least one founder
               appear, so the pooled rate overstates the rate across all universities. And with one or two founders, a
-              small school ranks high by arithmetic alone, so read each rate next to the founder count.
+              small school ranks high by arithmetic alone, so read each rate next to the founder count. For that reason
+              the schools table leaves out one-founder schools while it is sorted by a per-capita column, and
+              schools with one founder or one startup while it is sorted by mean score; a link above the table shows
+              them again.
             </p>
           </div>
         </Section>

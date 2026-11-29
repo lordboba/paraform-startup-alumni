@@ -3,7 +3,17 @@
 import Link from "next/link";
 import { useMemo, useState } from "react";
 
-export type Column = { key: string; label: string; numeric?: boolean; hideOnMobile?: boolean };
+export type Column = {
+  key: string;
+  label: string;
+  numeric?: boolean;
+  hideOnMobile?: boolean;
+  /**
+   * While the table is sorted by this column, hide rows where any listed value is below its minimum:
+   * the rows where this column rests on too small a sample to rank. Readers can show them again.
+   */
+  hideBelow?: { min: Record<string, number>; singular: string; plural: string };
+};
 export type Row = {
   id: string;
   href: string;
@@ -36,12 +46,18 @@ export function SortableTable({
 }) {
   const [sort, setSort] = useState({ key: initialSort, direction: initialDirection });
   const [query, setQuery] = useState("");
+  const [showThin, setShowThin] = useState(false);
 
-  const visible = useMemo(() => {
+  const rule = columns.find((column) => column.key === sort.key)?.hideBelow;
+
+  const { visible, thin } = useMemo(() => {
     const q = fold(query.trim());
     const sign = sort.direction === "asc" ? 1 : -1;
-    return rows
-      .filter((row) => !q || fold(String(row.values[linkKey])).includes(q))
+    const matched = rows.filter((row) => !q || fold(String(row.values[linkKey])).includes(q));
+    const isThin = (row: Row) =>
+      rule != null && Object.entries(rule.min).some(([key, min]) => ((row.values[key] as number | null) ?? 0) < min);
+    const thin = matched.filter(isThin).length;
+    const visible = (showThin ? matched : matched.filter((row) => !isThin(row)))
       .sort((a, b) => {
         const x = a.values[sort.key];
         const y = b.values[sort.key];
@@ -49,14 +65,17 @@ export function SortableTable({
         const order = typeof x === "string" ? x.localeCompare(String(y)) : x - (y as number);
         return order * sign || String(a.values[linkKey]).localeCompare(String(b.values[linkKey]));
       });
-  }, [rows, query, sort, linkKey]);
+    return { visible, thin };
+  }, [rows, query, sort, linkKey, rule, showThin]);
 
-  const toggle = (column: Column) =>
+  const toggle = (column: Column) => {
+    setShowThin(false);
     setSort((current) =>
       current.key === column.key
         ? { key: column.key, direction: current.direction === "asc" ? "desc" : "asc" }
         : { key: column.key, direction: column.numeric ? "desc" : "asc" },
     );
+  };
 
   return (
     <div>
@@ -73,6 +92,15 @@ export function SortableTable({
           <span className="num">{visible.length}</span> of <span className="num">{rows.length}</span>
         </p>
       </div>
+      {rule && thin ? (
+        <p className="mb-3 text-sm text-muted" aria-live="polite">
+          {showThin ? "Showing" : "Hiding"} <span className="num">{thin}</span> {thin === 1 ? rule.singular : rule.plural}
+          , too small a sample to rank by this column.{" "}
+          <button type="button" className="link" onClick={() => setShowThin((shown) => !shown)}>
+            {showThin ? "Hide" : "Show"}
+          </button>
+        </p>
+      ) : null}
       <div className="overflow-x-auto">
         <table className="w-full border-collapse text-sm">
           <thead>
