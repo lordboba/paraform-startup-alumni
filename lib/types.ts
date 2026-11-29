@@ -68,7 +68,7 @@ export type SchoolSize = {
   enrollmentSource: string | null;
   /** Alumni as the school reports them. */
   alumni: number | null;
-  /** "living" when the school counts living alumni; "total" when it counts everyone since founding. */
+  /** "living" when the school says living alumni; "total" when it gives an alumni count without saying so. */
   alumniBasis: "living" | "total" | null;
   alumniYear: string | null;
   alumniSource: string | null;

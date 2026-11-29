@@ -17,6 +17,7 @@ const SOURCES = [
 export default function MethodologyPage() {
   const disputed = founders.length - counts.coreFounders;
   const livingCounts = schools.filter((s) => s.perAlumni && s.size?.alumniBasis === "living").length;
+  const wikipediaCounts = schools.filter((s) => s.size?.enrollmentSource?.includes("wikipedia.org")).length;
   return (
     <>
       <PageHeader title="Methodology">Reviewed {UPDATED}. All figures are dated snapshots of public records.</PageHeader>
@@ -49,11 +50,17 @@ export default function MethodologyPage() {
               A rate of 10 per {num(RATE_BASE.alumni)} alumni is 0.01% of alumni.
             </p>
             <p>
-              Enrollment is the latest total headcount, undergraduate and graduate, from the school or a statistical
-              agency, and is available for {rates.students.schools} of {counts.schools} schools. Alumni is the school’s
-              own count, available for {rates.alumni.schools}: living alumni at {livingCounts} and everyone since founding
-              at the other {rates.alumni.schools - livingCounts}, which makes those rates look lower. Each figure links to
-              its source on the school’s page.
+              Enrollment is the latest total headcount found, undergraduate and graduate, for {rates.students.schools} of{" "}
+              {counts.schools} schools. It comes from the school’s own facts page or data set where one was found, and
+              otherwise from the school’s English Wikipedia infobox ({wikipediaCounts} schools). Alumni is the school’s
+              own count, found for {rates.alumni.schools} schools: {livingCounts} say living alumni, and the other{" "}
+              {rates.alumni.schools - livingCounts} give a total without saying so, which can include the deceased and
+              makes those rates look lower. Each figure links to its source on the school’s page.
+            </p>
+            <p>
+              The figures were collected in November 2026. Enrollment figures were compared with Wikipedia wherever it
+              lists one. Alumni counts were read from search results for the cited pages and have not been checked
+              against the pages themselves.
             </p>
             <p>
               Each school page also compares its rate with all schools pooled: every founder affiliation at a school with

@@ -53,7 +53,7 @@ export default async function SchoolPage({ params }: Params) {
           base: RATE_BASE.students,
         },
         {
-          label: dated(size.alumniBasis === "total" ? "Alumni since founding" : "Living alumni", size.alumniYear),
+          label: dated(size.alumniBasis === "living" ? "Living alumni" : "Alumni", size.alumniYear),
           people: size.alumni,
           source: size.alumniSource,
           per: school.perAlumni,
