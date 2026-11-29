@@ -181,7 +181,9 @@ export function TalentMap({ views }: { views: MapView[] }) {
   const hasUnranked = view.regions.some((r) => !ranked(r) && r.founders > 0);
   const inOrder = view.regions.filter(ranked).sort((a, b) => colorBy.value(b)! - colorBy.value(a)! || a.name.localeCompare(b.name));
   const rankedCount = inOrder.length;
-  const leaders = inOrder.slice(0, LISTED);
+  // A net flow has two ends worth reading, so show the largest gains and the largest losses.
+  const twoEnded = Boolean(colorBy.diverging) && rankedCount > LISTED;
+  const leaders = twoEnded ? [...inOrder.slice(0, LISTED / 2), ...inOrder.slice(-LISTED / 2)] : inOrder.slice(0, LISTED);
   const fillOf = (id: string) => {
     const region = regionById.get(id);
     if (!region) return EMPTY;
@@ -550,7 +552,8 @@ export function TalentMap({ views }: { views: MapView[] }) {
               ))}
             </ol>
             <p className="mt-3 text-xs text-muted">
-              The top {leaders.length} of {rankedCount}. Select a {view.noun} or a school for its details.
+              {twoEnded ? `The ${LISTED / 2} largest gains and losses` : `The top ${leaders.length}`} of {rankedCount}. Select a{" "}
+              {view.noun} or a school for its details.
             </p>
           </aside>
         )}
