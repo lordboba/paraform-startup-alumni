@@ -5,7 +5,7 @@
   "enrollment": 17314,
   "enrollmentYear": "2025–26",
   "enrollmentSource": "https://facts.stanford.edu/academics/undergraduate-education/undergraduate-student-profile",
-  "alumni": 240000,
+  "alumni": 252000,
   "alumniBasis": "total",
   "alumniYear": null,
   "alumniSource": "https://alumni.stanford.edu/about",
@@ -29,7 +29,7 @@
   "enrollment": 11816,
   "enrollmentYear": "2025–26",
   "enrollmentSource": "https://mitadmissions.org/discover/about-mit/basic-facts/",
-  "alumni": 148612,
+  "alumni": 150697,
   "alumniBasis": "living",
   "alumniYear": null,
   "alumniSource": "https://facts.mit.edu/alumni/mit-alumni-association/",
@@ -41,7 +41,7 @@
   "enrollment": 16676,
   "enrollmentYear": "2024",
   "enrollmentSource": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
-  "alumni": 130000,
+  "alumni": 146000,
   "alumniBasis": "total",
   "alumniYear": null,
   "alumniSource": "https://www.cmu.edu/engage/about-us/news/alumni/alumni-facts.html",
@@ -57,7 +57,7 @@
   "alumniBasis": "living",
   "alumniYear": null,
   "alumniSource": "https://inspire.berkeley.edu/get-inspired/calfacts/",
-  "note": null
+  "note": "The alumni figure comes from an earlier edition of the Cal Facts page; the current page no longer lists one."
  },
  {
   "school": "Toronto",
@@ -141,7 +141,7 @@
   "alumniBasis": "living",
   "alumniYear": null,
   "alumniSource": "https://alumni.cornell.edu/snack-bar/mailable-living-alumni",
-  "note": null
+  "note": "The school describes its alumni figure as mailable living alumni."
  },
  {
   "school": "École Polytechnique",
@@ -233,10 +233,10 @@
   "enrollment": 51719,
   "enrollmentYear": "fall 2024",
   "enrollmentSource": "https://en.wikipedia.org/wiki/University_of_Washington",
-  "alumni": 588246,
+  "alumni": 586803,
   "alumniBasis": "living",
-  "alumniYear": "2024",
-  "alumniSource": "https://www.washington.edu/trademarks/licensees/alumni-demographics",
+  "alumniYear": "2026",
+  "alumniSource": "https://www.washington.edu/trademarks/licensees/alumni-demographics/",
   "note": "The school describes its alumni figure as active alumni."
  },
  {
