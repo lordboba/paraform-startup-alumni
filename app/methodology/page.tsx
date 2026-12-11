@@ -61,7 +61,7 @@ export default function MethodologyPage() {
             <p>
               The figures were collected in November 2026. Enrollment figures were compared with Wikipedia wherever it
               lists one. Alumni counts were read from search results for the cited pages. Those for 13 of the schools
-              with three or more founders were then checked against the pages themselves, and four were corrected, by
+              with three or more founders were then checked against the pages themselves, and five were corrected, by
               up to 12%. The rest have not been checked that way.
             </p>
             <p>
