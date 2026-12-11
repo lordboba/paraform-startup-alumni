@@ -14,16 +14,20 @@ const EMPTY = "#f1f1ef";
 const INK = "#111111";
 
 const signed = (value: number) => (value > 0 ? `+${value}` : value < 0 ? `−${Math.abs(value)}` : "0");
+const lowerFirst = (text: string) => text[0].toLowerCase() + text.slice(1);
+const weight = (value: number) => value.toFixed(value < 10 ? 2 : 1);
 const distance = (value: number) => `${num(Math.round(value))} km`;
 
 type RegionMetric = {
-  key: "founders" | "perMillion" | "net" | "stayed" | "bayArea" | "elsewhere" | "km";
+  key: "founders" | "weighted" | "perMillion" | "net" | "stayed" | "bayArea" | "elsewhere" | "topShare" | "reach" | "km";
   label: string;
   value: (region: MapRegion) => number | null;
   format: (value: number) => string;
   diverging?: boolean;
   /** Founders a region needs before it is ranked on this measure. */
   min?: number;
+  /** Set on a noisier measure kept out of the main list: why to read it with care. */
+  advanced?: string;
 };
 
 /** A rate needs two founders; a share of founders moves in steps too coarse to rank below five. */
@@ -38,20 +42,83 @@ const REGION_METRICS: RegionMetric[] = [
   { key: "bayArea", label: "Share whose startup is in the Bay Area", value: (r) => r.bayArea, format: (v) => pct(v, 0), min: SHARE_MIN },
   { key: "elsewhere", label: "Share who also studied somewhere else", value: (r) => r.elsewhere, format: (v) => pct(v, 0), min: SHARE_MIN },
   { key: "km", label: "Median distance from school to headquarters", value: (r) => r.km, format: distance, min: RATE_MIN },
+  {
+    key: "topShare",
+    label: "Share from its largest school",
+    value: (r) => r.topShare,
+    format: (v) => pct(v, 0),
+    min: SHARE_MIN,
+    advanced: "A place with a single school scores 100% by construction.",
+  },
+  {
+    key: "reach",
+    label: "Other places its founders co-founded with",
+    value: (r) => (r.founders ? r.reach : null),
+    format: num,
+    advanced: "Grows with the size of founding teams: one startup with a dozen founders adds many places at once.",
+  },
+  {
+    key: "weighted",
+    label: "Founders weighted by startup score",
+    value: (r) => r.weighted || null,
+    format: weight,
+    advanced: "Follows the plain founder count almost exactly, because startup scores span only 0.66 to 0.82.",
+  },
 ];
 
 type SchoolMetric = {
-  key: "founders" | "perStudents" | "perAlumni";
+  key: "founders" | "perStudents" | "perAlumni" | "reach" | "employees";
   label: string;
+  /** How the figure reads after its value in a tooltip. */
+  short: string;
   value: (school: MapSchool) => number | null;
   format: (value: number) => string;
+  /** Not ranked for a school with a single founder. */
   thin?: boolean;
+  /** What a school without a ranked figure is, for the legend. */
+  unranked?: string;
+  /** Set on a noisier measure kept out of the main list: why to read it with care. */
+  advanced?: string;
 };
 
+const ONE_FOUNDER_SCHOOL = "School with one founder, not ranked";
+
 const SCHOOL_METRICS: SchoolMetric[] = [
-  { key: "founders", label: "Founders", value: (s) => s.founders, format: num },
-  { key: "perStudents", label: "Founders per 10,000 students", value: (s) => s.perStudents, format: rate, thin: true },
-  { key: "perAlumni", label: "Founders per 100,000 alumni", value: (s) => s.perAlumni, format: rate, thin: true },
+  { key: "founders", label: "Founders", short: "founders", value: (s) => s.founders, format: num },
+  {
+    key: "perStudents",
+    label: "Founders per 10,000 students",
+    short: "per 10,000 students",
+    value: (s) => s.perStudents,
+    format: rate,
+    thin: true,
+    unranked: ONE_FOUNDER_SCHOOL,
+  },
+  {
+    key: "perAlumni",
+    label: "Founders per 100,000 alumni",
+    short: "per 100,000 alumni",
+    value: (s) => s.perAlumni,
+    format: rate,
+    thin: true,
+    unranked: ONE_FOUNDER_SCHOOL,
+  },
+  {
+    key: "employees",
+    label: "Employees at three AI labs",
+    short: "employee profiles at three AI labs",
+    value: (s) => s.employees,
+    format: num,
+    unranked: "School outside the 15-school employee panel",
+  },
+  {
+    key: "reach",
+    label: "Other schools its founders co-founded with",
+    short: "other schools co-founded with",
+    value: (s) => s.reach,
+    format: num,
+    advanced: "Grows with the size of founding teams: one startup with a dozen founders adds many schools at once.",
+  },
 ];
 
 type Bin = { color: string; low: number; high: number };
@@ -103,6 +170,7 @@ export function TalentMap({ views }: { views: MapView[] }) {
   const [transform, setTransform] = useState<Transform>(HOME);
   const [selection, setSelection] = useState<Selection>(null);
   const [hover, setHover] = useState<Hover>(null);
+  const [columnSet, setColumnSet] = useState<ColumnSet>("main");
 
   const view = views.find((v) => v.key === viewKey)!;
   const colorBy = REGION_METRICS.find((m) => m.key === colorKey)!;
@@ -276,15 +344,24 @@ export function TalentMap({ views }: { views: MapView[] }) {
         </ul>
         <span className="flex items-center gap-1.5">
           <span className="inline-block h-3 w-3 rounded-full bg-ink" />
-          School, sized by {sizeBy.label.toLowerCase()}
+          School, sized by {lowerFirst(sizeBy.label)}
         </span>
-        {sizeBy.thin ? (
+        {sizeBy.unranked ? (
           <span className="flex items-center gap-1.5">
             <span className="inline-block h-2 w-2 rounded-full border border-ink bg-white" />
-            School with one founder, not ranked
+            {sizeBy.unranked}
           </span>
         ) : null}
+        {sizeBy.key === "employees" ? (
+          <span>Employees: Anthropic, OpenAI and Thinking Machines Lab</span>
+        ) : null}
       </div>
+
+      {colorBy.advanced || sizeBy.advanced ? (
+        <p className="mt-2 max-w-3xl text-xs text-muted">
+          <span className="text-ink">Advanced measure.</span> {colorBy.advanced ?? sizeBy.advanced}
+        </p>
+      ) : null}
 
       <div className="mt-3 grid items-start gap-4 md:grid-cols-[minmax(0,1fr)_17rem]">
       <div ref={frameRef} className="relative">
@@ -293,7 +370,7 @@ export function TalentMap({ views }: { views: MapView[] }) {
             ref={svgRef}
             viewBox={`0 0 ${view.width} ${view.height}`}
             role="img"
-            aria-label={`Map of ${view.label}: ${view.schools.length} schools, with each ${view.noun} colored by ${colorBy.label.toLowerCase()}. The table below holds the same figures.`}
+            aria-label={`Map of ${view.label}: ${view.schools.length} schools, with each ${view.noun} colored by ${lowerFirst(colorBy.label)}. The table below holds the same figures.`}
             className={`block h-auto w-full select-none ${k > 1 ? "cursor-grab active:cursor-grabbing" : ""}`}
             style={{ touchAction: k > 1 ? "none" : "pan-y" }}
             onPointerDown={(event) => {
@@ -446,7 +523,7 @@ export function TalentMap({ views }: { views: MapView[] }) {
                 {sizeBy.key !== "founders" && sizeBy.value(hoveredSchool) != null ? (
                   <Readout
                     value={sizeBy.format(sizeBy.value(hoveredSchool)!)}
-                    label={sizeBy.label.replace("Founders ", "") + (sized(hoveredSchool) ? "" : ", not ranked")}
+                    label={sizeBy.short + (sized(hoveredSchool) ? "" : ", not ranked")}
                   />
                 ) : null}
               </>
@@ -497,8 +574,20 @@ export function TalentMap({ views }: { views: MapView[] }) {
                   {selectedSchool.perStudents != null ? <Fact label="Per 10,000 students" value={rate(selectedSchool.perStudents)} /> : null}
                   {selectedSchool.perAlumni != null ? <Fact label="Per 100,000 alumni" value={rate(selectedSchool.perAlumni)} /> : null}
                   {selectedSchool.km != null ? <Fact label="Median distance to HQ" value={distance(selectedSchool.km)} /> : null}
+                  {selectedSchool.employees != null ? <Fact label="Employees at three AI labs" value={num(selectedSchool.employees)} /> : null}
                 </dl>
                 <Flows flows={selectedSchool.flows} />
+                <Advanced>
+                  <dl className="grid gap-1.5">
+                    <Fact label="Schools co-founded with" value={num(selectedSchool.reach)} />
+                  </dl>
+                  <Tally
+                    title="Whose alumni its founders co-founded with"
+                    rows={selectedSchool.partners.slice(0, ALSO_LISTED)}
+                    more={selectedSchool.partners.length - ALSO_LISTED}
+                    onPick={(slug) => schoolBySlug.has(slug) && select({ kind: "school", id: slug })}
+                  />
+                </Advanced>
                 <p className="mt-3">
                   <Link className="link" href={`/schools/${selectedSchool.slug}`}>
                     Open school page
@@ -551,6 +640,16 @@ export function TalentMap({ views }: { views: MapView[] }) {
                   rows={selectedRegion!.alsoStudied.slice(0, ALSO_LISTED)}
                   more={selectedRegion!.alsoStudied.length - ALSO_LISTED}
                 />
+                {selectedRegion!.founders ? (
+                  <Advanced>
+                    <dl className="grid gap-1.5">
+                      {selectedRegion!.topShare != null ? <Fact label="From its largest school" value={pct(selectedRegion!.topShare, 0)} /> : null}
+                      <Fact label="Places co-founded with" value={num(selectedRegion!.reach)} />
+                      <Fact label="Score-weighted founders" value={weight(selectedRegion!.weighted)} />
+                      {selectedRegion!.meanScore != null ? <Fact label="Mean startup score" value={score(selectedRegion!.meanScore)} /> : null}
+                    </dl>
+                  </Advanced>
+                ) : null}
               </>
             )}
           </aside>
@@ -585,8 +684,24 @@ export function TalentMap({ views }: { views: MapView[] }) {
       </p>
 
       <div className="mt-10">
+        <div className="mb-4 flex items-center gap-3 text-xs text-muted">
+          Columns
+          <div className="inline-flex rounded-md border border-line p-0.5 text-sm" role="group" aria-label="Table columns">
+            {COLUMN_SETS.map((set) => (
+              <button
+                key={set.key}
+                type="button"
+                aria-pressed={set.key === columnSet}
+                onClick={() => setColumnSet(set.key)}
+                className={`rounded px-3 py-1.5 ${set.key === columnSet ? "bg-ink text-white" : "text-muted hover:text-ink"}`}
+              >
+                {set.label}
+              </button>
+            ))}
+          </div>
+        </div>
         <SortableTable
-          key={view.key}
+          key={`${view.key}-${columnSet}`}
           searchLabel={view.noun === "state" ? "Search states" : "Search countries"}
           linkKey="name"
           initialSort="founders"
@@ -595,14 +710,7 @@ export function TalentMap({ views }: { views: MapView[] }) {
           columns={[
             { key: "name", label: view.noun === "state" ? "State" : "Country" },
             { key: "founders", label: "Studied there", numeric: true },
-            { key: "built", label: "Built there", numeric: true },
-            { key: "net", label: "Net flow", numeric: true },
-            { key: "perMillion", label: "Per million people", numeric: true, hideOnMobile: true, hideBelow: THIN },
-            { key: "stayed", label: "Stayed", numeric: true, hideOnMobile: true, hideBelow: THIN_SHARE },
-            { key: "bayArea", label: "To Bay Area", numeric: true, hideOnMobile: true, hideBelow: THIN_SHARE },
-            { key: "elsewhere", label: "Studied elsewhere", numeric: true, hideOnMobile: true, hideBelow: THIN_SHARE },
-            { key: "km", label: "Km to HQ", numeric: true, hideOnMobile: true, hideBelow: THIN },
-            { key: "meanScore", label: "Mean score", numeric: true, hideOnMobile: true, hideBelow: THIN_MEAN },
+            ...COLUMN_SETS.find((set) => set.key === columnSet)!.columns,
           ]}
           rows={view.regions.map((region) => ({
             id: region.id,
@@ -616,9 +724,11 @@ export function TalentMap({ views }: { views: MapView[] }) {
               bayArea: region.bayArea,
               elsewhere: region.elsewhere,
               km: region.km,
-              schools: region.schools,
               startups: region.startups,
               meanScore: region.meanScore,
+              weighted: region.founders ? region.weighted : null,
+              topShare: region.topShare,
+              reach: region.founders ? region.reach : null,
             },
             text: {
               net: signed(region.net),
@@ -628,6 +738,8 @@ export function TalentMap({ views }: { views: MapView[] }) {
               ...(region.elsewhere != null && { elsewhere: pct(region.elsewhere, 0) }),
               ...(region.km != null && { km: num(Math.round(region.km)) }),
               ...(region.meanScore != null && { meanScore: score(region.meanScore) }),
+              ...(region.founders > 0 && { weighted: weight(region.weighted) }),
+              ...(region.topShare != null && { topShare: pct(region.topShare, 0) }),
             },
           }))}
         />
@@ -642,6 +754,9 @@ const SHORT: Record<RegionMetric["key"], string> = {
   net: "net flow",
   stayed: "built where they studied",
   bayArea: "built in the Bay Area",
+  topShare: "from its largest school",
+  reach: "other places co-founded with",
+  weighted: "score-weighted founders",
   elsewhere: "also studied elsewhere",
   km: "median, school to HQ",
 };
@@ -663,6 +778,35 @@ const THIN_MEAN = {
   plural: "places with one founder or one startup",
 };
 
+/** The noisier measures sit in their own set of columns, away from the main ones. */
+type ColumnSet = "main" | "advanced";
+type TableColumn = React.ComponentProps<typeof SortableTable>["columns"][number];
+const COLUMN_SETS: { key: ColumnSet; label: string; columns: TableColumn[] }[] = [
+  {
+    key: "main",
+    label: "Main",
+    columns: [
+      { key: "built", label: "Built there", numeric: true },
+      { key: "net", label: "Net flow", numeric: true },
+      { key: "perMillion", label: "Per million residents", numeric: true, hideOnMobile: true, hideBelow: THIN },
+      { key: "stayed", label: "Stayed", numeric: true, hideOnMobile: true, hideBelow: THIN_SHARE },
+      { key: "bayArea", label: "To Bay Area", numeric: true, hideOnMobile: true, hideBelow: THIN_SHARE },
+      { key: "elsewhere", label: "Studied elsewhere", numeric: true, hideOnMobile: true, hideBelow: THIN_SHARE },
+      { key: "km", label: "Median km to HQ", numeric: true, hideOnMobile: true, hideBelow: THIN },
+    ],
+  },
+  {
+    key: "advanced",
+    label: "Advanced",
+    columns: [
+      { key: "topShare", label: "Largest school", numeric: true, hideBelow: THIN_SHARE },
+      { key: "reach", label: "Co-founder reach", numeric: true },
+      { key: "weighted", label: "Score-weighted founders", numeric: true, hideOnMobile: true },
+      { key: "meanScore", label: "Mean score", numeric: true, hideOnMobile: true, hideBelow: THIN_MEAN },
+    ],
+  },
+];
+
 /** A curve between two points on the map, bowed upwards so overlapping routes stay apart. */
 function arcPath(from: { x: number; y: number }, to: { x: number; y: number }) {
   const dx = to.x - from.x;
@@ -683,24 +827,45 @@ function Picker({
 }: {
   label: string;
   value: string;
-  options: { key: string; label: string }[];
+  options: { key: string; label: string; advanced?: string }[];
   onChange: (key: string) => void;
 }) {
+  const main = options.filter((option) => !option.advanced);
+  const advanced = options.filter((option) => option.advanced);
   return (
-    <label className="grid gap-1 text-xs text-muted">
+    <label className="grid min-w-0 max-w-full gap-1 text-xs text-muted">
       {label}
       <select
         value={value}
         onChange={(event) => onChange(event.target.value)}
-        className="h-9 rounded-md border border-line bg-white px-2.5 text-sm text-ink hover:border-faint"
+        className="h-9 w-full min-w-0 rounded-md border border-line bg-white px-2.5 text-sm text-ink hover:border-faint"
       >
-        {options.map((option) => (
+        {main.map((option) => (
           <option key={option.key} value={option.key}>
             {option.label}
           </option>
         ))}
+        {advanced.length ? (
+          <optgroup label="Advanced">
+            {advanced.map((option) => (
+              <option key={option.key} value={option.key}>
+                {option.label}
+              </option>
+            ))}
+          </optgroup>
+        ) : null}
       </select>
     </label>
+  );
+}
+
+/** Noisier figures for a selected place or school, closed until asked for. */
+function Advanced({ children }: { children: React.ReactNode }) {
+  return (
+    <details className="mt-4 border-t border-line pt-3">
+      <summary className="cursor-pointer text-xs text-muted hover:text-ink">Advanced</summary>
+      <div className="mt-2">{children}</div>
+    </details>
   );
 }
 
@@ -725,7 +890,17 @@ function Flows({ flows }: { flows: Flow[] }) {
   return <Tally title="Where its founders built" rows={flows.map((flow) => ({ name: flow.hq, founders: flow.founders }))} />;
 }
 
-function Tally({ title, rows, more = 0 }: { title: string; rows: { name: string; founders: number }[]; more?: number }) {
+function Tally({
+  title,
+  rows,
+  more = 0,
+  onPick,
+}: {
+  title: string;
+  rows: { name: string; founders: number; slug?: string | null }[];
+  more?: number;
+  onPick?: (slug: string) => void;
+}) {
   if (!rows.length) return null;
   return (
     <>
@@ -733,7 +908,13 @@ function Tally({ title, rows, more = 0 }: { title: string; rows: { name: string;
       <ul className="grid gap-1">
         {rows.map((row) => (
           <li key={row.name} className="flex justify-between gap-3">
-            {row.name}
+            {onPick && row.slug ? (
+              <button type="button" className="link text-left" onClick={() => onPick(row.slug!)}>
+                {row.name}
+              </button>
+            ) : (
+              row.name
+            )}
             <span className="num">{row.founders}</span>
           </li>
         ))}

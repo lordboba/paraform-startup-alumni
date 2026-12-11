@@ -21,6 +21,8 @@ const hqOfRank = new Map(startups.map((s) => [s.rank, headquarters.get(s.hq)!]))
 const hqNameOfRank = new Map(startups.map((s) => [s.rank, s.hq]));
 const scoreOfRank = new Map(startups.map((s) => [s.rank, s.score]));
 
+const slugOfSchool = new Map(schools.map((school) => [school.name, school.slug]));
+
 const km = (a: Place, b: Place) => geoDistance([a.lng, a.lat], [b.lng, b.lat]) * EARTH_RADIUS_KM;
 
 const median = (values: number[]) => {
@@ -57,6 +59,36 @@ const tiesOfFounder = new Map<string, Tie[]>();
 for (const tie of ties) {
   if (!tiesOfFounder.has(tie.founder.slug)) tiesOfFounder.set(tie.founder.slug, []);
   tiesOfFounder.get(tie.founder.slug)!.push(tie);
+}
+
+const tiesOfRank = new Map<number, Tie[]>();
+for (const tie of ties) {
+  if (!tiesOfRank.has(tie.rank)) tiesOfRank.set(tie.rank, []);
+  tiesOfRank.get(tie.rank)!.push(tie);
+}
+
+/** The schooling of everyone who co-founded a startup with the founders in a set of ties. */
+function coFounderTies(list: Tie[]) {
+  const seen = new Set<string>();
+  return list.flatMap((tie) => {
+    const key = `${tie.founder.slug}|${tie.rank}`;
+    if (seen.has(key)) return [];
+    seen.add(key);
+    return tiesOfRank.get(tie.rank)!.filter((other) => other.founder.slug !== tie.founder.slug);
+  });
+}
+
+/** Distinct founders per name, largest first. */
+function tally(list: Tie[], nameOf: (tie: Tie) => string) {
+  const byName = new Map<string, Set<string>>();
+  for (const tie of list) {
+    const name = nameOf(tie);
+    if (!byName.has(name)) byName.set(name, new Set());
+    byName.get(name)!.add(tie.founder.slug);
+  }
+  return [...byName]
+    .map(([name, people]) => ({ name, founders: people.size }))
+    .sort((a, b) => b.founders - a.founders || a.name.localeCompare(b.name));
 }
 
 /** Founders with at least one startup headquartered in the Bay Area. */
@@ -127,6 +159,20 @@ function buildRegions(level: Level): MapRegion[] {
     }
     const elsewhere = new Set([...otherPlaces.values()].flatMap((slugs) => [...slugs]));
     const toBayArea = [...educated].filter((slug) => builtInBayArea.has(slug)).length;
+    // Each founder weighs as much as the mean score of the startups they founded after studying here.
+    const ranksOfFounder = new Map<string, Set<number>>();
+    for (const tie of mine) {
+      if (!ranksOfFounder.has(tie.founder.slug)) ranksOfFounder.set(tie.founder.slug, new Set());
+      ranksOfFounder.get(tie.founder.slug)!.add(tie.rank);
+    }
+    const weighted = [...ranksOfFounder.values()].reduce(
+      (sum, own) => sum + [...own].reduce((s, rank) => s + scoreOfRank.get(rank)!, 0) / own.size,
+      0,
+    );
+    const partners = tally(
+      coFounderTies(mine).filter((tie) => level.idOf(tie.place) !== id),
+      (tie) => level.nameOf(tie.place),
+    );
     const people = population.get(id)!;
     return {
       id,
@@ -143,6 +189,9 @@ function buildRegions(level: Level): MapRegion[] {
       alsoStudied: [...otherPlaces]
         .map(([name, slugs]) => ({ name, founders: slugs.size }))
         .sort((a, b) => b.founders - a.founders || a.name.localeCompare(b.name)),
+      topShare: educated.size ? ranked[0].founders / educated.size : null,
+      weighted,
+      reach: partners.length,
       km: medianKm(mine),
       meanScore: ranks.length ? ranks.reduce((sum, rank) => sum + scoreOfRank.get(rank)!, 0) / ranks.length : null,
       topSchool: ranked[0]?.name ?? null,
@@ -174,6 +223,10 @@ function buildView(
     const regionId = place && level.idOf(place);
     if (!place || !point || !regionId) return [];
     const mine = ties.filter((tie) => tie.school === school.name);
+    const partners = tally(
+      coFounderTies(mine).filter((tie) => tie.school !== school.name),
+      (tie) => tie.school,
+    );
     return [
       {
         slug: school.slug,
@@ -186,6 +239,9 @@ function buildView(
         perAlumni: school.perAlumni?.rate ?? null,
         km: medianKm(mine),
         flows: flows(mine),
+        reach: partners.length,
+        partners: partners.map((partner) => ({ ...partner, slug: slugOfSchool.get(partner.name) ?? null })),
+        employees: school.employeeProfiles,
       },
     ];
   });

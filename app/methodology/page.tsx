@@ -104,6 +104,20 @@ export default function MethodologyPage() {
             sources leave out is missed and the share is a floor.
           </p>
           <p>
+            Schools can also be sized by employees: the profiles at Anthropic, OpenAI and Thinking Machines Lab in
+            the <SourceLink href={TRAYO_URL}>Trayo Research</SourceLink> panel. That panel covers 15 schools, 14 of
+            which are on the map; its fifteenth entry pools every IIT campus and has no single location.
+          </p>
+          <p>
+            Three measures are filed under Advanced because they are noisier or say less than they seem to. The share
+            from a place’s largest school is 100% by construction where the place has one school. Co-founder reach
+            counts the other places, or for a school the other schools, whose alumni co-founded a startup with its
+            founders; it grows with the size of founding teams, so a single founder of a startup with a dozen
+            founders can put a school near the top. Score-weighted founders counts each founder as the mean Paraform
+            score of the startups they founded; scores span only 0.66 to 0.82, so it ranks places almost exactly as
+            the plain founder count does.
+          </p>
+          <p>
             Founders per million residents uses population figures from{" "}
             <SourceLink href={populationSource}>Wikidata</SourceLink>, whose reference years range from 2013 to 2026.
             All 50 startups are headquartered in the United States, Toronto or Paris, so every other country shows a

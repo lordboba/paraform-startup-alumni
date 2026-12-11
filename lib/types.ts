@@ -139,6 +139,12 @@ export type MapRegion = {
   elsewhere: number | null;
   /** The other places those founders studied, by distinct founder, largest first. */
   alsoStudied: { name: string; founders: number }[];
+  /** Share of founders who studied here that attended its largest school. */
+  topShare: number | null;
+  /** Founders who studied here, each weighted by the mean score of the startups they founded. */
+  weighted: number;
+  /** Other places whose alumni co-founded a startup with founders who studied here. */
+  reach: number;
   /** Median distance from school to the startup's headquarters. */
   km: number | null;
   meanScore: number | null;
@@ -159,6 +165,12 @@ export type MapSchool = {
   perAlumni: number | null;
   km: number | null;
   flows: Flow[];
+  /** Other schools whose alumni co-founded a startup with this school's founders. */
+  reach: number;
+  /** Those schools, by distinct co-founder, largest first. */
+  partners: { name: string; slug: string | null; founders: number }[];
+  /** Employee profiles at Anthropic, OpenAI and Thinking Machines Lab, for the 15 schools in that panel. */
+  employees: number | null;
 };
 
 /** One projected map: every outline, plus the regions and schools that carry data. */
