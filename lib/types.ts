@@ -133,6 +133,12 @@ export type MapRegion = {
   net: number;
   /** Share of founders who studied here and also built a startup here. */
   stayed: number | null;
+  /** Share of founders who studied here with a startup headquartered in the Bay Area. */
+  bayArea: number | null;
+  /** Share of founders who studied here and also studied somewhere outside it. */
+  elsewhere: number | null;
+  /** The other places those founders studied, by distinct founder, largest first. */
+  alsoStudied: { name: string; founders: number }[];
   /** Median distance from school to the startup's headquarters. */
   km: number | null;
   meanScore: number | null;

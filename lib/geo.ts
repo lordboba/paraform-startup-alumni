@@ -14,7 +14,9 @@ const WIDTH = 960;
 
 type Located = Place & { school: string };
 const locations = new Map((locationsJson as Located[]).map((row) => [row.school, row]));
-const headquarters = new Map((headquartersJson as (Place & { hq: string })[]).map((row) => [row.hq, row]));
+const headquarters = new Map(
+  (headquartersJson as (Place & { hq: string; metro: string | null })[]).map((row) => [row.hq, row]),
+);
 const hqOfRank = new Map(startups.map((s) => [s.rank, headquarters.get(s.hq)!]));
 const hqNameOfRank = new Map(startups.map((s) => [s.rank, s.hq]));
 const scoreOfRank = new Map(startups.map((s) => [s.rank, s.score]));
@@ -51,6 +53,19 @@ function medianKm(list: Tie[]) {
   return median([...byFounder.values()].map((d) => d.reduce((sum, x) => sum + x, 0) / d.length));
 }
 
+const tiesOfFounder = new Map<string, Tie[]>();
+for (const tie of ties) {
+  if (!tiesOfFounder.has(tie.founder.slug)) tiesOfFounder.set(tie.founder.slug, []);
+  tiesOfFounder.get(tie.founder.slug)!.push(tie);
+}
+
+/** Founders with at least one startup headquartered in the Bay Area. */
+const builtInBayArea = new Set(
+  coreFounders
+    .filter((f) => f.roles.some((r) => r.roster === "core" && hqOfRank.get(r.rank)!.metro === "Bay Area"))
+    .map((f) => f.slug),
+);
+
 /** Headquarters reached from a set of ties, by distinct founder, largest first. */
 function flows(list: Tie[]) {
   const byHq = new Map<string, Set<string>>();
@@ -64,7 +79,12 @@ function flows(list: Tie[]) {
     .sort((a, b) => b.founders - a.founders || a.hq.localeCompare(b.hq));
 }
 
-type Level = { idOf: (place: Place) => string | null; populations: { id: string; name: string; population: number }[] };
+type Level = {
+  idOf: (place: Place) => string | null;
+  /** What to call a place at this level; a school outside every region falls back to its country. */
+  nameOf: (place: Place) => string;
+  populations: { id: string; name: string; population: number }[];
+};
 
 function buildRegions(level: Level): MapRegion[] {
   const population = new Map(level.populations.map((row) => [row.id, row]));
@@ -95,6 +115,18 @@ function buildRegions(level: Level): MapRegion[] {
     }
     const ranked = [...bySchool].map(([name, people]) => ({ name, founders: people.size }));
     ranked.sort((a, b) => b.founders - a.founders || a.name.localeCompare(b.name));
+    // Founders who also studied outside this place, and where.
+    const otherPlaces = new Map<string, Set<string>>();
+    for (const slug of educated) {
+      for (const tie of tiesOfFounder.get(slug)!) {
+        if (level.idOf(tie.place) === id) continue;
+        const name = level.nameOf(tie.place);
+        if (!otherPlaces.has(name)) otherPlaces.set(name, new Set());
+        otherPlaces.get(name)!.add(slug);
+      }
+    }
+    const elsewhere = new Set([...otherPlaces.values()].flatMap((slugs) => [...slugs]));
+    const toBayArea = [...educated].filter((slug) => builtInBayArea.has(slug)).length;
     const people = population.get(id)!;
     return {
       id,
@@ -106,6 +138,11 @@ function buildRegions(level: Level): MapRegion[] {
       built: built.size,
       net: built.size - educated.size,
       stayed: educated.size ? stayed / educated.size : null,
+      bayArea: educated.size ? toBayArea / educated.size : null,
+      elsewhere: educated.size ? elsewhere.size / educated.size : null,
+      alsoStudied: [...otherPlaces]
+        .map(([name, slugs]) => ({ name, founders: slugs.size }))
+        .sort((a, b) => b.founders - a.founders || a.name.localeCompare(b.name)),
       km: medianKm(mine),
       meanScore: ranks.length ? ranks.reduce((sum, rank) => sum + scoreOfRank.get(rank)!, 0) / ranks.length : null,
       topSchool: ranked[0]?.name ?? null,
@@ -188,10 +225,12 @@ world.features = world.features.filter((f: Feature) => f.id !== "010");
 export const mapViews: MapView[] = [
   buildView("world", "World", "country", world, geoEqualEarth(), {
     idOf: (place) => place.countryId,
+    nameOf: (place) => place.country,
     populations: populationsJson.countries,
   }),
   buildView("us", "United States", "state", collect(usAtlas, "states"), geoAlbersUsa(), {
     idOf: (place) => place.stateId,
+    nameOf: (place) => place.state ?? place.country,
     populations: populationsJson.states,
   }),
 ];

@@ -17,21 +17,27 @@ const signed = (value: number) => (value > 0 ? `+${value}` : value < 0 ? `−${M
 const distance = (value: number) => `${num(Math.round(value))} km`;
 
 type RegionMetric = {
-  key: "founders" | "perMillion" | "net" | "stayed" | "km";
+  key: "founders" | "perMillion" | "net" | "stayed" | "bayArea" | "elsewhere" | "km";
   label: string;
   value: (region: MapRegion) => number | null;
   format: (value: number) => string;
   diverging?: boolean;
-  /** Not ranked for a region with a single founder. */
-  thin?: boolean;
+  /** Founders a region needs before it is ranked on this measure. */
+  min?: number;
 };
+
+/** A rate needs two founders; a share of founders moves in steps too coarse to rank below five. */
+const RATE_MIN = 2;
+const SHARE_MIN = 5;
 
 const REGION_METRICS: RegionMetric[] = [
   { key: "founders", label: "Founders who studied there", value: (r) => r.founders || null, format: num },
-  { key: "perMillion", label: "Founders per million residents", value: (r) => r.perMillion, format: rate, thin: true },
+  { key: "perMillion", label: "Founders per million residents", value: (r) => r.perMillion, format: rate, min: RATE_MIN },
   { key: "net", label: "Net flow: built there minus studied there", value: (r) => r.net, format: signed, diverging: true },
-  { key: "stayed", label: "Share who built where they studied", value: (r) => r.stayed, format: (v) => pct(v, 0), thin: true },
-  { key: "km", label: "Median distance from school to headquarters", value: (r) => r.km, format: distance, thin: true },
+  { key: "stayed", label: "Share who built where they studied", value: (r) => r.stayed, format: (v) => pct(v, 0), min: SHARE_MIN },
+  { key: "bayArea", label: "Share whose startup is in the Bay Area", value: (r) => r.bayArea, format: (v) => pct(v, 0), min: SHARE_MIN },
+  { key: "elsewhere", label: "Share who also studied somewhere else", value: (r) => r.elsewhere, format: (v) => pct(v, 0), min: SHARE_MIN },
+  { key: "km", label: "Median distance from school to headquarters", value: (r) => r.km, format: distance, min: RATE_MIN },
 ];
 
 type SchoolMetric = {
@@ -172,7 +178,7 @@ export function TalentMap({ views }: { views: MapView[] }) {
   };
 
   /* Region colours */
-  const ranked = (region: MapRegion) => colorBy.value(region) != null && !(colorBy.thin && region.founders < 2);
+  const ranked = (region: MapRegion) => colorBy.value(region) != null && region.founders >= (colorBy.min ?? 0);
   const scale = useMemo(() => {
     const values = view.regions.filter(ranked).map((r) => colorBy.value(r)!);
     return colorBy.diverging ? divergingBins(values) : sequentialBins(values);
@@ -264,7 +270,7 @@ export function TalentMap({ views }: { views: MapView[] }) {
           {hasUnranked ? (
             <li className="flex items-center gap-1.5">
               <span className="h-3 w-3 rounded-sm" style={{ background: UNRANKED }} />
-              One founder, not ranked
+              {colorBy.min === SHARE_MIN ? "Fewer than five founders" : "One founder"}, not ranked
             </li>
           ) : null}
         </ul>
@@ -452,7 +458,10 @@ export function TalentMap({ views }: { views: MapView[] }) {
                     <Readout value={num(hoveredRegion.founders)} label="studied here" />
                     <Readout value={num(hoveredRegion.built)} label="built here" />
                     {colorBy.key !== "founders" && colorBy.value(hoveredRegion) != null ? (
-                      <Readout value={colorBy.format(colorBy.value(hoveredRegion)!)} label={SHORT[colorBy.key]} />
+                      <Readout
+                        value={colorBy.format(colorBy.value(hoveredRegion)!)}
+                        label={SHORT[colorBy.key] + (ranked(hoveredRegion) ? "" : ", not ranked")}
+                      />
                     ) : null}
                   </>
                 ) : (
@@ -503,6 +512,8 @@ export function TalentMap({ views }: { views: MapView[] }) {
                   <Fact label="Founders who built here" value={num(selectedRegion!.built)} />
                   <Fact label="Net flow" value={signed(selectedRegion!.net)} />
                   {selectedRegion!.stayed != null ? <Fact label="Built where they studied" value={pct(selectedRegion!.stayed, 0)} /> : null}
+                  {selectedRegion!.bayArea != null ? <Fact label="Built in the Bay Area" value={pct(selectedRegion!.bayArea, 0)} /> : null}
+                  {selectedRegion!.elsewhere != null ? <Fact label="Also studied elsewhere" value={pct(selectedRegion!.elsewhere, 0)} /> : null}
                   {selectedRegion!.perMillion != null ? <Fact label="Per million residents" value={rate(selectedRegion!.perMillion)} /> : null}
                   {selectedRegion!.km != null ? <Fact label="Median distance to HQ" value={distance(selectedRegion!.km)} /> : null}
                 </dl>
@@ -535,6 +546,11 @@ export function TalentMap({ views }: { views: MapView[] }) {
                   </>
                 ) : null}
                 <Flows flows={selectedRegion!.flows} />
+                <Tally
+                  title="Where its founders also studied"
+                  rows={selectedRegion!.alsoStudied.slice(0, ALSO_LISTED)}
+                  more={selectedRegion!.alsoStudied.length - ALSO_LISTED}
+                />
               </>
             )}
           </aside>
@@ -552,7 +568,12 @@ export function TalentMap({ views }: { views: MapView[] }) {
               ))}
             </ol>
             <p className="mt-3 text-xs text-muted">
-              {twoEnded ? `The ${LISTED / 2} largest gains and losses` : `The top ${leaders.length}`} of {rankedCount}. Select a{" "}
+              {twoEnded
+                ? `The ${LISTED / 2} largest gains and losses of ${rankedCount}`
+                : rankedCount > leaders.length
+                  ? `The top ${leaders.length} of ${rankedCount}`
+                  : `All ${rankedCount} ranked`}
+              . Select a{" "}
               {view.noun} or a school for its details.
             </p>
           </aside>
@@ -576,10 +597,11 @@ export function TalentMap({ views }: { views: MapView[] }) {
             { key: "founders", label: "Studied there", numeric: true },
             { key: "built", label: "Built there", numeric: true },
             { key: "net", label: "Net flow", numeric: true },
-            { key: "perMillion", label: "Per million residents", numeric: true, hideOnMobile: true, hideBelow: THIN },
-            { key: "stayed", label: "Stayed", numeric: true, hideOnMobile: true, hideBelow: THIN },
-            { key: "km", label: "Median km to HQ", numeric: true, hideOnMobile: true, hideBelow: THIN },
-            { key: "schools", label: "Schools", numeric: true, hideOnMobile: true },
+            { key: "perMillion", label: "Per million people", numeric: true, hideOnMobile: true, hideBelow: THIN },
+            { key: "stayed", label: "Stayed", numeric: true, hideOnMobile: true, hideBelow: THIN_SHARE },
+            { key: "bayArea", label: "To Bay Area", numeric: true, hideOnMobile: true, hideBelow: THIN_SHARE },
+            { key: "elsewhere", label: "Studied elsewhere", numeric: true, hideOnMobile: true, hideBelow: THIN_SHARE },
+            { key: "km", label: "Km to HQ", numeric: true, hideOnMobile: true, hideBelow: THIN },
             { key: "meanScore", label: "Mean score", numeric: true, hideOnMobile: true, hideBelow: THIN_MEAN },
           ]}
           rows={view.regions.map((region) => ({
@@ -591,6 +613,8 @@ export function TalentMap({ views }: { views: MapView[] }) {
               net: region.net,
               perMillion: region.perMillion,
               stayed: region.stayed,
+              bayArea: region.bayArea,
+              elsewhere: region.elsewhere,
               km: region.km,
               schools: region.schools,
               startups: region.startups,
@@ -600,6 +624,8 @@ export function TalentMap({ views }: { views: MapView[] }) {
               net: signed(region.net),
               ...(region.perMillion != null && { perMillion: rate(region.perMillion) }),
               ...(region.stayed != null && { stayed: pct(region.stayed, 0) }),
+              ...(region.bayArea != null && { bayArea: pct(region.bayArea, 0) }),
+              ...(region.elsewhere != null && { elsewhere: pct(region.elsewhere, 0) }),
               ...(region.km != null && { km: num(Math.round(region.km)) }),
               ...(region.meanScore != null && { meanScore: score(region.meanScore) }),
             },
@@ -615,13 +641,22 @@ const SHORT: Record<RegionMetric["key"], string> = {
   perMillion: "per million residents",
   net: "net flow",
   stayed: "built where they studied",
+  bayArea: "built in the Bay Area",
+  elsewhere: "also studied elsewhere",
   km: "median, school to HQ",
 };
 
 /** Schools listed for a selected place before the rest are summarised. */
 const LISTED = 8;
+/** Other places of study listed for a selected place. */
+const ALSO_LISTED = 5;
 
 const THIN = { min: { founders: 2 }, singular: "place with one founder", plural: "places with one founder" };
+const THIN_SHARE = {
+  min: { founders: SHARE_MIN },
+  singular: "place with fewer than five founders",
+  plural: "places with fewer than five founders",
+};
 const THIN_MEAN = {
   min: { founders: 2, startups: 2 },
   singular: "place with one founder or one startup",
@@ -687,18 +722,23 @@ function Fact({ label, value }: { label: string; value: string }) {
 }
 
 function Flows({ flows }: { flows: Flow[] }) {
-  if (!flows.length) return null;
+  return <Tally title="Where its founders built" rows={flows.map((flow) => ({ name: flow.hq, founders: flow.founders }))} />;
+}
+
+function Tally({ title, rows, more = 0 }: { title: string; rows: { name: string; founders: number }[]; more?: number }) {
+  if (!rows.length) return null;
   return (
     <>
-      <h4 className="mb-1 mt-4 text-xs text-muted">Where its founders built</h4>
+      <h4 className="mb-1 mt-4 text-xs text-muted">{title}</h4>
       <ul className="grid gap-1">
-        {flows.map((flow) => (
-          <li key={flow.hq} className="flex justify-between gap-3">
-            {flow.hq}
-            <span className="num">{flow.founders}</span>
+        {rows.map((row) => (
+          <li key={row.name} className="flex justify-between gap-3">
+            {row.name}
+            <span className="num">{row.founders}</span>
           </li>
         ))}
       </ul>
+      {more > 0 ? <p className="mt-1 text-xs text-muted">and {more} more</p> : null}
     </>
   );
 }

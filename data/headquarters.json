@@ -1,6 +1,7 @@
 [
  {
   "hq": "Palo Alto",
+  "metro": "Bay Area",
   "lat": 37.4444,
   "lng": -122.16,
   "country": "United States",
@@ -11,6 +12,7 @@
  },
  {
   "hq": "San Francisco",
+  "metro": "Bay Area",
   "lat": 37.7775,
   "lng": -122.4164,
   "country": "United States",
@@ -21,6 +23,7 @@
  },
  {
   "hq": "Mountain View",
+  "metro": "Bay Area",
   "lat": 37.3861,
   "lng": -122.0839,
   "country": "United States",
@@ -31,6 +34,7 @@
  },
  {
   "hq": "New York",
+  "metro": null,
   "lat": 40.7128,
   "lng": -74.0061,
   "country": "United States",
@@ -41,6 +45,7 @@
  },
  {
   "hq": "Redwood City",
+  "metro": "Bay Area",
   "lat": 37.4828,
   "lng": -122.2361,
   "country": "United States",
@@ -51,6 +56,7 @@
  },
  {
   "hq": "Toronto",
+  "metro": null,
   "lat": 43.6525,
   "lng": -79.3817,
   "country": "Canada",
@@ -61,6 +67,7 @@
  },
  {
   "hq": "Paris",
+  "metro": null,
   "lat": 48.8567,
   "lng": 2.3522,
   "country": "France",
@@ -71,6 +78,7 @@
  },
  {
   "hq": "Los Angeles",
+  "metro": null,
   "lat": 34.05,
   "lng": -118.25,
   "country": "United States",
@@ -81,6 +89,7 @@
  },
  {
   "hq": "Menlo Park",
+  "metro": "Bay Area",
   "lat": 37.4528,
   "lng": -122.1833,
   "country": "United States",

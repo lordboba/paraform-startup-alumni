@@ -97,11 +97,19 @@ export default function MethodologyPage() {
             from school to headquarters, averaged per founder, and the median founder is shown.
           </p>
           <p>
+            “To Bay Area” is the share of founders who studied in a place and have a startup headquartered in San
+            Francisco, Palo Alto, Mountain View, Menlo Park or Redwood City. “Studied elsewhere” is the share who
+            also have a counted school outside that place: in another country on the world map, and in another state
+            or abroad on the US map. Only the schools recorded for each founder count, so earlier schooling the
+            sources leave out is missed and the share is a floor.
+          </p>
+          <p>
             Founders per million residents uses population figures from{" "}
             <SourceLink href={populationSource}>Wikidata</SourceLink>, whose reference years range from 2013 to 2026.
             All 50 startups are headquartered in the United States, Toronto or Paris, so every other country shows a
-            net outflow by construction. A place with one founder is left unranked on the per-resident, stayed and
-            distance measures.
+            net outflow by construction. A place with one founder is left unranked on the per-resident and
+            distance measures. The three shares (stayed, to Bay Area, studied elsewhere) are left unranked for a place
+            with fewer than five founders, because a share of two or three people moves in steps too large to compare.
           </p>
         </div>
       </Section>
