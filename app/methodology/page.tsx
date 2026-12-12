@@ -1,4 +1,4 @@
-import { degreeSchools, fieldCounts, reportingSchools, years } from "@/lib/fields";
+import { degreeSchools, fieldCounts, reportingSchools, previousYears, years } from "@/lib/fields";
 import type { Metadata } from "next";
 import { PageHeader, Section, SourceLink } from "@/components/ui";
 import { PARAFORM_URL, RATE_BASE, TRAYO_URL, UPDATED, WORKBOOK, counts, founders, rates, schools } from "@/lib/data";
@@ -96,25 +96,27 @@ export default function MethodologyPage() {
               We collected {fieldCounts.length} field counts across {reportingSchools} schools. Each profile links
               to the source and names the group counted. Some departments track active or living alumni, while
               others report all graduates. CS and computing includes computing colleges and combined departments.
+              Science covers faculties with different subject mixes. Environmental programs have their own category.
               Counts can overlap across schools within a university. Reporting dates vary and some sources are undated.
             </p>
             <p>
               A + means the school reported at least that many alumni. We use the stated minimum, so the resulting
               rate is an upper bound. An ≈ marks an approximation. Ratios based on these numbers are illustrative,
-              and close rankings can reverse. MIT’s engineering estimate uses its July 2024 living alumni count
-              multiplied by its reported 47% engineering share, rounded to the nearest hundred.
+              and close rankings can reverse. MIT’s engineering and science estimates use its July 2024 living alumni count
+              multiplied by the reported shares of 47% and 20% respectively, rounded to the nearest hundred.
             </p>
             <p>
               The separate degree options use the{" "}
               <SourceLink href="https://nces.ed.gov/ipeds/datacenter/DataFiles.aspx">NCES IPEDS Completions files</SourceLink>
               {" "}for {degreeSchools} US schools. We add first-major bachelor’s or master’s awards for the ten
-              reporting years ending in {years}, using revised files where available. Degrees measure program size
+              reporting years ending in {years}, using revised files where available. Profiles also show
+              the preceding decade ({previousYears}) for context. The first Olin class graduated in 2006. Degrees measure program size
               during that period. They do not count unique alumni or match the founders’ attendance years.
             </p>
             <p>
               We use <SourceLink href="https://nces.ed.gov/ipeds/cipcode/">CIP codes</SourceLink> for computer science
-              (11.0701), computing and information sciences (11, including CS), engineering (14), business (52),
-              math and statistics (27), economics (45.06), biological sciences (26) and physical sciences (40).
+              (11.0701), computing and information sciences (11, including CS), engineering (14), computer engineering (14.09), electrical engineering (14.10), mechanical engineering (14.19), business (52),
+              math and statistics (27), economics (45.06), biological sciences (26) physical sciences (40) and physics (40.08).
               Schools may classify similar programs differently. Missing and zero counts never generate a rate.
             </p>
           </div>

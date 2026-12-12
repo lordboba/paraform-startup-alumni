@@ -66,14 +66,18 @@ FIELDS = {
     "cs": "11.0701",
     "computing": "11.",
     "engineering": "14.",
+    "computerEngineering": "14.09",
+    "electrical": "14.10",
+    "mechanical": "14.19",
     "business": "52.",
     "math": "27.",
     "economics": "45.06",
     "biology": "26.",
     "physical": "40.",
+    "physics": "40.08",
 }
 LEVELS = {5: "bachelors", 7: "masters"}
-YEARS = range(2015, 2025)
+YEARS = range(2005, 2025)
 
 
 def read_year(cache, year):
@@ -91,12 +95,15 @@ def read_year(cache, year):
         print(source)
         with io.TextIOWrapper(archive.open(source), encoding="utf-8-sig") as f:
             records = csv.reader(f)
-            assert next(records)[:6] == ["UNITID", "CIPCODE", "MAJORNUM", "AWLEVEL", "XCTOTALT", "CTOTALT"]
+            columns = [c.strip().upper() for c in next(records)]
+            if columns[:4] != ["UNITID", "CIPCODE", "MAJORNUM", "AWLEVEL"]:
+                raise ValueError((year, "Unexpected columns"))
+            total = columns.index("CTOTALT" if "CTOTALT" in columns else "CRACE24")
             for row in records:
                 if not row or row[0] not in SCHOOLS or row[2] != "1" or int(row[3]) not in LEVELS:
                     continue
-                key, code = row[:2]
-                level, count = LEVELS[int(row[3])], int(row[5])
+                key, code = row[0], row[1].strip()
+                level, count = LEVELS[int(row[3])], int(row[total])
                 if code == "99":
                     rows[key][level, "total"] = count
                 elif re.fullmatch(r"\d{2}\.\d{4}", code):
@@ -105,6 +112,9 @@ def read_year(cache, year):
                         if code.startswith(prefix):
                             rows[key][level, field] += count
     for key, values in rows.items():
+        # Olin's first graduating class was in 2006.
+        if year == 2005 and key == "441982":
+            continue
         if not values["bachelors", "total"]:
             raise ValueError((year, SCHOOLS[key], "Missing bachelor's total"))
         for level in LEVELS.values():
@@ -120,11 +130,12 @@ def main(cache):
     for key, name in SCHOOLS.items():
         schools[name] = {"unitId": key}
         for level in LEVELS.values():
-            schools[name][level] = {
-                field: sum(data[key][level, field] for data in annual)
-                for field in ["all", *FIELDS]
-            }
-    output = {"firstYear": YEARS.start, "lastYear": YEARS.stop - 1, "cip": FIELDS, "schools": schools}
+            for label, data in [(level, annual[10:]), ("prior_" + level, annual[:10])]:
+                schools[name][label] = {
+                    field: sum(row[key][level, field] for row in data)
+                    for field in ["all", *FIELDS]
+                }
+    output = {"priorYear": YEARS.start, "firstYear": YEARS.start + 10, "lastYear": YEARS.stop - 1, "cip": FIELDS, "schools": schools}
     Path("data/degree-counts.json").write_text(json.dumps(output, ensure_ascii=False, indent=2) + "\n")
 
 

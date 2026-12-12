@@ -1,4 +1,4 @@
-import { choices, displayCount, fieldRate, population, years } from "@/lib/fields";
+import { choices, displayCount, fieldRate, population, previousYears, years } from "@/lib/fields";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -163,11 +163,24 @@ export default async function SchoolPage({ params }: Params) {
               <h3 className="mt-8 text-lg font-medium">Degrees by major · {years}</h3>
               <p className="mb-4 text-sm text-muted">
                 <a className="link" href={degrees[0].p.url}>IPEDS</a> counts degrees awarded by first major.
-                A person can earn more than one. CS is part of computing. A zero means no awards under that code.
+                One person can earn more than one. CS falls under computing, engineering includes its subfields and
+                physics falls under physical sciences. A zero means no awards under that code.
               </p>
               <Table head={["Field", "Bachelor’s", "Master’s"]} rows={degrees.map(({choice,p}) => [
                 choice.name, num(p.count), num(byField.find(r => r.choice.id === "masters:" + choice.key)!.p.count),
               ])} />
+              <details className="mt-5">
+                <summary className="cursor-pointer font-medium">Compare with {previousYears}</summary>
+                <p className="my-3 text-sm text-muted">
+                  Bachelor’s degrees by first major. Changes can reflect new programs or a shift in how the school classifies them.
+                </p>
+                <Table head={["Field", previousYears, years, "Change"]} rows={degrees.map(({choice,p}) => [
+                  choice.name, num(p.prior!), num(p.count),
+                  p.prior ? ((p.count - p.prior) / p.prior).toLocaleString("en-US", {
+                    style: "percent", signDisplay: "exceptZero", maximumFractionDigits: 1,
+                  }) : "—",
+                ])} />
+              </details>
             </>}
           </Section>
         </div>

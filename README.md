@@ -54,6 +54,6 @@ Regenerate `data/degree-counts.json` from the repository root with Python 3:
 python3 scripts/degree-counts.py /tmp/atlas-ipeds
 ```
 
-The script uses 2015–2024 first-major awards at the selected US campuses, checks
+The script uses 2005–2014 and 2015–2024 first-major awards at the selected US campuses, checks
 every campus and year against its published degree totals and prefers revised CSVs.
 CS is a subset of computing. Zero and unavailable denominators have no rate.

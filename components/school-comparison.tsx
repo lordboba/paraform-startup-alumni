@@ -188,6 +188,8 @@ export function SchoolComparison({ schools, known, total }: {
             {byField && available && (
               <small>{[a,b].map(s => s.name + " " + displayCount(group(s))).join(" · ")}</small>
             )}
+            {byField && choice.level && available && Math.min(group(a)!.count, group(b)!.count) < 100 &&
+              <small>Fewer than 100 degrees in a decade at one school. Small programs can produce extreme ratios.</small>}
             {available && smallerCount < 3 && <small>One school has just {smallerCount === 1 ? "one founder" : "two founders"} in this sample. The comparison is sensitive to small changes.</small>}
             {!hasRates && !byField && <small>Alumni totals are unavailable for {a.alumni ? b.name : b.alumni ? a.name : "both schools"}.</small>}
           </div>
@@ -275,6 +277,7 @@ export function SchoolComparison({ schools, known, total }: {
           </tbody>
         </table>
         {byField && <div className="mt-4 text-sm text-muted">
+          {choice.level && <p>Counts reflect the first major on each degree. Schools can classify similar programs differently.</p>}
           {!choice.level && [a,b].map(s => {
             const p = group(s);
             return p && <p key={s.slug}><b>{s.name}</b> · {p.evidence}</p>;

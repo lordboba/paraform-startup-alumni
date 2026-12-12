@@ -6,23 +6,31 @@ export const alumniFields = {
   engineering: "Engineering",
   business: "Business",
   economics: "Economics",
+  math: "Mathematics",
+  science: "Science",
+  environment: "Environment",
 };
 
 const degreeFields = {
   cs: "Computer science",
   computing: "Computing & information sciences",
   engineering: "Engineering",
+  computerEngineering: "Computer engineering",
+  electrical: "Electrical engineering",
+  mechanical: "Mechanical engineering",
   business: "Business",
   math: "Math & statistics",
   economics: "Economics",
   biology: "Biological sciences",
   physical: "Physical sciences",
+  physics: "Physics",
   all: "All fields",
 };
 
 type Field = keyof typeof alumniFields;
 type DegreeField = keyof typeof degreeFields;
 type Level = "bachelors" | "masters";
+export const previousYears = degrees.priorYear + "–" + (degrees.firstYear - 1);
 export const years = degrees.firstYear + "–" + degrees.lastYear;
 export const fieldCounts = alumni as (typeof alumni[number] & { field: Field })[];
 export const reportingSchools = new Set(alumni.map(row => row.school)).size;
@@ -32,6 +40,7 @@ const campuses = new Map(Object.entries(degrees.schools));
 
 export type Population = {
   count: number;
+  prior?: number;
   basis: string;
   scope: string;
   url: string;
@@ -67,7 +76,8 @@ export function population(school: string, choice: typeof choices[number]): Popu
   if (!campus) return null;
   const count = campus[choice.level][choice.key as DegreeField];
   return {
-    count, basis: "exact", scope: "IPEDS " + years,
+    count, prior: campus[choice.level === "bachelors" ? "prior_bachelors" : "prior_masters"][choice.key as DegreeField],
+    basis: "exact", scope: "IPEDS " + years,
     url: "https://nces.ed.gov/collegenavigator/?id=" + campus.unitId + "#programs",
     evidence: choice.unit + ", first major only.",
   };
