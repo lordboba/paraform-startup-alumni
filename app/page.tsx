@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { Avatar } from "@/components/avatar";
 import { BarList } from "@/components/bar-list";
-import { Section, Stat } from "@/components/ui";
+import { SchoolComparison } from "@/components/school-comparison";
+import { Section } from "@/components/ui";
 import { coreFounders, counts, employees, foundersOf, schools, startups } from "@/lib/data";
 import { pct, score } from "@/lib/format";
 
@@ -21,23 +22,22 @@ export default function HomePage() {
 
   return (
     <>
-      <div className="pb-12 pt-14 sm:pt-20">
-        <h1 className="max-w-2xl text-4xl font-medium leading-[1.05] tracking-tight sm:text-5xl">
-          Where startup talent studied
-        </h1>
-        <p className="mt-4 max-w-xl text-muted">
-          The schools behind the founders and employees of the 50 startups in Paraform’s Talent Density Index.
-        </p>
-        <dl className="mt-10 grid max-w-2xl grid-cols-2 gap-x-8 gap-y-6 sm:grid-cols-4">
-          <Stat value={counts.startups} label="Ranked startups" />
-          <Stat value={counts.coreFounders} label="Founders" />
-          <Stat value={counts.schools} label="Schools" />
-          <Stat value={pct(schools[0].founderShare, 0)} label={`Attended ${schools[0].name}`} />
-        </dl>
-      </div>
+      <SchoolComparison
+        known={counts.knownFounders}
+        total={counts.startups}
+        schools={schools.map((school) => ({
+          name: school.name,
+          slug: school.slug,
+          founders: school.founders.length,
+          startups: school.startups.length,
+          rate: school.perAlumni?.rate ?? null,
+          alumni: school.size?.alumni ?? null,
+          living: school.size?.alumniBasis === "living",
+        }))}
+      />
 
       <Section
-        title="Founder schools"
+        title="Which schools have the most founders?"
         note={`Distinct founders with documented attendance, out of ${counts.knownFounders} with a known school. A founder who attended two schools counts once at each.`}
         action={
           <Link className="link" href="/schools">
