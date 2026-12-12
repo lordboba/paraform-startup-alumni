@@ -37,8 +37,8 @@ export default function HomePage() {
       />
 
       <Section
-        title="Which schools have the most founders?"
-        note={`Distinct founders with documented attendance, out of ${counts.knownFounders} with a known school. A founder who attended two schools counts once at each.`}
+        title="Startup founders by school"
+        note={`Founder data only. Counts distinct founders of Paraform-ranked startups with documented attendance, out of ${counts.knownFounders} with a known school. A founder who attended two schools counts once at each.`}
         action={
           <Link className="link" href="/schools">
             All {counts.schools} schools
@@ -75,16 +75,16 @@ export default function HomePage() {
       </Section>
 
       <Section
-        title="Founders compared with employees"
-        note="Anthropic, OpenAI and Thinking Machines Lab only. Each column is a share of affiliations within the same 15-school panel. The founder sample is small (17 affiliations)."
+        title="AI labs: founder vs. employee school affiliations"
+        note={`Anthropic, OpenAI and Thinking Machines Lab only, not the full startup list. Each school’s share uses a separate denominator: ${founderTotal.toLocaleString("en-US")} founder affiliations or ${employeeTotal.toLocaleString("en-US")} employee affiliations across 15 schools. The eight schools shown are those with the most employee affiliations.`}
       >
         <div className="overflow-x-auto">
           <table className="w-full min-w-[560px] border-collapse text-sm">
             <thead>
               <tr className="border-b border-line text-left text-muted">
                 <th scope="col" className="w-44 py-2 font-normal">School</th>
-                <th scope="col" className="py-2 font-normal" colSpan={2}>Share of founders</th>
-                <th scope="col" className="py-2 pl-6 font-normal" colSpan={2}>Share of employees</th>
+                <th scope="col" className="py-2 font-normal" colSpan={2}>Share of founder affiliations</th>
+                <th scope="col" className="py-2 pl-6 font-normal" colSpan={2}>Share of employee affiliations</th>
               </tr>
             </thead>
             <tbody>
