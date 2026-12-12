@@ -1,0 +1,1141 @@
+{
+  "firstYear": 2015,
+  "lastYear": 2024,
+  "cip": {
+    "cs": "11.0701",
+    "computing": "11.",
+    "engineering": "14.",
+    "business": "52.",
+    "math": "27.",
+    "economics": "45.06",
+    "biology": "26.",
+    "physical": "40."
+  },
+  "schools": {
+    "Stanford": {
+      "unitId": "243744",
+      "bachelors": {
+        "all": 16747,
+        "cs": 2867,
+        "computing": 2867,
+        "engineering": 3047,
+        "business": 0,
+        "math": 805,
+        "economics": 929,
+        "biology": 734,
+        "physical": 698
+      },
+      "masters": {
+        "all": 23995,
+        "cs": 2970,
+        "computing": 2970,
+        "engineering": 6686,
+        "business": 4945,
+        "math": 1085,
+        "economics": 132,
+        "biology": 575,
+        "physical": 590
+      }
+    },
+    "Harvard": {
+      "unitId": "166027",
+      "bachelors": {
+        "all": 17762,
+        "cs": 1446,
+        "computing": 1446,
+        "engineering": 782,
+        "business": 0,
+        "math": 1830,
+        "economics": 2132,
+        "biology": 2310,
+        "physical": 995
+      },
+      "masters": {
+        "all": 49806,
+        "cs": 307,
+        "computing": 1090,
+        "engineering": 1560,
+        "business": 13312,
+        "math": 459,
+        "economics": 560,
+        "biology": 1988,
+        "physical": 538
+      }
+    },
+    "MIT": {
+      "unitId": "166683",
+      "bachelors": {
+        "all": 10992,
+        "cs": 3358,
+        "computing": 3379,
+        "engineering": 4134,
+        "business": 195,
+        "math": 843,
+        "economics": 182,
+        "biology": 623,
+        "physical": 790
+      },
+      "masters": {
+        "all": 18603,
+        "cs": 2189,
+        "computing": 2297,
+        "engineering": 5620,
+        "business": 7314,
+        "math": 998,
+        "economics": 96,
+        "biology": 94,
+        "physical": 121
+      }
+    },
+    "Carnegie Mellon": {
+      "unitId": "211440",
+      "bachelors": {
+        "all": 14962,
+        "cs": 1905,
+        "computing": 2135,
+        "engineering": 3657,
+        "business": 1228,
+        "math": 1630,
+        "economics": 490,
+        "biology": 552,
+        "physical": 922
+      },
+      "masters": {
+        "all": 32124,
+        "cs": 633,
+        "computing": 10948,
+        "engineering": 9735,
+        "business": 3776,
+        "math": 652,
+        "economics": 26,
+        "biology": 457,
+        "physical": 597
+      }
+    },
+    "UC Berkeley": {
+      "unitId": "110635",
+      "bachelors": {
+        "all": 85584,
+        "cs": 6148,
+        "computing": 8606,
+        "engineering": 10199,
+        "business": 3809,
+        "math": 3859,
+        "economics": 6268,
+        "biology": 8942,
+        "physical": 2986
+      },
+      "masters": {
+        "all": 31878,
+        "cs": 146,
+        "computing": 3332,
+        "engineering": 7936,
+        "business": 6286,
+        "math": 935,
+        "economics": 35,
+        "biology": 191,
+        "physical": 766
+      }
+    },
+    "Princeton": {
+      "unitId": "186131",
+      "bachelors": {
+        "all": 12773,
+        "cs": 1040,
+        "computing": 1040,
+        "engineering": 2634,
+        "business": 0,
+        "math": 344,
+        "economics": 1229,
+        "biology": 1241,
+        "physical": 727
+      },
+      "masters": {
+        "all": 6119,
+        "cs": 278,
+        "computing": 278,
+        "engineering": 1182,
+        "business": 23,
+        "math": 428,
+        "economics": 227,
+        "biology": 471,
+        "physical": 742
+      }
+    },
+    "USC": {
+      "unitId": "123961",
+      "bachelors": {
+        "all": 53063,
+        "cs": 2334,
+        "computing": 2740,
+        "engineering": 4749,
+        "business": 12771,
+        "math": 1229,
+        "economics": 1812,
+        "biology": 2350,
+        "physical": 382
+      },
+      "masters": {
+        "all": 90320,
+        "cs": 8885,
+        "computing": 11355,
+        "engineering": 12395,
+        "business": 15419,
+        "math": 979,
+        "economics": 1112,
+        "biology": 1305,
+        "physical": 145
+      }
+    },
+    "NYU": {
+      "unitId": "193900",
+      "bachelors": {
+        "all": 64638,
+        "cs": 0,
+        "computing": 4341,
+        "engineering": 2705,
+        "business": 8527,
+        "math": 1996,
+        "economics": 4596,
+        "biology": 2422,
+        "physical": 786
+      },
+      "masters": {
+        "all": 95731,
+        "cs": 0,
+        "computing": 11369,
+        "engineering": 6072,
+        "business": 23187,
+        "math": 3449,
+        "economics": 852,
+        "biology": 3814,
+        "physical": 725
+      }
+    },
+    "Penn": {
+      "unitId": "215062",
+      "bachelors": {
+        "all": 28614,
+        "cs": 790,
+        "computing": 1852,
+        "engineering": 2540,
+        "business": 5093,
+        "math": 660,
+        "economics": 1774,
+        "biology": 3004,
+        "physical": 670
+      },
+      "masters": {
+        "all": 43743,
+        "cs": 896,
+        "computing": 4694,
+        "engineering": 3062,
+        "business": 10545,
+        "math": 500,
+        "economics": 197,
+        "biology": 934,
+        "physical": 689
+      }
+    },
+    "Columbia": {
+      "unitId": "190150",
+      "bachelors": {
+        "all": 22159,
+        "cs": 2590,
+        "computing": 2656,
+        "engineering": 3170,
+        "business": 1,
+        "math": 937,
+        "economics": 2788,
+        "biology": 1587,
+        "physical": 739
+      },
+      "masters": {
+        "all": 90101,
+        "cs": 3788,
+        "computing": 7937,
+        "engineering": 10836,
+        "business": 16499,
+        "math": 4984,
+        "economics": 1099,
+        "biology": 3819,
+        "physical": 908
+      }
+    },
+    "Cornell": {
+      "unitId": "190415",
+      "bachelors": {
+        "all": 37719,
+        "cs": 3446,
+        "computing": 4780,
+        "engineering": 5815,
+        "business": 5290,
+        "math": 630,
+        "economics": 1618,
+        "biology": 4889,
+        "physical": 1003
+      },
+      "masters": {
+        "all": 30447,
+        "cs": 2452,
+        "computing": 4012,
+        "engineering": 7465,
+        "business": 9554,
+        "math": 765,
+        "economics": 399,
+        "biology": 146,
+        "physical": 714
+      }
+    },
+    "UCLA": {
+      "unitId": "110662",
+      "bachelors": {
+        "all": 89151,
+        "cs": 2639,
+        "computing": 2639,
+        "engineering": 6538,
+        "business": 1217,
+        "math": 6212,
+        "economics": 6967,
+        "biology": 14210,
+        "physical": 2012
+      },
+      "masters": {
+        "all": 34120,
+        "cs": 1307,
+        "computing": 1323,
+        "engineering": 5500,
+        "business": 9148,
+        "math": 583,
+        "economics": 818,
+        "biology": 760,
+        "physical": 947
+      }
+    },
+    "Caltech": {
+      "unitId": "110404",
+      "bachelors": {
+        "all": 2320,
+        "cs": 581,
+        "computing": 704,
+        "engineering": 771,
+        "business": 14,
+        "math": 224,
+        "economics": 4,
+        "biology": 134,
+        "physical": 464
+      },
+      "masters": {
+        "all": 1352,
+        "cs": 5,
+        "computing": 8,
+        "engineering": 867,
+        "business": 0,
+        "math": 12,
+        "economics": 24,
+        "biology": 34,
+        "physical": 384
+      }
+    },
+    "University of Washington": {
+      "unitId": "236948",
+      "bachelors": {
+        "all": 81423,
+        "cs": 3412,
+        "computing": 6954,
+        "engineering": 8531,
+        "business": 6675,
+        "math": 2918,
+        "economics": 2792,
+        "biology": 9858,
+        "physical": 3228
+      },
+      "masters": {
+        "all": 41743,
+        "cs": 264,
+        "computing": 5126,
+        "engineering": 5366,
+        "business": 5907,
+        "math": 1489,
+        "economics": 149,
+        "biology": 723,
+        "physical": 963
+      }
+    },
+    "Yale": {
+      "unitId": "130794",
+      "bachelors": {
+        "all": 13924,
+        "cs": 0,
+        "computing": 994,
+        "engineering": 916,
+        "business": 0,
+        "math": 816,
+        "economics": 1563,
+        "biology": 1605,
+        "physical": 576
+      },
+      "masters": {
+        "all": 23485,
+        "cs": 0,
+        "computing": 521,
+        "engineering": 1018,
+        "business": 5030,
+        "math": 498,
+        "economics": 628,
+        "biology": 1566,
+        "physical": 857
+      }
+    },
+    "Dartmouth": {
+      "unitId": "182670",
+      "bachelors": {
+        "all": 11177,
+        "cs": 911,
+        "computing": 911,
+        "engineering": 1111,
+        "business": 0,
+        "math": 516,
+        "economics": 1672,
+        "biology": 1005,
+        "physical": 403
+      },
+      "masters": {
+        "all": 6575,
+        "cs": 249,
+        "computing": 249,
+        "engineering": 1503,
+        "business": 2839,
+        "math": 62,
+        "economics": 0,
+        "biology": 38,
+        "physical": 93
+      }
+    },
+    "Georgetown": {
+      "unitId": "131496",
+      "bachelors": {
+        "all": 17991,
+        "cs": 325,
+        "computing": 325,
+        "engineering": 0,
+        "business": 3511,
+        "math": 370,
+        "economics": 1531,
+        "biology": 1077,
+        "physical": 190
+      },
+      "masters": {
+        "all": 40428,
+        "cs": 165,
+        "computing": 1391,
+        "engineering": 0,
+        "business": 9432,
+        "math": 397,
+        "economics": 1084,
+        "biology": 4510,
+        "physical": 111
+      }
+    },
+    "Georgia Tech": {
+      "unitId": "139755",
+      "bachelors": {
+        "all": 38164,
+        "cs": 0,
+        "computing": 7033,
+        "engineering": 21104,
+        "business": 3787,
+        "math": 483,
+        "economics": 210,
+        "biology": 1802,
+        "physical": 781
+      },
+      "masters": {
+        "all": 40894,
+        "cs": 1396,
+        "computing": 17360,
+        "engineering": 11078,
+        "business": 7905,
+        "math": 962,
+        "economics": 172,
+        "biology": 398,
+        "physical": 294
+      }
+    },
+    "University of Virginia": {
+      "unitId": "234076",
+      "bachelors": {
+        "all": 42002,
+        "cs": 0,
+        "computing": 1937,
+        "engineering": 5007,
+        "business": 3579,
+        "math": 695,
+        "economics": 2662,
+        "biology": 2663,
+        "physical": 1371
+      },
+      "masters": {
+        "all": 20945,
+        "cs": 0,
+        "computing": 1174,
+        "engineering": 1413,
+        "business": 6882,
+        "math": 686,
+        "economics": 143,
+        "biology": 15,
+        "physical": 263
+      }
+    },
+    "University of Wisconsin–Madison": {
+      "unitId": "240444",
+      "bachelors": {
+        "all": 74231,
+        "cs": 0,
+        "computing": 4166,
+        "engineering": 9172,
+        "business": 10923,
+        "math": 2037,
+        "economics": 4135,
+        "biology": 9882,
+        "physical": 1426
+      },
+      "masters": {
+        "all": 24196,
+        "cs": 0,
+        "computing": 1301,
+        "engineering": 3747,
+        "business": 3364,
+        "math": 935,
+        "economics": 1307,
+        "biology": 994,
+        "physical": 842
+      }
+    },
+    "UT Austin": {
+      "unitId": "228778",
+      "bachelors": {
+        "all": 102111,
+        "cs": 0,
+        "computing": 4439,
+        "engineering": 12592,
+        "business": 11747,
+        "math": 2990,
+        "economics": 4205,
+        "biology": 11346,
+        "physical": 2909
+      },
+      "masters": {
+        "all": 31297,
+        "cs": 0,
+        "computing": 2357,
+        "engineering": 3970,
+        "business": 10268,
+        "math": 636,
+        "economics": 583,
+        "biology": 72,
+        "physical": 389
+      }
+    },
+    "Brandeis": {
+      "unitId": "165015",
+      "bachelors": {
+        "all": 8805,
+        "cs": 606,
+        "computing": 606,
+        "engineering": 0,
+        "business": 437,
+        "math": 324,
+        "economics": 1070,
+        "biology": 1567,
+        "physical": 289
+      },
+      "masters": {
+        "all": 7923,
+        "cs": 326,
+        "computing": 1118,
+        "engineering": 0,
+        "business": 1666,
+        "math": 674,
+        "economics": 1522,
+        "biology": 596,
+        "physical": 70
+      }
+    },
+    "Carleton": {
+      "unitId": "173258",
+      "bachelors": {
+        "all": 4798,
+        "cs": 553,
+        "computing": 553,
+        "engineering": 0,
+        "business": 0,
+        "math": 382,
+        "economics": 343,
+        "biology": 529,
+        "physical": 666
+      },
+      "masters": {
+        "all": 0,
+        "cs": 0,
+        "computing": 0,
+        "engineering": 0,
+        "business": 0,
+        "math": 0,
+        "economics": 0,
+        "biology": 0,
+        "physical": 0
+      }
+    },
+    "Colby": {
+      "unitId": "161086",
+      "bachelors": {
+        "all": 5035,
+        "cs": 233,
+        "computing": 238,
+        "engineering": 0,
+        "business": 0,
+        "math": 206,
+        "economics": 730,
+        "biology": 624,
+        "physical": 329
+      },
+      "masters": {
+        "all": 0,
+        "cs": 0,
+        "computing": 0,
+        "engineering": 0,
+        "business": 0,
+        "math": 0,
+        "economics": 0,
+        "biology": 0,
+        "physical": 0
+      }
+    },
+    "Duke": {
+      "unitId": "198419",
+      "bachelors": {
+        "all": 19279,
+        "cs": 1774,
+        "computing": 1787,
+        "engineering": 2867,
+        "business": 0,
+        "math": 660,
+        "economics": 1833,
+        "biology": 2822,
+        "physical": 487
+      },
+      "masters": {
+        "all": 29700,
+        "cs": 386,
+        "computing": 411,
+        "engineering": 2231,
+        "business": 10523,
+        "math": 391,
+        "economics": 825,
+        "biology": 1258,
+        "physical": 309
+      }
+    },
+    "Indiana University Bloomington": {
+      "unitId": "151351",
+      "bachelors": {
+        "all": 75112,
+        "cs": 1321,
+        "computing": 5421,
+        "engineering": 118,
+        "business": 19697,
+        "math": 859,
+        "economics": 1595,
+        "biology": 6257,
+        "physical": 938
+      },
+      "masters": {
+        "all": 27836,
+        "cs": 1413,
+        "computing": 1709,
+        "engineering": 125,
+        "business": 11133,
+        "math": 831,
+        "economics": 100,
+        "biology": 239,
+        "physical": 325
+      }
+    },
+    "Kenyon College": {
+      "unitId": "203535",
+      "bachelors": {
+        "all": 4221,
+        "cs": 0,
+        "computing": 0,
+        "engineering": 0,
+        "business": 0,
+        "math": 120,
+        "economics": 465,
+        "biology": 514,
+        "physical": 163
+      },
+      "masters": {
+        "all": 0,
+        "cs": 0,
+        "computing": 0,
+        "engineering": 0,
+        "business": 0,
+        "math": 0,
+        "economics": 0,
+        "biology": 0,
+        "physical": 0
+      }
+    },
+    "Kettering": {
+      "unitId": "169983",
+      "bachelors": {
+        "all": 3598,
+        "cs": 292,
+        "computing": 292,
+        "engineering": 3011,
+        "business": 104,
+        "math": 44,
+        "economics": 0,
+        "biology": 86,
+        "physical": 61
+      },
+      "masters": {
+        "all": 1626,
+        "cs": 2,
+        "computing": 2,
+        "engineering": 373,
+        "business": 1098,
+        "math": 0,
+        "economics": 0,
+        "biology": 0,
+        "physical": 0
+      }
+    },
+    "Michigan Technological University": {
+      "unitId": "171128",
+      "bachelors": {
+        "all": 11224,
+        "cs": 617,
+        "computing": 851,
+        "engineering": 6888,
+        "business": 704,
+        "math": 197,
+        "economics": 25,
+        "biology": 335,
+        "physical": 248
+      },
+      "masters": {
+        "all": 4134,
+        "cs": 129,
+        "computing": 152,
+        "engineering": 2500,
+        "business": 315,
+        "math": 237,
+        "economics": 16,
+        "biology": 152,
+        "physical": 184
+      }
+    },
+    "Northwestern": {
+      "unitId": "147767",
+      "bachelors": {
+        "all": 22027,
+        "cs": 877,
+        "computing": 1380,
+        "engineering": 3492,
+        "business": 206,
+        "math": 706,
+        "economics": 2647,
+        "biology": 1831,
+        "physical": 349
+      },
+      "masters": {
+        "all": 44685,
+        "cs": 966,
+        "computing": 1755,
+        "engineering": 3359,
+        "business": 18129,
+        "math": 270,
+        "economics": 360,
+        "biology": 668,
+        "physical": 253
+      }
+    },
+    "Oberlin College": {
+      "unitId": "204501",
+      "bachelors": {
+        "all": 6681,
+        "cs": 0,
+        "computing": 252,
+        "engineering": 41,
+        "business": 0,
+        "math": 167,
+        "economics": 332,
+        "biology": 735,
+        "physical": 312
+      },
+      "masters": {
+        "all": 30,
+        "cs": 0,
+        "computing": 0,
+        "engineering": 0,
+        "business": 0,
+        "math": 0,
+        "economics": 0,
+        "biology": 0,
+        "physical": 0
+      }
+    },
+    "Olin College of Engineering": {
+      "unitId": "441982",
+      "bachelors": {
+        "all": 830,
+        "cs": 0,
+        "computing": 0,
+        "engineering": 830,
+        "business": 0,
+        "math": 0,
+        "economics": 0,
+        "biology": 0,
+        "physical": 0
+      },
+      "masters": {
+        "all": 0,
+        "cs": 0,
+        "computing": 0,
+        "engineering": 0,
+        "business": 0,
+        "math": 0,
+        "economics": 0,
+        "biology": 0,
+        "physical": 0
+      }
+    },
+    "Saint Louis University": {
+      "unitId": "179159",
+      "bachelors": {
+        "all": 16994,
+        "cs": 247,
+        "computing": 402,
+        "engineering": 1339,
+        "business": 3482,
+        "math": 79,
+        "economics": 0,
+        "biology": 1344,
+        "physical": 231
+      },
+      "masters": {
+        "all": 9662,
+        "cs": 184,
+        "computing": 598,
+        "engineering": 290,
+        "business": 1633,
+        "math": 40,
+        "economics": 161,
+        "biology": 330,
+        "physical": 98
+      }
+    },
+    "UC Irvine": {
+      "unitId": "110653",
+      "bachelors": {
+        "all": 79253,
+        "cs": 5354,
+        "computing": 6779,
+        "engineering": 8793,
+        "business": 8912,
+        "math": 2050,
+        "economics": 3633,
+        "biology": 7986,
+        "physical": 2179
+      },
+      "masters": {
+        "all": 16385,
+        "cs": 1086,
+        "computing": 1335,
+        "engineering": 3056,
+        "business": 4286,
+        "math": 957,
+        "economics": 141,
+        "biology": 695,
+        "physical": 447
+      }
+    },
+    "UC Santa Barbara": {
+      "unitId": "110705",
+      "bachelors": {
+        "all": 59360,
+        "cs": 1368,
+        "computing": 1368,
+        "engineering": 2449,
+        "business": 609,
+        "math": 4250,
+        "economics": 5874,
+        "biology": 6341,
+        "physical": 2755
+      },
+      "masters": {
+        "all": 5400,
+        "cs": 378,
+        "computing": 378,
+        "engineering": 678,
+        "business": 389,
+        "math": 289,
+        "economics": 186,
+        "biology": 186,
+        "physical": 440
+      }
+    },
+    "UC Santa Cruz": {
+      "unitId": "110714",
+      "bachelors": {
+        "all": 44202,
+        "cs": 5033,
+        "computing": 5952,
+        "engineering": 1748,
+        "business": 2873,
+        "math": 848,
+        "economics": 1343,
+        "biology": 7325,
+        "physical": 1987
+      },
+      "masters": {
+        "all": 3882,
+        "cs": 440,
+        "computing": 795,
+        "engineering": 487,
+        "business": 0,
+        "math": 203,
+        "economics": 404,
+        "biology": 170,
+        "physical": 325
+      }
+    },
+    "University of Arizona": {
+      "unitId": "104179",
+      "bachelors": {
+        "all": 72628,
+        "cs": 1774,
+        "computing": 3182,
+        "engineering": 5249,
+        "business": 11033,
+        "math": 932,
+        "economics": 1810,
+        "biology": 7301,
+        "physical": 1662
+      },
+      "masters": {
+        "all": 20780,
+        "cs": 161,
+        "computing": 1387,
+        "engineering": 1727,
+        "business": 3165,
+        "math": 352,
+        "economics": 218,
+        "biology": 635,
+        "physical": 1056
+      }
+    },
+    "University of Chicago": {
+      "unitId": "144050",
+      "bachelors": {
+        "all": 15608,
+        "cs": 893,
+        "computing": 893,
+        "engineering": 192,
+        "business": 0,
+        "math": 1484,
+        "economics": 3929,
+        "biology": 1597,
+        "physical": 1152
+      },
+      "masters": {
+        "all": 32230,
+        "cs": 1455,
+        "computing": 2080,
+        "engineering": 56,
+        "business": 12683,
+        "math": 2927,
+        "economics": 453,
+        "biology": 743,
+        "physical": 840
+      }
+    },
+    "University of Georgia": {
+      "unitId": "139959",
+      "bachelors": {
+        "all": 76830,
+        "cs": 2023,
+        "computing": 2023,
+        "engineering": 3155,
+        "business": 20356,
+        "math": 914,
+        "economics": 807,
+        "biology": 7224,
+        "physical": 792
+      },
+      "masters": {
+        "all": 19400,
+        "cs": 396,
+        "computing": 694,
+        "engineering": 249,
+        "business": 4750,
+        "math": 307,
+        "economics": 73,
+        "biology": 551,
+        "physical": 137
+      }
+    },
+    "University of Michigan": {
+      "unitId": "170976",
+      "bachelors": {
+        "all": 76378,
+        "cs": 0,
+        "computing": 9265,
+        "engineering": 11962,
+        "business": 6069,
+        "math": 2197,
+        "economics": 4768,
+        "biology": 7027,
+        "physical": 1329
+      },
+      "masters": {
+        "all": 48288,
+        "cs": 0,
+        "computing": 2843,
+        "engineering": 11789,
+        "business": 9344,
+        "math": 1447,
+        "economics": 737,
+        "biology": 2603,
+        "physical": 920
+      }
+    },
+    "University of Montana": {
+      "unitId": "180489",
+      "bachelors": {
+        "all": 14438,
+        "cs": 124,
+        "computing": 302,
+        "engineering": 0,
+        "business": 2464,
+        "math": 176,
+        "economics": 143,
+        "biology": 1138,
+        "physical": 305
+      },
+      "masters": {
+        "all": 4807,
+        "cs": 34,
+        "computing": 54,
+        "engineering": 0,
+        "business": 906,
+        "math": 58,
+        "economics": 33,
+        "biology": 129,
+        "physical": 63
+      }
+    },
+    "University of Pittsburgh": {
+      "unitId": "215293",
+      "bachelors": {
+        "all": 46641,
+        "cs": 1776,
+        "computing": 3034,
+        "engineering": 6563,
+        "business": 5960,
+        "math": 1026,
+        "economics": 1529,
+        "biology": 5204,
+        "physical": 1533
+      },
+      "masters": {
+        "all": 20737,
+        "cs": 171,
+        "computing": 1918,
+        "engineering": 1995,
+        "business": 3063,
+        "math": 148,
+        "economics": 155,
+        "biology": 1254,
+        "physical": 214
+      }
+    },
+    "University of Wisconsin–Oshkosh": {
+      "unitId": "240365",
+      "bachelors": {
+        "all": 18373,
+        "cs": 5,
+        "computing": 379,
+        "engineering": 0,
+        "business": 3084,
+        "math": 154,
+        "economics": 376,
+        "biology": 960,
+        "physical": 298
+      },
+      "masters": {
+        "all": 3041,
+        "cs": 0,
+        "computing": 1,
+        "engineering": 0,
+        "business": 760,
+        "math": 0,
+        "economics": 0,
+        "biology": 46,
+        "physical": 0
+      }
+    },
+    "Virginia Tech": {
+      "unitId": "233921",
+      "bachelors": {
+        "all": 67954,
+        "cs": 0,
+        "computing": 3221,
+        "engineering": 15524,
+        "business": 13948,
+        "math": 1465,
+        "economics": 1099,
+        "biology": 5538,
+        "physical": 1597
+      },
+      "masters": {
+        "all": 15366,
+        "cs": 0,
+        "computing": 2361,
+        "engineering": 4282,
+        "business": 1862,
+        "math": 322,
+        "economics": 67,
+        "biology": 316,
+        "physical": 181
+      }
+    },
+    "Wesleyan": {
+      "unitId": "130697",
+      "bachelors": {
+        "all": 7618,
+        "cs": 275,
+        "computing": 275,
+        "engineering": 0,
+        "business": 0,
+        "math": 231,
+        "economics": 827,
+        "biology": 485,
+        "physical": 434
+      },
+      "masters": {
+        "all": 610,
+        "cs": 14,
+        "computing": 14,
+        "engineering": 0,
+        "business": 0,
+        "math": 20,
+        "economics": 0,
+        "biology": 66,
+        "physical": 109
+      }
+    }
+  }
+}

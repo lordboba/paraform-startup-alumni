@@ -1,6 +1,8 @@
 "use client";
 
 import { memo, useEffect, useRef, useState } from "react";
+import { choices, displayCount, fieldRate, population, years } from "@/lib/fields";
+import { FieldSelect } from "./field-select";
 import "./comparison.css";
 
 type Row = {
@@ -13,8 +15,8 @@ type Row = {
   living: boolean;
 };
 
-const metrics = ["rate", "founders", "startups"] as const;
-const labels = { rate: "Per 100k alumni", founders: "Founders", startups: "Startups" };
+const metrics = ["rate", "field", "founders", "startups"] as const;
+const labels = { rate: "All alumni", field: "By field", founders: "Founders", startups: "Startups" };
 const number = (n: number) => n.toLocaleString("en-US");
 const formatRate = (rate: number | null) => rate === null ? "—" : rate.toFixed(2);
 
@@ -66,6 +68,8 @@ export function SchoolComparison({ schools, known, total }: {
   const [first, setFirst] = useState("mit");
   const [second, setSecond] = useState("uc-berkeley");
   const [metric, setMetric] = useState<typeof metrics[number]>("rate");
+  const [fieldId, setFieldId] = useState("engineering");
+  const choice = choices.find(c => c.id === fieldId)!;
   const stage = useRef<HTMLDivElement>(null);
   useEffect(() => {
     const hero = stage.current!;
@@ -98,17 +102,31 @@ export function SchoolComparison({ schools, known, total }: {
   const sorted = [...schools].sort((x, y) => x.name.localeCompare(y.name, "en"));
   const hasRates = a.rate != null && b.rate != null;
   const active = !hasRates && metric === "rate" ? "founders" : metric;
-  const [high, low] = a[active]! >= b[active]! ? [a, b] : [b, a];
-  const max = high[active]!;
-  const min = low[active]!;
+  const byField = active === "field";
+  const group = (s: Row) => population(s.name, choice);
+  const value = (s: Row) => active === "field" ? fieldRate(s.founders, group(s)) : s[active];
+  const missing = [a, b].filter(s => value(s) == null);
+  const available = missing.length === 0;
+  const eligible = missing.length ? schools.filter(s => group(s)?.count) : [];
+  const suggestion = [...new Set([a, b, ...eligible].filter(s => eligible.includes(s)))].slice(0, 2);
+  const [high, low] = (value(a) ?? 0) >= (value(b) ?? 0) ? [a, b] : [b, a];
+  const max = value(high) ?? 0;
+  const min = value(low) ?? 0;
   const ratio = min ? max / min : null;
-  const tied = max === min;
+  const approximate = byField && [a,b].some(s => group(s)?.basis !== "exact");
+  const tied = max === min && !approximate;
   const close = ratio !== null && ratio < 1.005;
-  const result = tied ? "Tie" : close ? "≈1×" : ratio ? Number(ratio.toFixed(2)) + "×" : "+" + max;
-  const unit = active === "rate" ? "founders per 100,000 alumni" : active === "founders" ? "founders" : "startups";
+  const result = tied ? "Tie" : close ? "≈1×" : ratio ? (approximate ? "≈" : "") + Number(ratio.toFixed(2)) + "×" : "+" + max;
+  const unit = byField ? "founders per 100,000 " + choice.unit
+    : active === "rate" ? "founders per 100,000 alumni" : active === "founders" ? "founders" : "startups";
   const difference = Math.abs(a.founders - b.founders);
   const smallerCount = Math.min(a.founders, b.founders);
-  const format = (s: Row) => active === "rate" ? formatRate(s.rate) : number(s[active]);
+  const format = (s: Row) => {
+    const v = value(s);
+    if (v == null) return "—";
+    if (active === "founders" || active === "startups") return number(v);
+    return (byField && group(s)?.basis !== "exact" ? "≈" : "") + formatRate(v);
+  };
 
   return (
     <section className="atlas-comparison" aria-labelledby="compare-title">
@@ -136,29 +154,68 @@ export function SchoolComparison({ schools, known, total }: {
             <span className="atlas-vs" aria-hidden="true">vs</span>
           </div>
           <div className="atlas-answer" aria-live="polite" aria-atomic="true">
-            <div key={a.slug + ":" + b.slug + ":" + active} className="atlas-reveal">
-              <strong className="atlas-ratio" data-long={result.length > 5}>{result}</strong>
-              <p>
-                {tied || close ? (
-                  <>Both schools have {tied ? "the same" : "nearly the same"} {active === "rate" ? "founder rate per 100,000 alumni" : "number of " + unit}.</>
-                ) : active === "startups" ? (
-                  <>Founders from <b>{high.name}</b> appear at {max} startups, compared with {min} for <b>{low.name}</b>.</>
-                ) : (
-                  <>{ratio ? "as many" : "more"} {unit}<br />at <b>{high.name}</b> {ratio ? "as" : "than"} at <b>{low.name}</b></>
+            {!available ? (
+              <div className="atlas-reveal">
+                <p>{choice.level ? "No reported awards or missing data" : "No verified alumni total"} for {choice.name} at {missing.map(s => s.name).join(" and ")}.</p>
+                {suggestion.length === 2 && (
+                  <button type="button" className="link mt-3 cursor-pointer" onClick={() => {
+                    setFirst(suggestion[0].slug);
+                    setSecond(suggestion[1].slug);
+                  }}>Compare {suggestion[0].name} and {suggestion[1].name}</button>
                 )}
-              </p>
-            </div>
-            {smallerCount < 3 && <small>One school has just {smallerCount === 1 ? "one founder" : "two founders"} in this sample. The comparison is sensitive to small changes.</small>}
-            {!hasRates && <small>Alumni totals are unavailable for {a.alumni ? b.name : b.alumni ? a.name : "both schools"}.</small>}
+              </div>
+            ) : (
+              <div key={[a.slug,b.slug,active,fieldId].join(":")} className="atlas-reveal">
+                <strong className="atlas-ratio" data-long={result.length > 5}>{result}</strong>
+                <p>
+                  {tied || close ? (
+                    <>The schools have {tied ? "the same" : "nearly the same"} {active === "rate" || byField ? "rate of " : "number of "}{unit}.</>
+                  ) : active === "startups" ? (
+                    <>Founders from <b>{high.name}</b> appear at {max} startups, compared with {min} for <b>{low.name}</b>.</>
+                  ) : (
+                    <>{ratio ? "as many" : "more"} {unit}<br />at <b>{high.name}</b> {ratio ? "as" : "than"} at <b>{low.name}</b></>
+                  )}
+                </p>
+              </div>
+            )}
+            {byField && (
+              <small>
+                Includes founders from every major.{" "}
+                {choice.level ? `US degrees awarded in ${years}. One person can earn several degrees.`
+                  : "Alumni groups vary by school. A + marks a minimum."}
+              </small>
+            )}
+            {byField && available && (
+              <small>{[a,b].map(s => s.name + " " + displayCount(group(s))).join(" · ")}</small>
+            )}
+            {available && smallerCount < 3 && <small>One school has just {smallerCount === 1 ? "one founder" : "two founders"} in this sample. The comparison is sensitive to small changes.</small>}
+            {!hasRates && !byField && <small>Alumni totals are unavailable for {a.alumni ? b.name : b.alumni ? a.name : "both schools"}.</small>}
           </div>
           <div className="atlas-metrics" role="group" aria-label="Compare by">
             {metrics.map(key => (
               <button key={key} type="button" disabled={key === "rate" && !hasRates}
-                aria-pressed={key === active} onClick={() => setMetric(key)}>
+                aria-pressed={key === active} onClick={() => {
+                  if (key === "field" && !byField && ![a,b].every(s => group(s)?.count)) {
+                    const matched = choices.find(c => !c.level && [a,b].every(s => population(s.name, c)?.count));
+                    if (matched) setFieldId(matched.id);
+                  }
+                  setMetric(key);
+                }}>
                 {labels[key]}
               </button>
             ))}
           </div>
+          {byField && (
+            <div className="mt-3">
+              <FieldSelect value={fieldId} onChange={setFieldId} />
+              {!available && !choice.level && choice.key === "cs" &&
+                [a,b].every(s => population(s.name, choices.find(c => c.id === "bachelors:cs")!)?.count) && (
+                <div><button className="link mt-2 cursor-pointer text-sm" onClick={() => setFieldId("bachelors:cs")}>
+                  Compare these schools using CS bachelor’s degrees
+                </button></div>
+              )}
+            </div>
+          )}
         </div>
         <a className="atlas-scroll" href="#breakdown">
           <span aria-hidden="true" /> See the numbers
@@ -172,12 +229,13 @@ export function SchoolComparison({ schools, known, total }: {
             : difference === 1 ? "Just one founder separates these schools."
             : <>{a.founders > b.founders ? a.name : b.name} has {difference} more founders in this sample.</>}
           {" "}
-          {hasRates && a.alumni && b.alumni && a.alumni !== b.alumni ? (
+          {byField ? "The field changes the comparison group only. Each school keeps its full founder count."
+            : hasRates && a.alumni && b.alumni && a.alumni !== b.alumni ? (
             <>{a.alumni > b.alumni ? a.name : b.name} reports {number(Math.abs(a.alumni - b.alumni))} more alumni, so each founder contributes less to its rate.</>
           ) : "Each founder counts once at every school they attended."}
         </p>
-        <div className="atlas-bars">
-          <h3>{active === "rate" ? "Founders per 100,000 alumni" : labels[active]}</h3>
+        {available && <div className="atlas-bars">
+          <h3>{byField ? "Founders per 100,000 " + choice.unit : active === "rate" ? "Founders per 100,000 alumni" : labels[active]}</h3>
           {[a, b].map(s => (
             <div key={s.slug}>
               <div className="flex items-baseline justify-between gap-4">
@@ -185,16 +243,30 @@ export function SchoolComparison({ schools, known, total }: {
                 <span className="num">{format(s)}</span>
               </div>
               <div className="atlas-track">
-                <div style={{ width: max ? (s[active]! / max) * 100 + "%" : "0%" }} />
+                <div style={{ width: max ? (value(s)! / max) * 100 + "%" : "0%" }} />
               </div>
             </div>
           ))}
-        </div>
+        </div>}
         <table>
           <caption className="sr-only">School data for the selected pair</caption>
           <thead><tr><th>Measure</th><th>{a.name}</th><th>{b.name}</th></tr></thead>
           <tbody>
             <tr><th scope="row">Founders</th>{[a,b].map(s => <td key={s.slug}>{s.founders}</td>)}</tr>
+            {byField && <>
+              <tr>
+                <th scope="row">{choice.unit}{choice.level && " · " + years}</th>
+                {[a,b].map(s => {
+                  const p = group(s);
+                  return <td key={s.slug}>{displayCount(p)}
+                    {p && <small><a className="link" href={p.url}>{p.scope}</a></small>}
+                  </td>;
+                })}
+              </tr>
+              <tr><th scope="row">Founders per 100k {choice.level ? "degrees" : "field alumni"}</th>
+                {[a,b].map(s => <td key={s.slug}>{format(s)}</td>)}
+              </tr>
+            </>}
             <tr><th scope="row">Startups</th>{[a,b].map(s => <td key={s.slug}>{s.startups}</td>)}</tr>
             <tr><th scope="row">Reported alumni</th>{[a,b].map(s => (
               <td key={s.slug}>{s.alumni ? number(s.alumni) : "—"}{s.living && <small>living</small>}</td>
@@ -202,6 +274,13 @@ export function SchoolComparison({ schools, known, total }: {
             <tr><th scope="row">Founders per 100k alumni</th>{[a,b].map(s => <td key={s.slug}>{formatRate(s.rate)}</td>)}</tr>
           </tbody>
         </table>
+        {byField && <div className="mt-4 text-sm text-muted">
+          {!choice.level && [a,b].map(s => {
+            const p = group(s);
+            return p && <p key={s.slug}><b>{s.name}</b> · {p.evidence}</p>;
+          })}
+          <a className="link" href={`/schools?field=${encodeURIComponent(fieldId)}#fields`}>Explore all schools by field</a>
+        </div>}
         <p className="atlas-method">
           The sample covers {known} founders and launch team members with known schools.{" "}
           {hasRates && a.living !== b.living && "Only one school specifies living alumni, so the rates are less comparable. "}

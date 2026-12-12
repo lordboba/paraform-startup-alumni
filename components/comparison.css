@@ -170,7 +170,7 @@ body:has(.atlas-stage) > header > div > a::before {
   margin-top: clamp(1.5rem,3.75svh,3.5rem);
 }
 .atlas-metrics button {
-  padding: .58rem 1.2rem;
+  padding: .58rem 1rem;
   border-radius: inherit;
   letter-spacing: -.018em;
   color: #49494a;
@@ -226,7 +226,7 @@ body:has(.atlas-stage) > header > div > a::before {
   .atlas-picker { padding: .85rem .8rem; gap: .38rem; }
   .atlas-picker::after { width: .44rem; height: .44rem; margin-left: .12rem; }
   .atlas-picker svg { display: none; }
-  .atlas-metrics button { font-size: .84rem; padding-inline: clamp(.55rem,3vw,1.15rem); }
+  .atlas-metrics button { font-size: .82rem; padding-inline: clamp(.42rem,2.1vw,.95rem); }
   .atlas-answer p { max-width: 90%; }
   .atlas-ratio { font-size: clamp(5.25rem,26vw,8.75rem); }
   .atlas-ratio[data-long=true] { font-size: 18vw; }
@@ -234,7 +234,7 @@ body:has(.atlas-stage) > header > div > a::before {
 }
 @media (max-width: 365px) {
   body:has(.atlas-stage) > header nav { gap: .55rem; font-size: .77rem; }
-  .atlas-metrics button { padding-inline: .5rem; font-size: .78rem; }
+  .atlas-metrics button { padding-inline: .34rem; font-size: .75rem; }
 }
 @keyframes atlas-fold {
   from { transform: translateY(-2%) skewY(-4deg) scaleX(.93); }

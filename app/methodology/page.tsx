@@ -1,3 +1,4 @@
+import { degreeSchools, fieldCounts, reportingSchools, years } from "@/lib/fields";
 import type { Metadata } from "next";
 import { PageHeader, Section, SourceLink } from "@/components/ui";
 import { PARAFORM_URL, RATE_BASE, TRAYO_URL, UPDATED, WORKBOOK, counts, founders, rates, schools } from "@/lib/data";
@@ -81,6 +82,44 @@ export default function MethodologyPage() {
           </div>
         </Section>
       ) : null}
+
+      <div id="fields">
+        <Section title="Founders relative to field size">
+          <div className="grid max-w-2xl gap-4">
+            <p>
+              Divide all founders who attended a school by the selected alumni count and multiply by 100,000.
+              Changing the field changes only the denominator. A smaller program can raise this number even if
+              none of the founders studied that subject. This comparison cannot tell you how likely graduates of
+              a major are to start companies.
+            </p>
+            <p>
+              We collected {fieldCounts.length} field counts across {reportingSchools} schools. Each profile links
+              to the source and names the group counted. Some departments track active or living alumni, while
+              others report all graduates. CS and computing includes computing colleges and combined departments.
+              Counts can overlap across schools within a university. Reporting dates vary and some sources are undated.
+            </p>
+            <p>
+              A + means the school reported at least that many alumni. We use the stated minimum, so the resulting
+              rate is an upper bound. An ≈ marks an approximation. Ratios based on these numbers are illustrative,
+              and close rankings can reverse. MIT’s engineering estimate uses its July 2024 living alumni count
+              multiplied by its reported 47% engineering share, rounded to the nearest hundred.
+            </p>
+            <p>
+              The separate degree options use the{" "}
+              <SourceLink href="https://nces.ed.gov/ipeds/datacenter/DataFiles.aspx">NCES IPEDS Completions files</SourceLink>
+              {" "}for {degreeSchools} US schools. We add first-major bachelor’s or master’s awards for the ten
+              reporting years ending in {years}, using revised files where available. Degrees measure program size
+              during that period. They do not count unique alumni or match the founders’ attendance years.
+            </p>
+            <p>
+              We use <SourceLink href="https://nces.ed.gov/ipeds/cipcode/">CIP codes</SourceLink> for computer science
+              (11.0701), computing and information sciences (11, including CS), engineering (14), business (52),
+              math and statistics (27), economics (45.06), biological sciences (26) and physical sciences (40).
+              Schools may classify similar programs differently. Missing and zero counts never generate a rate.
+            </p>
+          </div>
+        </Section>
+      </div>
 
       <Section title="Map">
         <div className="grid max-w-2xl gap-4">

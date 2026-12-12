@@ -1,0 +1,822 @@
+[
+  {
+    "school": "Brandeis",
+    "field": "business",
+    "scope": "International Business School",
+    "count": 4306,
+    "basis": "exact",
+    "year": null,
+    "url": "https://www.brandeis.edu/global/text/alumni-demographics-data.html",
+    "evidence": "Worldwide alumni across 128 countries."
+  },
+  {
+    "school": "Cambridge",
+    "field": "business",
+    "scope": "Judge Business School",
+    "count": 15000,
+    "basis": "over",
+    "year": null,
+    "url": "https://www.jbs.cam.ac.uk/alumni/community/",
+    "evidence": "Judge alumni in 161 countries."
+  },
+  {
+    "school": "Carnegie Mellon",
+    "field": "business",
+    "scope": "Tepper School of Business",
+    "count": 21000,
+    "basis": "over",
+    "year": null,
+    "url": "https://www.cmu.edu/tepper/alumni",
+    "evidence": "Worldwide alumni network."
+  },
+  {
+    "school": "Carnegie Mellon",
+    "field": "cs",
+    "scope": "School of Computer Science",
+    "count": 13362,
+    "basis": "exact",
+    "year": 2024,
+    "url": "https://www.cmu.edu/ira/university-information/2024-info-at-a-glance.pdf#page=32",
+    "evidence": "FY2024 active alumni by preferred degree college. The SCS total includes 24 in the non-graduate and certificate category."
+  },
+  {
+    "school": "Carnegie Mellon",
+    "field": "engineering",
+    "scope": "College of Engineering",
+    "count": 35000,
+    "basis": "over",
+    "year": null,
+    "url": "https://engineering.cmu.edu/alumni/",
+    "evidence": "More than 35,000 college alumni worldwide."
+  },
+  {
+    "school": "Columbia",
+    "field": "business",
+    "scope": "Columbia Business School",
+    "count": 50000,
+    "basis": "over",
+    "year": 2023,
+    "url": "https://academics.business.columbia.edu/sites/academics/files-efs/imce-uploads/MBAxMS%20Deck%20-%20Sept%202023%20Presentation.pptx.pdf#page=18",
+    "evidence": "Worldwide alumni network."
+  },
+  {
+    "school": "Columbia",
+    "field": "engineering",
+    "scope": "Columbia Engineering",
+    "count": 51716,
+    "basis": "exact",
+    "year": 2025,
+    "url": "https://www.engineering.columbia.edu/sites/default/files/2024-12/241122_Columbia%20Engineering%20Publication_Final-compressed.pdf#page=3",
+    "evidence": "Winter 2025 school magazine reports 51,716 living alumni."
+  },
+  {
+    "school": "Cornell",
+    "field": "business",
+    "scope": "SC Johnson College of Business",
+    "count": 50000,
+    "basis": "about",
+    "year": null,
+    "url": "https://business.cornell.edu/",
+    "evidence": "College-wide network of nearly 50,000 alumni."
+  },
+  {
+    "school": "Cornell",
+    "field": "engineering",
+    "scope": "Duffield Engineering",
+    "count": 50000,
+    "basis": "over",
+    "year": null,
+    "url": "https://www.duffield.cornell.edu/giving/",
+    "evidence": "More than 50,000 living alumni worldwide."
+  },
+  {
+    "school": "Duke",
+    "field": "business",
+    "scope": "Fuqua School of Business",
+    "count": 32000,
+    "basis": "over",
+    "year": null,
+    "url": "https://data-analytics.fuqua.duke.edu/programs/daytime-mba/career-development",
+    "evidence": "Fuqua alumni network worldwide."
+  },
+  {
+    "school": "Duke",
+    "field": "engineering",
+    "scope": "Pratt School of Engineering",
+    "count": 17000,
+    "basis": "over",
+    "year": null,
+    "url": "https://pratt.duke.edu/friends/alumni/council/",
+    "evidence": "Engineering Alumni Council describes a community of more than 17,000 alumni."
+  },
+  {
+    "school": "Fudan",
+    "field": "business",
+    "scope": "School of Management",
+    "count": 48000,
+    "basis": "over",
+    "year": null,
+    "url": "https://www.fdsm.fudan.edu.cn/cs/fdimba/alumni.html",
+    "evidence": "Worldwide school alumni network across programs."
+  },
+  {
+    "school": "Fudan",
+    "field": "cs",
+    "scope": "Computer Science",
+    "count": 16000,
+    "basis": "over",
+    "year": 2015,
+    "url": "https://jd.fudan.edu.cn/10/ad/c13570a135341/page.htm",
+    "evidence": "Cumulative computing graduates reported at the department’s 40th anniversary."
+  },
+  {
+    "school": "Georgetown",
+    "field": "business",
+    "scope": "McDonough School of Business",
+    "count": 28000,
+    "basis": "over",
+    "year": 2022,
+    "url": "https://msb.georgetown.edu/news-story/alumni/alumni-relations-celebrates-a-year-of-engagement-learning-and-connection-in-2022/",
+    "evidence": "McDonough alumni in the 2022 engagement report."
+  },
+  {
+    "school": "Georgia Tech",
+    "field": "business",
+    "scope": "Scheller College of Business",
+    "count": 26106,
+    "basis": "exact",
+    "year": 2025,
+    "url": "https://parents.gatech.edu/sites/default/files/workshops_2025-05/WB%205%207%2025%20Alumni%20Assoc%20presentation.pdf#page=2",
+    "evidence": "Living alumni by college, May 2025."
+  },
+  {
+    "school": "Georgia Tech",
+    "field": "cs",
+    "scope": "College of Computing",
+    "count": 30539,
+    "basis": "exact",
+    "year": 2025,
+    "url": "https://parents.gatech.edu/sites/default/files/workshops_2025-05/WB%205%207%2025%20Alumni%20Assoc%20presentation.pdf#page=2",
+    "evidence": "The May 2025 Alumni Association presentation lists 30,539 living College of Computing alumni. Year reflects publication."
+  },
+  {
+    "school": "Georgia Tech",
+    "field": "engineering",
+    "scope": "College of Engineering",
+    "count": 115345,
+    "basis": "exact",
+    "year": 2025,
+    "url": "https://parents.gatech.edu/sites/default/files/workshops_2025-05/WB%205%207%2025%20Alumni%20Assoc%20presentation.pdf#page=2",
+    "evidence": "Alumni Association reports 115,345 living engineering alumni. Computing is separate."
+  },
+  {
+    "school": "Harvard",
+    "field": "business",
+    "scope": "Harvard Business School",
+    "count": 93600,
+    "basis": "exact",
+    "year": null,
+    "url": "https://www.hbs.edu/global/about/fast-facts",
+    "evidence": "HBS alumni in 175 countries."
+  },
+  {
+    "school": "Harvard",
+    "field": "economics",
+    "scope": "Department of Economics",
+    "count": 12000,
+    "basis": "over",
+    "year": null,
+    "url": "https://www.economics.harvard.edu/harvard-economics-alumni",
+    "evidence": "Worldwide alumni network."
+  },
+  {
+    "school": "Harvard",
+    "field": "engineering",
+    "scope": "Paulson School of Engineering and Applied Sciences",
+    "count": 9000,
+    "basis": "over",
+    "year": null,
+    "url": "https://seas.harvard.edu/about-us/school-overview",
+    "evidence": "School overview lists 9,000+ alumni across engineering and applied sciences."
+  },
+  {
+    "school": "Imperial College London",
+    "field": "business",
+    "scope": "Imperial Business School",
+    "count": 40000,
+    "basis": "about",
+    "year": null,
+    "url": "https://www.imperial.ac.uk/business-school/alumni/",
+    "evidence": "Nearly 40,000 business school alumni across more than 150 countries."
+  },
+  {
+    "school": "MIT",
+    "field": "business",
+    "scope": "MIT Sloan",
+    "count": 31000,
+    "basis": "over",
+    "year": null,
+    "url": "https://mitsloan.mit.edu/emba/the-mit-impact",
+    "evidence": "Worldwide alumni network."
+  },
+  {
+    "school": "MIT",
+    "field": "engineering",
+    "scope": "School of Engineering",
+    "count": 69800,
+    "basis": "about",
+    "year": 2024,
+    "url": "https://alum.mit.edu/sites/default/files/2024-09/FY24_MITAA_Report_to_the_President.pdf#page=7",
+    "evidence": "Estimate from MIT’s reported engineering share of living alumni (47% of 148,612), rounded to hundreds."
+  },
+  {
+    "school": "McGill",
+    "field": "business",
+    "scope": "Desautels Faculty of Management",
+    "count": 32000,
+    "basis": "over",
+    "year": null,
+    "url": "https://www.mcgill.ca/desautels/about/about-desautels/notable-alumni",
+    "evidence": "Worldwide alumni of the management faculty."
+  },
+  {
+    "school": "McGill",
+    "field": "engineering",
+    "scope": "Faculty of Engineering",
+    "count": 26000,
+    "basis": "about",
+    "year": null,
+    "url": "https://www.mcgill.ca/engineering/alumni",
+    "evidence": "Includes engineering, architecture and urban planning graduates worldwide."
+  },
+  {
+    "school": "Michigan Technological University",
+    "field": "engineering",
+    "scope": "College of Engineering",
+    "count": 47359,
+    "basis": "exact",
+    "year": 2020,
+    "url": "https://blogs.mtu.edu/engineering/page/39/",
+    "evidence": "College blog reports 47,359 total engineering alumni in March 2020."
+  },
+  {
+    "school": "NYU",
+    "field": "business",
+    "scope": "Stern School of Business",
+    "count": 115000,
+    "basis": "over",
+    "year": null,
+    "url": "https://www.stern.nyu.edu/portal-partners/alumni/stay-connected",
+    "evidence": "Worldwide alumni network."
+  },
+  {
+    "school": "NYU",
+    "field": "engineering",
+    "scope": "Tandon Polytechnic Alumni Association",
+    "count": 60000,
+    "basis": "over",
+    "year": 2022,
+    "url": "https://engineering.nyu.edu/news/welcome-new-members-nyu-tandons-international-board-directors",
+    "evidence": "Association includes more than 60,000 engineering alumni worldwide."
+  },
+  {
+    "school": "Northwestern",
+    "field": "business",
+    "scope": "Kellogg School of Management",
+    "count": 70000,
+    "basis": "over",
+    "year": null,
+    "url": "https://www.kellogg.northwestern.edu/alumni/connect/",
+    "evidence": "Kellogg alumni in over 120 countries."
+  },
+  {
+    "school": "Penn",
+    "field": "business",
+    "scope": "Wharton School",
+    "count": 108000,
+    "basis": "over",
+    "year": null,
+    "url": "https://sf.wharton.upenn.edu/alumni/",
+    "evidence": "Worldwide alumni network."
+  },
+  {
+    "school": "Penn",
+    "field": "engineering",
+    "scope": "Penn Engineering",
+    "count": 28000,
+    "basis": "over",
+    "year": null,
+    "url": "https://online.engineering.upenn.edu/c/all-programs/",
+    "evidence": "Penn Engineering Online describes the schoolwide network of more than 28,000 alumni worldwide."
+  },
+  {
+    "school": "Queen’s University",
+    "field": "business",
+    "scope": "Smith School of Business",
+    "count": 34000,
+    "basis": "about",
+    "year": null,
+    "url": "https://smith.queensu.ca/grad_studies/mma-ft/our-students/career-success.php",
+    "evidence": "Smith alumni reported separately from all Queen’s alumni."
+  },
+  {
+    "school": "Queen’s University",
+    "field": "engineering",
+    "scope": "Faculty of Engineering and Applied Science",
+    "count": 20000,
+    "basis": "over",
+    "year": 2018,
+    "url": "https://www.queensu.ca/alumnireview/sites/alumnireview/files/2022-01/2018-3-QAR.pdf#page=35",
+    "evidence": "Queen’s Engineering alumni worldwide as reported in the 2018 alumni review."
+  },
+  {
+    "school": "Stanford",
+    "field": "business",
+    "scope": "Graduate School of Business",
+    "count": 34848,
+    "basis": "exact",
+    "year": 2026,
+    "url": "https://www.gsb.stanford.edu/experience/about/alumni",
+    "evidence": "Living alumni as of September 2026."
+  },
+  {
+    "school": "Stanford",
+    "field": "engineering",
+    "scope": "School of Engineering",
+    "count": 75000,
+    "basis": "over",
+    "year": null,
+    "url": "https://engineering.stanford.edu/get-involved/alumni",
+    "evidence": "Global community of more than 75,000 graduates."
+  },
+  {
+    "school": "TU Dortmund University",
+    "field": "cs",
+    "scope": "Faculty of Computer Science",
+    "count": 6000,
+    "basis": "over",
+    "year": 2020,
+    "url": "https://www.tu-dortmund.de/storages/tu_website/Referat_1/Presseseite/Pressemitteilungen/PM_2020/2020_001_DAT.pdf#page=1",
+    "evidence": "Graduates entering professional life since the faculty’s founding in 1972."
+  },
+  {
+    "school": "Toronto",
+    "field": "business",
+    "scope": "Rotman School of Management",
+    "count": 20000,
+    "basis": "over",
+    "year": null,
+    "url": "https://www.rotman.utoronto.ca/alumni-and-giving/",
+    "evidence": "Rotman alumni across more than 90 countries."
+  },
+  {
+    "school": "Toronto",
+    "field": "cs",
+    "scope": "Department of Computer Science",
+    "count": 7500,
+    "basis": "exact",
+    "year": 2015,
+    "url": "https://www.cs.toronto.edu/dcs/documents/ARIA_Program_2015.pdf#page=16",
+    "evidence": "Active alumni across undergraduate, graduate and professional graduate programs."
+  },
+  {
+    "school": "Toronto",
+    "field": "engineering",
+    "scope": "Faculty of Applied Science & Engineering",
+    "count": 56000,
+    "basis": "over",
+    "year": null,
+    "url": "https://alumni.engineering.utoronto.ca/about/",
+    "evidence": "Living U of T Engineering alumni worldwide."
+  },
+  {
+    "school": "Tsinghua",
+    "field": "business",
+    "scope": "School of Economics and Management",
+    "count": 37000,
+    "basis": "over",
+    "year": null,
+    "url": "https://alumni.sem.tsinghua.edu.cn/en/",
+    "evidence": "Degree program alumni only. Collaborative degree and non-degree alumni are listed separately."
+  },
+  {
+    "school": "Tsinghua",
+    "field": "cs",
+    "scope": "Department of Computer Science and Technology",
+    "count": 17000,
+    "basis": "over",
+    "year": 2021,
+    "url": "https://www.cs.tsinghua.edu.cn/xiyoutongxun25qizuizhongban.pdf#page=5",
+    "evidence": "Department alumni reported at the December 2021 alumni meeting."
+  },
+  {
+    "school": "UC Berkeley",
+    "field": "business",
+    "scope": "Haas School of Business",
+    "count": 46000,
+    "basis": "over",
+    "year": null,
+    "url": "https://haas.berkeley.edu/alumni/alumni-network/",
+    "evidence": "Worldwide alumni network."
+  },
+  {
+    "school": "UC Berkeley",
+    "field": "engineering",
+    "scope": "College of Engineering",
+    "count": 80489,
+    "basis": "exact",
+    "year": 2024,
+    "url": "https://engineering.berkeley.edu/wp-content/uploads/2024/10/2024_Grad_Brochure_Web_Accessible_FINAL.pdf#page=2",
+    "evidence": "Berkeley Engineering alumni in the 2024 graduate programs brochure."
+  },
+  {
+    "school": "UC Irvine",
+    "field": "business",
+    "scope": "Paul Merage School of Business",
+    "count": 16000,
+    "basis": "over",
+    "year": null,
+    "url": "https://merage.uci.edu/landing-pages/mim-program.html",
+    "evidence": "Merage alumni network."
+  },
+  {
+    "school": "UC Irvine",
+    "field": "cs",
+    "scope": "Information and Computer Sciences",
+    "count": 22000,
+    "basis": "over",
+    "year": null,
+    "url": "https://ics.uci.edu/alumni/",
+    "evidence": "Donald Bren School reports 22,000+ alumni across all ICS programs."
+  },
+  {
+    "school": "UCLA",
+    "field": "business",
+    "scope": "Anderson School of Management",
+    "count": 45000,
+    "basis": "over",
+    "year": null,
+    "url": "https://www.anderson.ucla.edu/alumni/alumni-directory",
+    "evidence": "Anderson alumni worldwide."
+  },
+  {
+    "school": "UCLA",
+    "field": "engineering",
+    "scope": "Samueli School of Engineering",
+    "count": 40000,
+    "basis": "over",
+    "year": 2023,
+    "url": "https://samueli.ucla.edu/ucla-engineering-2023-award-recipients/",
+    "evidence": "Awards page describes more than 40,000 school alumni."
+  },
+  {
+    "school": "USC",
+    "field": "business",
+    "scope": "Marshall & Leventhal",
+    "count": 100000,
+    "basis": "over",
+    "year": null,
+    "url": "https://www.marshall.usc.edu/trojan-network",
+    "evidence": "Business and accounting alumni worldwide."
+  },
+  {
+    "school": "USC",
+    "field": "engineering",
+    "scope": "Viterbi School of Engineering",
+    "count": 54000,
+    "basis": "over",
+    "year": null,
+    "url": "https://viterbischool.usc.edu/viterbi-at-a-glance/",
+    "evidence": "School facts list more than 54,000 Viterbi alumni."
+  },
+  {
+    "school": "UT Austin",
+    "field": "business",
+    "scope": "McCombs School of Business",
+    "count": 100000,
+    "basis": "over",
+    "year": null,
+    "url": "https://www.mccombs.utexas.edu/alumni/resources/",
+    "evidence": "Living McCombs alumni."
+  },
+  {
+    "school": "UT Austin",
+    "field": "cs",
+    "scope": "Computer Science",
+    "count": 20000,
+    "basis": "over",
+    "year": null,
+    "url": "https://www.cs.utexas.edu/about",
+    "evidence": "Department reports 20,000+ alumni."
+  },
+  {
+    "school": "UT Austin",
+    "field": "engineering",
+    "scope": "Cockrell School of Engineering",
+    "count": 70000,
+    "basis": "over",
+    "year": null,
+    "url": "https://cockrell.utexas.edu/connect/alumni/",
+    "evidence": "More than 70,000 alumni living and working worldwide."
+  },
+  {
+    "school": "University of Arizona",
+    "field": "business",
+    "scope": "Eller College of Management",
+    "count": 55000,
+    "basis": "over",
+    "year": null,
+    "url": "https://eller.arizona.edu/programs/mba/alumni",
+    "evidence": "All Eller College alumni, including MBA graduates."
+  },
+  {
+    "school": "University of Arizona",
+    "field": "engineering",
+    "scope": "College of Engineering",
+    "count": 34000,
+    "basis": "over",
+    "year": null,
+    "url": "https://engineering.arizona.edu/aftercollege",
+    "evidence": "College reports 34,000+ alumni connected worldwide."
+  },
+  {
+    "school": "University of Birmingham",
+    "field": "business",
+    "scope": "Birmingham Business School",
+    "count": 30000,
+    "basis": "over",
+    "year": 2017,
+    "url": "https://www.birmingham.ac.uk/news-archive/2017/your-guide-to-your-time-at-birmingham-business-school-advice-from-our-alumni",
+    "evidence": "Business school graduates worldwide as reported in 2017."
+  },
+  {
+    "school": "University of British Columbia",
+    "field": "business",
+    "scope": "Sauder School of Business",
+    "count": 52000,
+    "basis": "over",
+    "year": null,
+    "url": "https://www.sauder.ubc.ca/alumni/alumni-success-stories",
+    "evidence": "Sauder graduates across 100+ countries."
+  },
+  {
+    "school": "University of British Columbia",
+    "field": "engineering",
+    "scope": "UBC Engineering",
+    "count": 50000,
+    "basis": "over",
+    "year": null,
+    "url": "https://engineering.ubc.ca/future-students",
+    "evidence": "Engineering reports 50,000+ alumni living in 120 countries."
+  },
+  {
+    "school": "University of Chicago",
+    "field": "business",
+    "scope": "Booth School of Business",
+    "count": 61000,
+    "basis": "over",
+    "year": null,
+    "url": "https://www.chicagobooth.edu/about/key-facts",
+    "evidence": "Global alumni total. Booth lists engaged alumni separately."
+  },
+  {
+    "school": "University of Georgia",
+    "field": "business",
+    "scope": "Terry College of Business",
+    "count": 85000,
+    "basis": "over",
+    "year": null,
+    "url": "https://www.terry.uga.edu/alumni/",
+    "evidence": "Terry alumni across 80 countries."
+  },
+  {
+    "school": "University of Michigan",
+    "field": "business",
+    "scope": "Ross School of Business",
+    "count": 59000,
+    "basis": "over",
+    "year": null,
+    "url": "https://michiganross.umich.edu/alumni/recent-alumni",
+    "evidence": "Michigan Ross alumni worldwide."
+  },
+  {
+    "school": "University of Michigan",
+    "field": "cs",
+    "scope": "Computer Science and Engineering",
+    "count": 22934,
+    "basis": "exact",
+    "year": 2026,
+    "url": "https://cse.engin.umich.edu/about/by-the-numbers/",
+    "evidence": "Living alumni affiliated with CSE as of January 2026."
+  },
+  {
+    "school": "University of Michigan",
+    "field": "economics",
+    "scope": "Department of Economics",
+    "count": 14000,
+    "basis": "exact",
+    "year": null,
+    "url": "https://lsa.umich.edu/econ/alumni-friends.html",
+    "evidence": "Department alumni worldwide."
+  },
+  {
+    "school": "University of Michigan",
+    "field": "engineering",
+    "scope": "College of Engineering",
+    "count": 100000,
+    "basis": "about",
+    "year": null,
+    "url": "https://www.engin.umich.edu/admissions/",
+    "evidence": "Michigan Engineering reports nearly 100,000 living alumni."
+  },
+  {
+    "school": "University of Montana",
+    "field": "business",
+    "scope": "College of Business",
+    "count": 20000,
+    "basis": "over",
+    "year": null,
+    "url": "https://www.umt.edu/management-marketing/new-marketing/default-marketing.php",
+    "evidence": "College-wide alumni network cited by the marketing program."
+  },
+  {
+    "school": "University of New Brunswick",
+    "field": "engineering",
+    "scope": "Faculty of Engineering",
+    "count": 13000,
+    "basis": "over",
+    "year": null,
+    "url": "https://www.unb.ca/fredericton/engineering/alumni/index.html",
+    "evidence": "Cumulative engineering graduates since the first civil engineering diploma in 1862."
+  },
+  {
+    "school": "University of Pittsburgh",
+    "field": "business",
+    "scope": "Pitt Business",
+    "count": 35000,
+    "basis": "over",
+    "year": 2024,
+    "url": "https://business.pitt.edu/wp-content/uploads/2024/04/pitt-business-graduation-program-2024-1-3.pdf#page=32",
+    "evidence": "Business graduates cited in the 2024 graduation program."
+  },
+  {
+    "school": "University of Pittsburgh",
+    "field": "cs",
+    "scope": "Computing and Information",
+    "count": 22000,
+    "basis": "about",
+    "year": 2025,
+    "url": "https://www.sci.pitt.edu/sites/default/files/inline-images/PDFs/SCI_2025_Annual_Report-compressed%20%281%29.pdf#page=5",
+    "evidence": "The 2025 annual report lists nearly 22,000 alumni across the School of Computing and Information."
+  },
+  {
+    "school": "University of Pittsburgh",
+    "field": "engineering",
+    "scope": "Swanson School of Engineering",
+    "count": 28000,
+    "basis": "exact",
+    "year": null,
+    "url": "https://www.engineering.pitt.edu/friends-giving-admin/Alumni/PAE/",
+    "evidence": "Swanson School reports 28,000 living alumni worldwide."
+  },
+  {
+    "school": "University of Sydney",
+    "field": "business",
+    "scope": "University of Sydney Business School",
+    "count": 92000,
+    "basis": "over",
+    "year": null,
+    "url": "https://www.sydney.edu.au/business/about/work-with-us.html",
+    "evidence": "Business School reports 92,000+ alumni worldwide."
+  },
+  {
+    "school": "University of Sydney",
+    "field": "engineering",
+    "scope": "Faculty of Engineering",
+    "count": 30000,
+    "basis": "over",
+    "year": null,
+    "url": "https://www.sydney.edu.au/engineering/industry-community/alumni/our-graduates.html",
+    "evidence": "Faculty reports 30,000+ engineering and computer science graduates."
+  },
+  {
+    "school": "University of Virginia",
+    "field": "business",
+    "scope": "Darden School of Business",
+    "count": 20000,
+    "basis": "over",
+    "year": null,
+    "url": "https://www.darden.virginia.edu/mba/culture-community/alumni-network",
+    "evidence": "Darden alumni in over 90 countries."
+  },
+  {
+    "school": "University of Virginia",
+    "field": "engineering",
+    "scope": "School of Engineering and Applied Science",
+    "count": 32606,
+    "basis": "exact",
+    "year": 2025,
+    "url": "https://engineering.virginia.edu/sites/default/files/_common/offices/advancement/UVAEngineering_ImpactReport_Fall2025_acc.pdf#page=30",
+    "evidence": "Fall impact report lists 32,606 UVA Engineering alumni."
+  },
+  {
+    "school": "University of Warsaw",
+    "field": "business",
+    "scope": "Faculty of Management",
+    "count": 30000,
+    "basis": "over",
+    "year": null,
+    "url": "https://wz.uw.edu.pl/en/the-faculty/history/",
+    "evidence": "Cumulative graduates of the management faculty."
+  },
+  {
+    "school": "University of Washington",
+    "field": "business",
+    "scope": "Foster School of Business",
+    "count": 60000,
+    "basis": "over",
+    "year": null,
+    "url": "https://foster.uw.edu/careers/",
+    "evidence": "Foster’s global alumni network."
+  },
+  {
+    "school": "University of Washington",
+    "field": "engineering",
+    "scope": "College of Engineering",
+    "count": 38000,
+    "basis": "over",
+    "year": null,
+    "url": "https://www.engr.washington.edu/about/economic-impact-report",
+    "evidence": "Economic impact report cites more than 38,000 engineering alumni worldwide."
+  },
+  {
+    "school": "University of Waterloo",
+    "field": "engineering",
+    "scope": "Waterloo Engineering",
+    "count": 62100,
+    "basis": "over",
+    "year": null,
+    "url": "https://uwaterloo.ca/engineering/alumni-and-friends",
+    "evidence": "Worldwide engineering alumni community."
+  },
+  {
+    "school": "University of Wisconsin–Madison",
+    "field": "business",
+    "scope": "Wisconsin School of Business",
+    "count": 50000,
+    "basis": "over",
+    "year": null,
+    "url": "https://business.wisc.edu/alumni/",
+    "evidence": "School-wide alumni network worldwide."
+  },
+  {
+    "school": "University of Wisconsin–Madison",
+    "field": "economics",
+    "scope": "Department of Economics",
+    "count": 13000,
+    "basis": "over",
+    "year": null,
+    "url": "https://econ.wisc.edu/alumni/",
+    "evidence": "Includes undergraduate and graduate alumni."
+  },
+  {
+    "school": "University of Wisconsin–Madison",
+    "field": "engineering",
+    "scope": "College of Engineering",
+    "count": 50000,
+    "basis": "about",
+    "year": null,
+    "url": "https://engineering.wisc.edu/alumni/alumni-awards-program/",
+    "evidence": "College reports nearly 50,000 living alumni worldwide."
+  },
+  {
+    "school": "Virginia Tech",
+    "field": "business",
+    "scope": "Pamplin College of Business",
+    "count": 50000,
+    "basis": "over",
+    "year": null,
+    "url": "https://pamplin.vt.edu/students/commencement.html",
+    "evidence": "Pamplin alumni cited in commencement materials."
+  },
+  {
+    "school": "Virginia Tech",
+    "field": "engineering",
+    "scope": "College of Engineering",
+    "count": 82000,
+    "basis": "over",
+    "year": null,
+    "url": "https://eng.vt.edu/about/distinguished-alumni/academy-of-engineering-excellence.html",
+    "evidence": "College reports more than 82,000 living alumni."
+  },
+  {
+    "school": "Yale",
+    "field": "business",
+    "scope": "School of Management",
+    "count": 13000,
+    "basis": "over",
+    "year": 2026,
+    "url": "https://som.yale.edu/story/2026/alumni-advisory-board-elections-review-slate-and-cast-your-vote",
+    "evidence": "SOM alumni represented by the alumni advisory board."
+  }
+]

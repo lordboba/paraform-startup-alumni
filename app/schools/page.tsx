@@ -1,3 +1,4 @@
+import { FieldRanking } from "@/components/field-ranking";
 import type { Metadata } from "next";
 import { SortableTable } from "@/components/sortable-table";
 import { PageHeader } from "@/components/ui";
@@ -18,6 +19,7 @@ export default function SchoolsPage() {
   return (
     <>
       <PageHeader title="Schools">
+        <a className="link" href="#fields">Compare schools by field</a> ·{" "}
         {counts.schools} schools attended by {counts.knownFounders} founders. The two per-capita columns divide each
         school’s founders by its enrolled students and by its alumni. Rates and mean scores built on a single founder
         or startup are mostly noise, so sorting by those columns hides such schools. Employee columns cover a 15-school panel at Anthropic, OpenAI and Thinking Machines Lab, so most
@@ -62,6 +64,10 @@ export default function SchoolsPage() {
           },
         }))}
       />
+      <section id="fields" className="mt-14 border-t border-line pt-10">
+        <h2 className="mb-4 text-2xl font-medium tracking-tight">Schools by field</h2>
+        <FieldRanking schools={schools.map(s => ({ name: s.name, founders: s.founders.length, slug: s.slug }))} />
+      </section>
     </>
   );
 }

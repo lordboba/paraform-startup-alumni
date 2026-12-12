@@ -37,3 +37,23 @@ School totals are never stored. They are computed from `founders.json`, so editi
 - **Photos:** `npm run enrich` uses, in order, an `image` you set by hand, the Wikimedia Commons file, the X avatar, then the GitHub avatar. Set `"avatar": false` for someone whose avatar is not a portrait. To use your own photo, put it in `public/founders/` and set `"image": "/founders/<file>"`.
 
 `npm run enrich` only fetches what is missing. Add `-- --force` to re-download everything.
+
+## Field comparisons
+
+The numerator is the same distinct founder count for every field. The default field
+sources in `data/field-alumni.json` are university or department reports. Each
+entry links to its source and names the group it counts. Check the school name
+against `data/school-locations.json`. Mark stated thresholds as `over` and
+estimates as `about`. Use `null` if the source gives no reporting year. Never
+fill a missing alumni headcount with a degree count.
+
+The separate degree benchmarks use the NCES IPEDS Completions A archives.
+Regenerate `data/degree-counts.json` from the repository root with Python 3:
+
+```sh
+python3 scripts/degree-counts.py /tmp/atlas-ipeds
+```
+
+The script uses 2015–2024 first-major awards at the selected US campuses, checks
+every campus and year against its published degree totals and prefers revised CSVs.
+CS is a subset of computing. Zero and unavailable denominators have no rate.
